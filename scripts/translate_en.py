@@ -52,7 +52,7 @@ LEGAL_BASENAMES = {
 }
 
 PROTECT = [
-    "Credituz OS", "CORBAN AI", "Corban AI", "CRM Corban", "Incorporador OS", "Credituz Score", "Credituz Enterprise",
+    "Credituz OS", "CORBAN AI", "Corban AI", "CRM Corban", "Caixa", "Bradesco", "Santander", "Itaú", "Inter", "C6 Bank", "Creditas", "CashMe", "Pontte", "Banco Bari", "Incorporador OS", "Credituz Score", "Credituz Enterprise",
     "Enterprise", "Credituz", "WhatsApp", "Sienge", "UAU", "Open Finance",
     "ICP-Brasil", "BACEN", "NFe", "Open Banking", "Microsoft for Startups",
     "Google for Startups", "Salesforce", "HubSpot", "Meta", "Google",

@@ -39,7 +39,7 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 O Credituz OS oferece diferentes planos para diferentes escalas de operação:
 
 - **Credituz OS (R$ 297/mês no contrato anual ou R$ 347/mês no mensal, plano único com preço público):** análise de crédito + CRM de crédito + cobrança com IA, com 5 análises PF ou PJ, 100 cobranças e 3 usuários por mês.
-- **Embedded credit (sob consulta com o time comercial):** volumes maiores e embedded credit (simulação multibanco, pedido de crédito e CRM Corban). Antigo CORBAN AI, agora um plano e não um produto separado.
+- **Corban AI (sob consulta com o time comercial):** crédito multibanco — simulação, pedido e CRM Corban — para correspondente bancário, financiamento imobiliário e Home Equity.
 - **Incorporador OS:** Da análise do terreno à decisão de investimento, toda a viabilidade do empreendimento em um só lugar. Acesse em https://viabilidade.credituz.ai/.
 - **Service:** a Credituz opera análise, decisão e cobrança sob medida, com infraestrutura financeira e gestão operacional, podendo partir do Credituz OS e adicionar módulos específicos.
 - **Credituz Score:** análise de crédito avulsa para quem ainda não precisa de uma operação recorrente.
@@ -78,11 +78,11 @@ Preço: **R$ 297/mês no contrato anual ou R$ 347/mês no mensal**. Volumes maio
 
 Página oficial: [Credituz OS](https://credituz.ai/pages/credituz-os.html).
 
-## Corban AI / Embedded credit (sob consulta)
+## Corban AI (sob consulta)
 
 **Analise. Cobre. Financie.**
 
-**Corban AI** é o nome de produto usado na home para a tecnologia Credituz de correspondente bancário de crédito (embedded credit / crédito multibanco), contratada sob consulta com o time comercial. Extensão do Credituz OS para empresas que querem oferecer crédito aos próprios clientes sem montar estrutura regulatória do zero.
+**Corban AI** é o nome público na home para a tecnologia Credituz de correspondente bancário de crédito (crédito multibanco / embedded credit), contratada sob consulta com o time comercial. Extensão do Credituz OS para empresas que querem oferecer crédito aos próprios clientes sem montar estrutura regulatória do zero.
 
 Fluxo: **Cliente → Simulação → Bancos → Pedido de crédito → CRM Corban → Contratação**.
 
@@ -90,6 +90,8 @@ Abrange:
 - **Correspondente bancário** — originação, documentos, bancos e status no CRM Corban; a concessão continua com instituições parceiras autorizadas;
 - **Financiamento imobiliário** — simulação e pedido multibanco na jornada da empresa;
 - **Home Equity** — crédito com garantia de imóvel na mesma esteira, junto às demais linhas originadas (também listadas em white-label / construtoras: financiamento imobiliário, crédito para construção, home equity e auto equity).
+
+Instituições com logo na home (assets em `/assets/banks/`): Caixa, Bradesco, Santander, Itaú, Inter, C6 Bank, Creditas, CashMe, Pontte e Banco Bari.
 
 Inclui:
 - volumes maiores de análises, cobranças e usuários, definidos com o time comercial;

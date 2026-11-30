@@ -4784,17 +4784,28 @@ nav.on-dark .btn-beam::before {
   background:var(--accent-soft);color:var(--lime);font-size:12px;font-weight:700;
 }
 .cz-corban-flow span{font-size:15px;font-weight:600;letter-spacing:-.015em}
-.cz-corban-banks{
-  display:flex;flex-wrap:wrap;gap:12px 8px;align-items:center;
-  margin-top:22px;padding-top:18px;border-top:1px solid var(--gray-soft);
+.cz-corban-banks-label{
+  margin:22px 0 12px;padding-top:18px;border-top:1px solid var(--gray-soft);
+  font-size:13px;font-weight:650;color:var(--gray-3);letter-spacing:-.01em;
 }
-.cz-corban-banks span{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:92px;height:32px;
+.cz-corban-banks{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  margin:0;padding:0;list-style:none;
+}
+.cz-corban-banks li{
+  display:flex;align-items:center;gap:10px;
+  min-height:40px;padding:8px 10px;border-radius:12px;
+  background:var(--paper-warm);
 }
 .cz-corban-banks img{
-  max-height:18px;max-width:84px;width:auto;height:auto;
-  object-fit:contain;display:block;filter:grayscale(1);opacity:.78;
+  flex:0 0 auto;width:28px;height:20px;
+  object-fit:contain;display:block;filter:grayscale(1);opacity:.85;
+}
+.cz-corban-banks span{
+  font-size:13.5px;font-weight:650;letter-spacing:-.015em;color:var(--ink);
+  line-height:1.2;
 }
 .cz-corban-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
 @keyframes cz-corban-step{
@@ -4818,7 +4829,7 @@ nav.on-dark .btn-beam::before {
   .hero.hero--compose .btn-secondary{background:var(--paper-warm);border-color:var(--gray-soft)}
   .hero-stage{margin-top:20px;width:100%}
   .cz-story-rail{grid-template-columns:1fr}
-  .cz-corban-banks img{height:16px;max-width:72px;object-fit:contain}
+  .cz-corban-banks{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){
   .hero-brand,.hero.hero--compose .hero-title,.hero.hero--compose .hero-sub,.hero.hero--compose .hero-actions,.hero-stage{animation:none}
@@ -5015,7 +5026,7 @@ nav.on-dark .btn-beam::before {
       <div class="cz-corban-copy">
         <p class="cz-corban-kicker">Correspondente bancário de crédito · sob consulta</p>
         <h2 id="corban-ai-titulo">Financiamento imobiliário e Home Equity <em>dentro da sua operação.</em></h2>
-        <p class="arch-lead">A tecnologia Credituz para correspondente bancário: simulação multibanco, pedido de crédito e CRM Corban — para imobiliárias, construtoras, incorporadoras e originadores que querem acompanhar a jornada até a contratação, sem montar estrutura regulatória do zero.</p>
+        <p class="arch-lead">A tecnologia Credituz para correspondente bancário: simulação multibanco, pedido de crédito e CRM Corban — com instituições como Caixa, Bradesco, Santander, Itaú e Inter — para imobiliárias, construtoras, incorporadoras e originadores que querem acompanhar a jornada até a contratação.</p>
         <div class="cz-corban-lines">
           <div class="cz-corban-line"><span class="cz-corban-kicker" aria-hidden="true">01</span><div><strong>Correspondente bancário</strong><p>Organize originação, documentos, bancos e status no CRM Corban. A Credituz estrutura a jornada; a concessão continua com as instituições parceiras autorizadas.</p></div></div>
           <div class="cz-corban-line"><span class="cz-corban-kicker" aria-hidden="true">02</span><div><strong>Financiamento imobiliário</strong><p>Simule e solicite crédito em instituições parceiras na mesma experiência da sua empresa — do pedido ao acompanhamento da contratação.</p></div></div>
@@ -5026,8 +5037,8 @@ nav.on-dark .btn-beam::before {
           <a class="arch-detail" href="./pages/corban-ai.html">Ver crédito multibanco por dentro →</a>
         </div>
       </div>
-      <div class="cz-corban-visual" aria-hidden="true">
-        <ol class="cz-corban-flow">
+      <div class="cz-corban-visual">
+        <ol class="cz-corban-flow" aria-hidden="true">
           <li><b>01</b><span>Cliente</span></li>
           <li><b>02</b><span>Simulação multibanco</span></li>
           <li><b>03</b><span>Instituições parceiras</span></li>
@@ -5035,14 +5046,19 @@ nav.on-dark .btn-beam::before {
           <li><b>05</b><span>CRM Corban</span></li>
           <li><b>06</b><span>Contratação</span></li>
         </ol>
-        <div class="cz-corban-banks" aria-label="Instituições parceiras">
-          <span><img src="/assets/banks/caixa.svg" alt="Caixa" loading="lazy"></span>
-          <span><img src="/assets/banks/bradesco.svg" alt="Bradesco" loading="lazy"></span>
-          <span><img src="/assets/banks/santander.svg" alt="Santander" loading="lazy"></span>
-          <span><img src="/assets/banks/inter.svg" alt="Inter" loading="lazy"></span>
-          <span><img src="/assets/banks/creditas.svg" alt="Creditas" loading="lazy"></span>
-          <span><img src="/assets/banks/banco-bari.svg" alt="Banco Bari" loading="lazy"></span>
-        </div>
+        <p class="cz-corban-banks-label">Instituições parceiras</p>
+        <ul class="cz-corban-banks">
+          <li><img src="/assets/banks/caixa.svg" alt="" loading="lazy"><span>Caixa</span></li>
+          <li><img src="/assets/banks/bradesco.svg" alt="" loading="lazy"><span>Bradesco</span></li>
+          <li><img src="/assets/banks/santander.svg" alt="" loading="lazy"><span>Santander</span></li>
+          <li><img src="/assets/banks/icon-itau.png" alt="" loading="lazy"><span>Itaú</span></li>
+          <li><img src="/assets/banks/inter.svg" alt="" loading="lazy"><span>Inter</span></li>
+          <li><img src="/assets/banks/c6-bank.svg" alt="" loading="lazy"><span>C6 Bank</span></li>
+          <li><img src="/assets/banks/creditas.svg" alt="" loading="lazy"><span>Creditas</span></li>
+          <li><img src="/assets/banks/cashme.svg" alt="" loading="lazy"><span>CashMe</span></li>
+          <li><img src="/assets/banks/pontte.svg" alt="" loading="lazy"><span>Pontte</span></li>
+          <li><img src="/assets/banks/banco-bari.svg" alt="" loading="lazy"><span>Banco Bari</span></li>
+        </ul>
       </div>
     </div>
   </div>

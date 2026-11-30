@@ -146,7 +146,7 @@ Não misturar as duas linhas no mesmo viewport.
 - Testar H1 outcome vs H1 SEO atual  
 - Tirar “Solicitar crédito” da nav (deixar só em correspondente / footer)  
 - Colapsar Score em card dentro de pricing (sem seção própria)
-- Confirmar com produto se o rótulo público é **Corban AI**, **crédito multibanco** ou **embedded credit**
+- Rótulo público confirmado: **Corban AI**; home cita financiamento imobiliário + Home Equity e nomes + logos das instituições em `/assets/banks/`
 
 ---
 
