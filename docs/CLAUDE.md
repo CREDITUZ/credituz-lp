@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Site estático da Credituz (`credituz.ai`): landing page, páginas de segmento, blog com 127 artigos e um pacote GEO (Generative Engine Optimization) voltado a crawlers de IA. **Não há build step, bundler, `package.json`, testes ou lint.** Cada HTML é autocontido: CSS e JS inline, fontes via Google Fonts, ícones em `assets/`.
 
+Narrativa de clareza da home (adaptação Salte → ICP imobiliário): `docs/CLAREZA-SALTE.md`.
+
 ## Comandos
 
 ```bash
@@ -57,7 +59,7 @@ O job **rebaseia antes de empurrar**: um push na `main` durante a tradução faz
 
 ### Páginas
 
-- `index.html` (~223 KB) — LP principal, seções identificadas por `<section id="...">`: `roi`, `credituz-os`, `corban-ai`, `produto-por-dentro`, `produto`, `como-funciona`, `comparar`, `integracoes`, `pricing`, `indicacao`, `faq`, `metodologia`.
+- `index.html` (~223 KB) — LP principal, seções identificadas por `<section id="...">`: `problema`, `produto`, `agentes`, `quem-decide`, `numeros`, `cobranca-ai`, `objecao`, `segmentos`, `impacto`, `pricing`, `score`, `ecossistema`, `enterprise`, `faq`. Narrativa de clareza: `docs/CLAREZA-SALTE.md`.
 - `white-label.html` — oferta white label.
 - `pages/` — segmento (`incorporadoras`, `imobiliarias`, `seja-parceiro`, `locacao-temporada`), `integracoes`, `blog`, `glossario` e jurídicas (`termos`, `privacidade`, `dpo`, `uso-aceitavel`).
 - `pages/artigos/` — artigos com layout de leitura próprio (fonte serif Newsreader, barra de progresso, `max-width:720px`), distinto do layout da LP.

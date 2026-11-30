@@ -258,6 +258,14 @@
         },
         {
           "@type": "Question",
+          "name": "A inteligência artificial decide sozinha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A Credituz executa a esteira — análise, cobrança, registro — mas a decisão segue a política que a sua empresa define. O que estiver dentro da regra é aprovado ou recusado em minutos; o que sair da política vai para a sua equipe. Tudo fica auditável no CRM de crédito."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Quanto custa o Credituz OS?",
           "acceptedAnswer": {
             "@type": "Answer",

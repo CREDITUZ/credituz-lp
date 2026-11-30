@@ -14,15 +14,27 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 
 ## Posicionamento
 
-**Chamada da home:** “O time de crédito e cobrança da sua operação imobiliária.”
+**Divisão de trabalho (mantra):** “Você vende o imóvel. A Credituz cuida do crédito e da cobrança.”
+
+**Controle da IA (mantra):** “A Credituz executa. Sua política decide. Sempre.”
+
+**Chamada da home (kicker):** “Você vende o imóvel. A Credituz cuida do crédito e da cobrança.”
 
 **Título da home:** “Análise de crédito, cobrança e financiamento com IA.”
 
 **Antes e depois:** análise de crédito em segundos (e não em dias), cobrança automática (e não manual), crédito em vários bancos (e não em um só).
 
-**Subtítulo:** “Analise clientes, aplique sua política de crédito, automatize decisões, acompanhe risco e cobre sua carteira em uma única plataforma.”
+**Subtítulo:** “Do antes da reserva ao depois do vencimento. Analise, aplique sua política, cobre e receba no Credituz OS — com a sua equipe no controle.”
+
+**Recorte de tempo:** do antes da reserva ao depois do vencimento.
 
 **Fluxo principal:** Análise → Política → Decisão → CRM → Monitoramento → Cobrança.
+
+**Clareza de narrativa:** ver `docs/CLAREZA-SALTE.md` (engenharia reversa de salte.app adaptada ao ICP imobiliário).
+
+**Arco da home (ordem):** problema → Credituz OS → agentes → quem decide → números do plano → cobrança → objeção (birô/planilha) → segmentos → case → preços → Score → ecossistema → Service → FAQ.
+
+**Objeção-chave:** “Já analisa com birô ou planilha? O Credituz OS organiza a esteira.” Sem substituir ERP/CRM.
 
 O Credituz OS oferece diferentes planos para diferentes escalas de operação:
 
@@ -179,6 +191,9 @@ A análise reúne em um único relatório score e dados de birô com score Boa V
 
 ### Posso usar a política de crédito da minha empresa?
 Sim. A empresa define as regras, como entrada mínima, comprometimento de renda e restrições aceitas, e o Credituz OS aplica essa política em cada análise. Os casos dentro da política são decididos em minutos e as exceções seguem para decisão humana, com tudo registrado no CRM de crédito.
+
+### A inteligência artificial decide sozinha?
+Não. A Credituz executa a esteira — análise, cobrança, registro — mas a decisão segue a política que a sua empresa define. O que estiver dentro da regra é aprovado ou recusado em minutos; o que sair da política vai para a sua equipe. Tudo fica auditável no CRM de crédito.
 
 ### O que é um pipeline de crédito?
 Pipeline de crédito é a visão das operações desde a simulação até a contratação. No CRM Corban, contratado sob consulta, ele organiza etapa, instituição, documentos, pendências, responsável, próxima ação e status de cada pedido no CRM Corban.
