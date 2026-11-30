@@ -133,15 +133,24 @@ Não misturar as duas linhas no mesmo viewport.
 - Verbo **Começar** na nav e CTAs principais do OS  
 - Ordem atual: problema → produto → agentes → quem-decide → numeros → cobrança → objecao → segmentos → impacto → pricing → score → ecossistema → enterprise → faq
 
-## 8. Fase 3 (opcional)
+## 8. Fase visual + Corban AI
+
+- Hero full-bleed, brand-first (wordmark + H1 + sub curto + 2 CTAs + MacBook edge-to-edge)
+- Seção **`#jornada-visual`**: Analisa → Decide → Cobra → Financia (motion CSS)
+- Seção **`#corban-ai`**: correspondente bancário, financiamento imobiliário e Home Equity
+- Texto do problema/produto enxuto; card 06 aponta para `#corban-ai`
+- Ordem atual: hero → prova → jornada-visual → problema → produto → corban-ai → agentes → …
+
+## 9. Fase 3 (opcional)
 
 - Testar H1 outcome vs H1 SEO atual  
 - Tirar “Solicitar crédito” da nav (deixar só em correspondente / footer)  
 - Colapsar Score em card dentro de pricing (sem seção própria)
+- Rótulo público confirmado: **Corban AI**; home cita financiamento imobiliário + Home Equity e nomes + logos das instituições em `/assets/banks/`
 
 ---
 
-## 9. Checklist de clareza (revisão)
+## 10. Checklist de clareza (revisão)
 
 - [x] Tirando a nav, o primeiro viewport ainda é Credituz + operação imobiliária?  
 - [x] Só um H1 e um job por seção?  
