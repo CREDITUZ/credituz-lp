@@ -5916,12 +5916,15 @@ h1.hero-title {
     letter-spacing: -0.01em;
     color: var(--gray-2);
 }
-.cz-decide-kicker {
+/* Mais especifico que `.cta-final p` (cor/tamanho do lead), senao o kicker
+   herda o branco 70% e o margin-bottom de 40px do paragrafo padrao. */
+.cta-final p.cz-decide-kicker {
     color: var(--accent-bright);
     font-weight: 600;
     letter-spacing: -0.01em;
     font-size: clamp(14px, 1.3vw, 16px);
-    margin: 0 0 14px;
+    margin: 0 auto 14px;
+    max-width: none;
 }
 
 
