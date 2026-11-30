@@ -32,6 +32,10 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 
 **Clareza de narrativa:** ver `docs/CLAREZA-SALTE.md` (engenharia reversa de salte.app adaptada ao ICP imobiliário).
 
+**Arco da home (ordem):** problema → Credituz OS → agentes → quem decide → números do plano → cobrança → objeção (birô/planilha) → segmentos → case → preços → Score → ecossistema → Service → FAQ.
+
+**Objeção-chave:** “Já analisa com birô ou planilha? O Credituz OS organiza a esteira.” Sem substituir ERP/CRM.
+
 O Credituz OS oferece diferentes planos para diferentes escalas de operação:
 
 - **Credituz OS (R$ 297/mês no contrato anual ou R$ 347/mês no mensal, plano único com preço público):** análise de crédito + CRM de crédito + cobrança com IA, com 5 análises PF ou PJ, 100 cobranças e 3 usuários por mês.

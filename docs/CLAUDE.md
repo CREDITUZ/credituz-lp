@@ -59,7 +59,7 @@ O job **rebaseia antes de empurrar**: um push na `main` durante a tradução faz
 
 ### Páginas
 
-- `index.html` (~223 KB) — LP principal, seções identificadas por `<section id="...">`: `roi`, `credituz-os`, `corban-ai`, `produto-por-dentro`, `produto`, `como-funciona`, `comparar`, `integracoes`, `pricing`, `indicacao`, `faq`, `metodologia`.
+- `index.html` (~223 KB) — LP principal, seções identificadas por `<section id="...">`: `problema`, `produto`, `agentes`, `quem-decide`, `numeros`, `cobranca-ai`, `objecao`, `segmentos`, `impacto`, `pricing`, `score`, `ecossistema`, `enterprise`, `faq`. Narrativa de clareza: `docs/CLAREZA-SALTE.md`.
 - `white-label.html` — oferta white label.
 - `pages/` — segmento (`incorporadoras`, `imobiliarias`, `seja-parceiro`, `locacao-temporada`), `integracoes`, `blog`, `glossario` e jurídicas (`termos`, `privacidade`, `dpo`, `uso-aceitavel`).
 - `pages/artigos/` — artigos com layout de leitura próprio (fonte serif Newsreader, barra de progresso, `max-width:720px`), distinto do layout da LP.

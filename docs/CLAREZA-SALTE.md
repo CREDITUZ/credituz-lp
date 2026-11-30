@@ -115,30 +115,37 @@ Não misturar as duas linhas no mesmo viewport.
 
 ---
 
-## 6. Fase 1 (implementada neste PR)
+## 6. Fase 1 (implementada)
 
 - Hero com **2 CTAs** (Começar + Especialista); “Solicitar crédito” sai do hero  
 - Sub com recorte de tempo + controle da equipe  
 - Seção **`#quem-decide`** após agentes  
 - CTA final e footer reforçando a divisão de trabalho  
+- FAQ “A IA decide sozinha?”  
 - `home.md` alinhado ao posicionamento  
 - Este brief em `docs/`
 
-## 7. Fase 2 (próximos PRs)
+## 7. Fase 2 (implementada neste PR)
 
-- Seção de objeção “Já analisa com birô / planilha?”
-- Enxugar ordem: Score / Ecossistema / Service mais abaixo ou colapsados  
-- FAQ: “A IA decide sozinha?” espelhando a Salte  
-- Um único verbo de CTA em toda a página (nav incluída)  
-- Stats operacionais no estilo Salte (ex.: “1 plano”, “régua em 2 canais”, “política sua”) — sem inventar métricas de cliente
+- Seção **`#objecao`**: “Já analisa com birô ou planilha?”
+- Seção **`#numeros`**: 1 plano · Política sua · 2 canais  
+- Arco reordenado: Score / Ecossistema / Service **depois** do preço  
+- Verbo **Começar** na nav e CTAs principais do OS  
+- Ordem atual: problema → produto → agentes → quem-decide → numeros → cobrança → objecao → segmentos → impacto → pricing → score → ecossistema → enterprise → faq
+
+## 8. Fase 3 (opcional)
+
+- Testar H1 outcome vs H1 SEO atual  
+- Tirar “Solicitar crédito” da nav (deixar só em correspondente / footer)  
+- Colapsar Score em card dentro de pricing (sem seção própria)
 
 ---
 
-## 8. Checklist de clareza (revisão)
+## 9. Checklist de clareza (revisão)
 
-- [ ] Tirando a nav, o primeiro viewport ainda é Credituz + operação imobiliária?  
-- [ ] Só um H1 e um job por seção?  
-- [ ] O comprador B2B sabe o próximo passo em &lt;3 segundos?  
-- [ ] “Solicitar crédito” não disputa atenção com o OS no hero?  
-- [ ] A frase “quem decide” aparece antes do FAQ?  
-- [ ] Preço público do OS continua óbvio (vantagem vs Salte)?  
+- [x] Tirando a nav, o primeiro viewport ainda é Credituz + operação imobiliária?  
+- [x] Só um H1 e um job por seção?  
+- [x] O comprador B2B sabe o próximo passo em &lt;3 segundos?  
+- [x] “Solicitar crédito” não disputa atenção com o OS no hero?  
+- [x] A frase “quem decide” aparece antes do FAQ?  
+- [x] Preço público do OS continua óbvio (vantagem vs Salte)?  
