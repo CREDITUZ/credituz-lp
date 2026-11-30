@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Site estático da Credituz (`credituz.ai`): landing page, páginas de segmento, blog com 127 artigos e um pacote GEO (Generative Engine Optimization) voltado a crawlers de IA. **Não há build step, bundler, `package.json`, testes ou lint.** Cada HTML é autocontido: CSS e JS inline, fontes via Google Fonts, ícones em `assets/`.
 
+Narrativa de clareza da home (adaptação Salte → ICP imobiliário): `docs/CLAREZA-SALTE.md`.
+
 ## Comandos
 
 ```bash
