@@ -4185,8 +4185,17 @@ html[data-zyvo-chat="off"] .wa-bubble { display: flex; }
         padding: 84px 20px 40px !important;
         gap: 18px !important;
     }
-    .hero.hero--compose .hero-compose { width: 100%; }
-    .hero.hero--compose .hero-brand { display: block !important; }
+    .hero.hero--compose .hero-compose {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+    .hero.hero--compose .hero-brand { display: block !important; margin: 0 0 2px !important; }
+    .hero.hero--compose .hero-title { margin: 0 !important; font-size: clamp(1.7rem, 7.2vw, 2.35rem) !important; }
+    .hero.hero--compose .hero-sub { margin: 0 !important; font-size: 16px !important; line-height: 1.45 !important; }
+    .hero.hero--compose .hero-actions { margin: 4px 0 0 !important; }
     .hero-content {
         display: flex;
         flex-direction: column;
@@ -4197,10 +4206,11 @@ html[data-zyvo-chat="off"] .wa-bubble { display: flex; }
         padding-top: 80px;
         padding-bottom: 12px;
     }
-    .hero-tag { margin: 0 !important; align-self: flex-start; }
-    .hero-title { margin: 0 !important; line-height: 1.06 !important; font-size: clamp(30px, 8.5vw, 44px) !important; }
-    .hero-lead { margin: 0 !important; font-size: 17px !important; }
-    .hero-sub { margin: 0 !important; line-height: 1.5 !important; font-size: 16px !important; }
+    /* Escopo em .hero-content: o hero compose usa gap flex e nao pode herdar margin:0. */
+    .hero-content .hero-tag { margin: 0 !important; align-self: flex-start; }
+    .hero-content .hero-title { margin: 0 !important; line-height: 1.06 !important; font-size: clamp(30px, 8.5vw, 44px) !important; }
+    .hero-content .hero-lead { margin: 0 !important; font-size: 17px !important; }
+    .hero-content .hero-sub { margin: 0 !important; line-height: 1.5 !important; font-size: 16px !important; }
     /* stats e meta fora da LP mobile para deixar o hero limpo */
     .hero-ttv { display: none !important; }
     .hero-meta { display: none !important; }
@@ -4579,7 +4589,10 @@ nav.on-dark .btn-beam::before {
   gap:0;
   grid-template-columns:unset;
 }
-.hero-compose{position:relative;z-index:2;max-width:820px;width:100%;margin:0 auto}
+.hero-compose{position:relative;z-index:2;max-width:820px;width:100%;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px}
+.hero.hero--compose .hero-compose > .hero-brand,
+.hero.hero--compose .hero-compose > .hero-title,
+.hero.hero--compose .hero-compose > .hero-sub{margin-bottom:0}
 .hero-brand{
   display:block;
   width:min(168px,44vw);
@@ -4798,8 +4811,8 @@ nav.on-dark .btn-beam::before {
 }
 @media (max-width:700px){
   .hero.hero--compose{padding-top:88px;min-height:auto;max-width:100%}
-  .hero-brand{width:min(148px,46vw);margin-bottom:14px;opacity:1!important;transform:none!important;filter:none!important}
-  .hero.hero--compose .hero-title{font-size:clamp(1.7rem,7.2vw,2.2rem)}
+  .hero.hero--compose .hero-compose{gap:14px}
+  .hero-brand{width:min(148px,46vw);opacity:1!important;transform:none!important;filter:none!important}
   .hero.hero--compose .hero-actions{flex-direction:column;width:100%}
   .hero.hero--compose .hero-actions a{width:100%;justify-content:center}
   .hero.hero--compose .btn-secondary{background:var(--paper-warm);border-color:var(--gray-soft)}
