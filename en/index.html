@@ -3579,12 +3579,26 @@ footer { background: var(--void); }
 <!-- Formulario de proposta de credito da Credituz: abre em janela sobreposta ao
      clicar em #simular-credito (hero) ou em [data-credituz-link] (nav). O href
      dos botoes e so o fallback caso o script nao carregue. -->
-<script async="" src="https://dashboard.usecredituz.com/embed/embed.js"></script>
 <script>
   (window.Credituz = window.Credituz || []).push(["trigger", {
     url: "https://dashboard.usecredituz.com/o/crdtz/credit/landing/embed",
     selector: "#simular-credito"
-  }])
+  }]);
+  /* O embed.js pre-carrega o formulario num iframe assim que entra na pagina.
+     Ele so e baixado na primeira interacao do visitante (rolar, tocar, teclar ou
+     mover o mouse), para nao pesar no carregamento nem gerar erro de framing em
+     ferramentas de auditoria. O href dos botoes continua como fallback. */
+  (function () {
+    var done = false, evs = ['pointerdown', 'touchstart', 'keydown', 'scroll', 'mousemove'];
+    function load() {
+      if (done) return; done = true;
+      evs.forEach(function (e) { removeEventListener(e, load, true); });
+      var s = document.createElement('script');
+      s.src = 'https://dashboard.usecredituz.com/embed/embed.js'; s.async = true;
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { addEventListener(e, load, { capture: true, passive: true }); });
+  })();
 </script>
 <script id="cz-home-v2-js">
 (function () {
