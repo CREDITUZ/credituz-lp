@@ -169,7 +169,7 @@ A Credituz não é limitada ao mercado imobiliário. A plataforma pode atender e
 - **Incorporadoras:** análise do comprador antes da reserva, cobrança da entrada e acompanhamento do financiamento até o repasse. https://credituz.ai/pages/incorporadoras.html
 - **Loteadoras:** decisão de quem entra na carteira própria e régua de cobrança até a última parcela. https://credituz.ai/lp/loteadoras/
 - **Construtoras:** análise de clientes PF e PJ, cobrança no vencimento e visão dos recebíveis. https://credituz.ai/pages/construtoras.html
-- **Imobiliárias:** análise de comprador e inquilino, cobrança de aluguel e split de pagamento com repasse ao proprietário. https://credituz.ai/pages/imobiliarias.html
+- **Imobiliárias e proprietários de imóveis (locação):** análise do inquilino, régua de cobrança do aluguel por WhatsApp e e-mail e split de pagamento com repasse ao proprietário. A régua de cobrança vale tanto para quem vende (parcelas) quanto para quem aluga (aluguel). https://credituz.ai/pages/imobiliarias.html
 - **Correspondentes:** simulação multibanco, pedido e CRM Corban, sob consulta. https://credituz.ai/pages/corban-ai.html
 
 ## Planos e preços na home

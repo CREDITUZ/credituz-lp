@@ -142,7 +142,7 @@ Credituz is not limited to the real estate market. The platform can serve compan
 - **Developers:** buyer analysis before reservation, down payment collections and financing follow-up until the bank payout. https://credituz.ai/pages/incorporadoras.html
 - **Land subdividers:** who enters the in-house portfolio and collections until the last installment. https://credituz.ai/lp/loteadoras/
 - **Builders:** analysis of individuals and companies, collections on the due date and receivables view. https://credituz.ai/pages/construtoras.html
-- **Real estate agencies:** buyer and tenant analysis, rent collection and payment split with payout to the owner. https://credituz.ai/pages/imobiliarias.html
+- **Real estate agencies and property owners (rentals):** tenant analysis, rent collection cadence via WhatsApp and email, and payment split with payout to the owner. The collection cadence works both for those who sell (installments) and for those who rent (rent). https://credituz.ai/pages/imobiliarias.html
 - **Credit correspondents:** multi-bank simulation, applications and Corban CRM, on request. https://credituz.ai/pages/corban-ai.html
 
 ## Plans and prices on the homepage

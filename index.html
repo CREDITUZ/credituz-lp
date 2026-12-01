@@ -1236,6 +1236,12 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 
 @media (max-width:720px){main.nz>section.nz-sec{padding:56px 0!important}main.nz>section.nz-sec.nz-sec--cta{padding:0 0 48px!important}main.nz>section.nz-proof{padding:28px 0!important}}
 
+.nz-vl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.nz-vl-card{background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.nz-vl-card small{font-size:13px;font-weight:600;color:#0062C4}.nz-vl-card b{font-size:20px;letter-spacing:-0.015em;color:#14171C}
+.nz-vl-card ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px;color:#4E5766}
+.nz-vl-card li{padding-left:22px;position:relative}.nz-vl-card li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:6px;border-left:2px solid #0071E3;border-bottom:2px solid #0071E3;transform:rotate(-45deg)}
+@media (max-width:760px){.nz-vl{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -1351,7 +1357,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
           </div>
           <span class="nz-step-dot" aria-hidden="true" style="background:#5FA3EE;box-shadow:0 0 0 1px #5FA3EE"></span>
           <h3>Cobra</h3>
-          <p>Régua no WhatsApp e no e-mail, com baixa automática.</p>
+          <p>Régua no WhatsApp e no e-mail, com baixa automática. Vale para parcelas de venda e para aluguel.</p>
         </li>
         <li class="nz-step">
           <div class="nz-step-vis">
@@ -1395,6 +1401,19 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
   </div>
 </section>
 
+<!-- VENDA E LOCACAO -->
+<section class="nz-sec nz-mist" id="venda-e-locacao">
+  <div class="nz-wrap">
+    <h2 class="nz-h2" style="max-width:16em">Para quem vende e para quem aluga.</h2>
+    <p class="nz-lead">A mesma régua de cobrança com IA cobra a parcela de quem comprou e o aluguel de quem alugou, com Pix ou boleto na mensagem e baixa automática.</p>
+    <div class="nz-vl">
+      <div class="nz-vl-card"><small>Venda</small><b>Incorporadoras, loteadoras e construtoras</b><ul><li>Análise do comprador antes da reserva</li><li>Cobrança da entrada e das parcelas diretas</li><li>Acompanhamento até o repasse</li></ul></div>
+      <div class="nz-vl-card"><small>Locação</small><b>Imobiliárias e proprietários de imóveis</b><ul><li>Análise do inquilino antes do contrato</li><li>Régua de cobrança do aluguel no WhatsApp e no e-mail</li><li>Split do aluguel: proprietário e imobiliária recebem cada um a sua parte</li></ul></div>
+    </div>
+    <p class="nz-note" style="margin-top:24px"><a href="/pages/regua-de-cobranca-imobiliaria.html" data-track="home_vl_regua">Ver como funciona a régua de cobrança</a> · <a href="/pages/imobiliarias.html" data-track="home_vl_locacao">Credituz para locação</a></p>
+  </div>
+</section>
+
 <!-- SPLIT -->
 <section class="nz-sec" id="cobranca-ai">
   <div class="nz-wrap" id="split-de-pagamento">
@@ -1425,7 +1444,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
       <a class="nz-seg" href="/pages/incorporadoras.html" data-track="home_seg_incorporadoras"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 10h1M14 10h1M9 14h1M14 14h1"/></svg></span><b>Incorporadoras</b><span>Reserva, análise, entrada, repasse</span></a>
       <a class="nz-seg" href="/lp/loteadoras/" data-track="home_seg_loteadoras"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg></span><b>Loteadoras</b><span>Proposta, análise, contrato, carteira</span></a>
       <a class="nz-seg" href="/pages/construtoras.html" data-track="home_seg_construtoras"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20M4 20V10l8-6 8 6v10M10 20v-6h4v6"/></svg></span><b>Construtoras</b><span>Venda, análise, obra, recebíveis</span></a>
-      <a class="nz-seg" href="/pages/imobiliarias.html" data-track="home_seg_imobiliarias"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 7a4 4 0 1 1-3.5 6L5 19.5V22H2v-3l6.5-6.5A4 4 0 0 1 15 7zM16 8h.01"/></svg></span><b>Imobiliárias</b><span>Locação, análise, cobrança, split</span></a>
+      <a class="nz-seg" href="/pages/imobiliarias.html" data-track="home_seg_imobiliarias"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 7a4 4 0 1 1-3.5 6L5 19.5V22H2v-3l6.5-6.5A4 4 0 0 1 15 7zM16 8h.01"/></svg></span><b>Imobiliárias e proprietários</b><span>Inquilino, aluguel, cobrança, split</span></a>
       <a class="nz-seg" href="/pages/corban-ai.html" data-track="home_seg_correspondentes"><span class="nz-ic" style="margin:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M4 10h16M12 3l9 7H3zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg></span><b>Correspondentes</b><span>Simulação, pedido, banco, contrato</span></a>
     </div>
     <p class="nz-note" style="margin-top:28px"><a href="/pages/setor-imobiliario.html" data-track="home_setor_page">Ver como a Credituz atua em cada operação</a></p>
