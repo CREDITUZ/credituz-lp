@@ -4,7 +4,7 @@
 
 - Canonical: https://credituz.ai/en/
 - Language: en-US
-- Updated: 2026-10
+- Updated: 2026-12
 
 ---
 
@@ -16,13 +16,15 @@ Credituz serves companies that need to make credit decisions, automate receivabl
 
 **Homepage kicker:** “The credit and collections team for your real estate operation.”
 
-**Homepage title:** “AI-powered credit analysis and decision-making.”
+**Homepage title:** “AI-powered credit analysis, collections and financing.”
 
 **Before and after:** credit analysis in seconds (not days), automated collections (not manual), credit across several banks (not just one).
 
-**Subtitle:** “Analyze customers, apply your credit policy, automate decisions, monitor risk, and manage collections in one platform.”
+**Subtitle:** “You sell the property. Credituz handles the credit and collections for every unit.”
 
-**Primary flow:** Analysis → Policy → Decision → CRM → Monitoring → Collections.\n\nThe commercial architecture clearly separates the products:
+**Primary flow:** Analyze → Decide → Collect → Finance.
+
+**Real estate sector page:** https://credituz.ai/pages/setor-imobiliario.html\n\nThe commercial architecture clearly separates the products:
 
 - **Credituz OS:** credit analysis + credit CRM + AI-powered collections.
 - **CORBAN AI:** embedded credit + multi-bank simulation + credit application + Corban CRM.

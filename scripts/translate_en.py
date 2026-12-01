@@ -34,6 +34,7 @@ PAGES = [
     ("index.html", "en/index.html"),
     ("white-label.html", "en/white-label.html"),
     ("pages/credituz-os.html", "en/pages/credituz-os.html"),
+    ("pages/setor-imobiliario.html", "en/pages/setor-imobiliario.html"),
     ("pages/corban-ai.html", "en/pages/corban-ai.html"),
     ("pages/enterprise.html", "en/pages/enterprise.html"),
     ("pages/construtoras.html", "en/pages/construtoras.html"),

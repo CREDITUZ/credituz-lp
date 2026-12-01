@@ -4,7 +4,7 @@
 
 - Canonical: https://credituz.ai/
 - Language: pt-BR
-- Updated: 2026-10
+- Updated: 2026-12
 
 ---
 
@@ -24,7 +24,7 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 
 **Antes e depois:** análise de crédito em segundos (e não em dias), cobrança automática (e não manual), crédito em vários bancos (e não em um só).
 
-**Subtítulo:** “Do antes da reserva ao depois do vencimento — no Credituz OS, com a sua equipe no controle.”
+**Subtítulo:** “Você vende o imóvel. A Credituz cuida do crédito e da cobrança de cada unidade.”
 
 **Recorte de tempo:** do antes da reserva ao depois do vencimento.
 
@@ -32,7 +32,9 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 
 **Clareza de narrativa:** ver `docs/CLAREZA-SALTE.md` (engenharia reversa de salte.app adaptada ao ICP imobiliário).
 
-**Arco da home (ordem):** hero visual → prova → jornada visual → problema → Credituz OS → Corban AI → agentes → quem decide → números do plano → cobrança → objeção (birô/planilha) → segmentos → case → preços → Score → ecossistema → Service → FAQ.
+**Arco da home (ordem, dez/2026):** hero com espelho de vendas (status de crédito e cobrança por unidade) → instituições conectadas → esteira Analisa, Decide, Cobra, Financia → agentes de IA no WhatsApp → split de pagamento → setor imobiliário → case NJS → preço (Credituz OS e Service) → FAQ → diagnóstico gratuito da carteira.
+
+**Página do setor imobiliário:** https://credituz.ai/pages/setor-imobiliario.html (onde a Credituz atua em incorporadoras, loteadoras, construtoras, imobiliárias e correspondentes).
 
 **Objeção-chave:** “Já analisa com birô ou planilha? O Credituz OS organiza a esteira.” Sem substituir ERP/CRM.
 
