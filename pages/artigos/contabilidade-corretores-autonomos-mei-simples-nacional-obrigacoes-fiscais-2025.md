@@ -54,7 +54,7 @@ Embora o Simples Nacional simplifique a contabilidade, a manutenção de um livr
 
 ### 4. Declarações Acessórias
 
-Diversas declarações acessórias podem ser exigidas, como a Declaração de Débitos e Créditos Tributários Federais (DCTF), a Declaração de Serviços Médicos e de Saúde (DMED) – se aplicável –, e a Declaração de Informações sobre Atividades Imobiliárias (DIMOB). A DIMOB, em particular, é de extrema importância para o mercado imobiliário, pois informa à Receita Federal as operações de compra, venda e locação de imóveis intermediadas por corretores e imobiliárias [5].
+Diversas declarações acessórias podem ser exigidas, como a Declaração de Débitos e Créditos Tributários Federais (DCTF), a Declaração de Serviços Médicos e de Saúde (DMED), se aplicável, e a Declaração de Informações sobre Atividades Imobiliárias (DIMOB). A DIMOB, em particular, é de extrema importância para o mercado imobiliário, pois informa à Receita Federal as operações de compra, venda e locação de imóveis intermediadas por corretores e imobiliárias [5].
 
 ## A Importância da Contabilidade Especializada em 2025
 

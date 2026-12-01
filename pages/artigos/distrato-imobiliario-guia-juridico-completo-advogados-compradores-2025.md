@@ -74,7 +74,7 @@ A atuação do Superior Tribunal de Justiça (STJ) tem sido fundamental para a i
 
 Um dos marcos na jurisprudência sobre distrato é a **Súmula 543 do STJ**, que estabelece:
 
-> "Na hipótese de resolução de contrato de promessa de compra e venda de imóvel submetido ao Código de Defesa do Consumidor, deve ocorrer a imediata restituição das parcelas pagas pelo promitente comprador – integralmente, em caso de culpa exclusiva do promitente vendedor/construtor, ou parcialmente, caso tenha sido o comprador quem deu causa ao desfazimento."
+> "Na hipótese de resolução de contrato de promessa de compra e venda de imóvel submetido ao Código de Defesa do Consumidor, deve ocorrer a imediata restituição das parcelas pagas pelo promitente comprador, integralmente, em caso de culpa exclusiva do promitente vendedor/construtor, ou parcialmente, caso tenha sido o comprador quem deu causa ao desfazimento."
 
 Esta súmula é crucial porque garante a **imediata devolução** dos valores, coibindo práticas abusivas que condicionavam a restituição ao término da obra ou à revenda da unidade. A Lei do Distrato, embora tenha estabelecido prazos específicos para a devolução, não contradiz o princípio da imediaticidade da restituição, mas sim regulamenta o momento em que essa restituição deve ocorrer, considerando as particularidades do mercado imobiliário.
 

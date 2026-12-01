@@ -61,7 +61,7 @@ Para quem acumulou saldo significativo no FGTS ou está próximo do final do fin
 
 A utilização do FGTS para quitar ou amortizar parcelas exige documentos para comprovar a elegibilidade e conformidade com as regras. A lista pode variar entre instituições, mas os mais comuns incluem:
 
-*   Formulário de Autorização para Saque do FGTS – Aquisição da Casa Própria (fornecido pela instituição financeira).
+*   Formulário de Autorização para Saque do FGTS, Aquisição da Casa Própria (fornecido pela instituição financeira).
 *   Extrato(s) original(is) do FGTS, comprovando os três anos de contribuição.
 *   Declaração do Imposto de Renda Pessoa Física (DIRPF) do trabalhador e, se for o caso, do cônjuge, ou declaração de isenção.
 *   Comprovante de residência atualizado (conta de água, luz, telefone).

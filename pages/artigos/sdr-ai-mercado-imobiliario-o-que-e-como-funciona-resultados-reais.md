@@ -22,9 +22,9 @@ Um SDR AI é um software que utiliza inteligência artificial para replicar e ot
 
 A prospecção de vendas evoluiu para modelos cada vez mais automatizados e inteligentes. Podemos categorizar os SDRs em três níveis de sofisticação [1]:
 
-*   **Nível 1 – Automação de Sequência:** Disparo de e-mails e mensagens pré-definidas, sem IA real na tomada de decisões ou personalização avançada.
-*   **Nível 2 – IA Assistida:** IA auxilia o SDR humano, personalizando templates e sugerindo leads, mas a decisão final e execução dependem do humano.
-*   **Nível 3 – Agente Autônomo (SDR AI Completo):** O SDR AI executa o ciclo completo de prospecção sem intervenção humana: pesquisa, contato, follow-up e qualificação de forma autônoma, tomando decisões baseadas em algoritmos de IA. O eesier é um exemplo focado no mercado brasileiro [1].
+*   **Nível 1, Automação de Sequência:** Disparo de e-mails e mensagens pré-definidas, sem IA real na tomada de decisões ou personalização avançada.
+*   **Nível 2, IA Assistida:** IA auxilia o SDR humano, personalizando templates e sugerindo leads, mas a decisão final e execução dependem do humano.
+*   **Nível 3, Agente Autônomo (SDR AI Completo):** O SDR AI executa o ciclo completo de prospecção sem intervenção humana: pesquisa, contato, follow-up e qualificação de forma autônoma, tomando decisões baseadas em algoritmos de IA. O eesier é um exemplo focado no mercado brasileiro [1].
 
 ### SDR Humano vs. SDR AI: Uma Análise Comparativa
 

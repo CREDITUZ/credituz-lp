@@ -94,5 +94,5 @@ Loteadoras que investirem em IA não apenas aumentarão sua lucratividade e efic
 
 1.  [Mercado imobiliário fechou quarto trimestre de 2025 com recordes em lançamentos e vendas](https://cbic.org.br/mercado-imobiliario-fechou-quarto-trimestre-de-2025-com-recordes-em-lancamentos-e-vendas/) - CBIC
 2.  [Chatbot para loteadoras: como reduzir custos e aumentar as vendas com IA](https://iterup.com.br/chatbot-para-loteadoras-como-reduzir-custos-e-aumentar-as-vendas-com-ia/) - IterUp
-3.  [Inteligência artificial na gestão contratual – Uso estratégico e prático da IA em contratos](https://www.deloitte.com/br/pt/events/inteligencia-artificial-gestao-contratual.html) - Deloitte
+3.  [Inteligência artificial na gestão contratual, Uso estratégico e prático da IA em contratos](https://www.deloitte.com/br/pt/events/inteligencia-artificial-gestao-contratual.html) - Deloitte
 4.  [Soluções de cobrança para imobiliárias](https://www.moonflow.ai/pt/industrias/cobrancas-imobiliarias) - Moonflow

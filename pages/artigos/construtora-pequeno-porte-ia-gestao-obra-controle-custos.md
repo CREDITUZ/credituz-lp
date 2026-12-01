@@ -40,7 +40,7 @@ Com a integração de sistemas de controle e algoritmos de IA, é possível moni
 
 ### Análise Preditiva de Riscos
 
-A IA pode prever os maiores riscos de um projeto – sejam eles financeiros, relacionados a suprimentos ou à execução – e oferecer alternativas antes que os problemas se concretizem. Essa capacidade preditiva é um diferencial competitivo, especialmente para construtoras de pequeno porte que não podem arcar com grandes imprevistos.
+A IA pode prever os maiores riscos de um projeto, sejam eles financeiros, relacionados a suprimentos ou à execução, e oferecer alternativas antes que os problemas se concretizem. Essa capacidade preditiva é um diferencial competitivo, especialmente para construtoras de pequeno porte que não podem arcar com grandes imprevistos.
 
 ## IA no Controle de Custos para Construtoras de Pequeno Porte
 

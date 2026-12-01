@@ -94,6 +94,6 @@ Os agentes de IA não são apenas uma ferramenta tecnológica; são um catalisad
 ### Referências Bibliográficas
 
 [1] Prognum. Menos de 19% das empresas do mercado imobiliário no Brasil utilizam IA em seus processos. Disponível em: [https://prognum.com.br/menos-de-19-das-empresas-do-mercado-imobiliario-no-brasil-utilizam-ia-em-seus-processos/](https://prognum.com.br/menos-de-19-das-empresas-do-mercado-imobiliario-no-brasil-utilizam-ia-em-seus-processos/). Acesso em: 19 abr. 2026.
-[2] Morada.ai. O que o “State of AI 2025” da McKinsey revela sobre agentes de IA — e por que o mercado imobiliário brasileiro pode sair na frente em 2026. Disponível em: [https://morada.ai/blog/state-of-ai-2025-agentes-de-ia-mercado-imobiliario/](https://morada.ai/blog/state-of-ai-2025-agentes-de-ia-mercado-imobiliario/). Acesso em: 19 abr. 2026.
+[2] Morada.ai. O que o “State of AI 2025” da McKinsey revela sobre agentes de IA, e por que o mercado imobiliário brasileiro pode sair na frente em 2026. Disponível em: [https://morada.ai/blog/state-of-ai-2025-agentes-de-ia-mercado-imobiliario/](https://morada.ai/blog/state-of-ai-2025-agentes-de-ia-mercado-imobiliario/). Acesso em: 19 abr. 2026.
 [3] Lais.ai. Lais, a IA mais avançada do mercado imobiliário. Disponível em: [https://www.lais.ai/](https://www.lais.ai/). Acesso em: 19 abr. 2026.
 [4] UsePlaza. Maya | A IA mais completa do mercado imobiliário. Disponível em: [https://www.useplaza.com.br/](https://www.useplaza.com.br/). Acesso em: 19 abr. 2026.

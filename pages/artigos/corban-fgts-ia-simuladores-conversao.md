@@ -96,7 +96,7 @@ Sim, é seguro. Os simuladores de IA utilizam algoritmos avançados e são progr
 
 [1] ABECIP. **Financiamento imobiliário pelo FGTS bate recorde em 2024 puxado pelo Minha Casa, Minha Vida (Folha de S.Paulo)**. Disponível em: https://www.abecip.org.br/imprensa/noticias/financiamento-imobiliario-pelo-fgts-bate-recorde-em-2024-puxado-pelo-minha-casa-minha-vida-folha-de-s-paulo. Acesso em: 19 abr. 2026.
 
-[2] VENDEAI TECNOLOGIA. **IA Consignado e Sistema Corban | VendeAI — Plataforma de IA para Correspondente Bancário**. Disponível em: https://vendeaitecnologia.com.br/. Acesso em: 19 abr. 2026.
+[2] VENDEAI TECNOLOGIA. **IA Consignado e Sistema Corban | VendeAI, Plataforma de IA para Correspondente Bancário**. Disponível em: https://vendeaitecnologia.com.br/. Acesso em: 19 abr. 2026.
 
 [3] ROYER, L. O. O FGTS e o mercado de títulos de base imobiliária: relações e tendências. **Cadernos Metrópole**, São Paulo, v. 18, n. 35, p. 13-32, jan./abr. 2016. Disponível em: https://www.scielo.br/j/cm/a/8M9phyhDFvSLd79xFzbkjNF/?lang=pt. Acesso em: 19 abr. 2026.
 

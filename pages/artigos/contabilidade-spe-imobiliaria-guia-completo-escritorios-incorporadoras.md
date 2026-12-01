@@ -30,7 +30,7 @@ A escolha do regime tributário é um dos pontos mais críticos na gestão de um
 
 ### Normas Contábeis Aplicáveis à Incorporação Imobiliária
 
-As SPEs imobiliárias devem seguir as normas contábeis brasileiras, com destaque para o Comitê de Pronunciamentos Contábeis (CPC) e as Orientações Técnicas (OTs). A OCPC 01 (R1) – Entidades de Incorporação Imobiliária é particularmente relevante, pois aborda o reconhecimento de receitas, custos e despesas específicas do setor. A conformidade com essas normas garante a fidedignidade das demonstrações financeiras e a transparência das operações. A adoção das IFRS (International Financial Reporting Standards) também é um ponto importante, especialmente para incorporadoras com aspirações de captação de recursos no mercado internacional.
+As SPEs imobiliárias devem seguir as normas contábeis brasileiras, com destaque para o Comitê de Pronunciamentos Contábeis (CPC) e as Orientações Técnicas (OTs). A OCPC 01 (R1), Entidades de Incorporação Imobiliária é particularmente relevante, pois aborda o reconhecimento de receitas, custos e despesas específicas do setor. A conformidade com essas normas garante a fidedignidade das demonstrações financeiras e a transparência das operações. A adoção das IFRS (International Financial Reporting Standards) também é um ponto importante, especialmente para incorporadoras com aspirações de captação de recursos no mercado internacional.
 
 ## Desafios e Melhores Práticas na Contabilidade de SPEs
 
@@ -79,6 +79,6 @@ A complexidade decorre da necessidade de escrituração contábil separada para 
 ## Referências Bibliográficas
 
 1.  COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS (CPC). **OCPC 01 (R1): Entidades de Incorporação Imobiliária**. Brasília, DF: CFC, 2010. Disponível em: [https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/normascontabeis/cpc/OCPC_01_R1_Consolidado.pdf](https://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/normascontabeis/cpc/OCPC_01_R1_Consolidado.pdf). Acesso em: 19 abr. 2026.
-2.  BATISTA, A. K. P.; MACHADO, L. S. Planejamento tributário em empresa da construção civil: O caso das sociedades de propósito específico (SPEs). **ConTexto – Contabilidade em Texto**, Porto Alegre, v. 21, n. 52, p. 101-118, jan./abr. 2021.
-3.  SCRAMIN, M. A. M. **Adoção do IFRS e CPCs no reconhecimento da receita e despesa em empresas de construção civil do ramo imobiliário: efeitos na qualidade das informações contábeis**. 2012. Dissertação (Mestrado em Ciências Contábeis) – Pontifícia Universidade Católica de São Paulo, São Paulo, 2012.
+2.  BATISTA, A. K. P.; MACHADO, L. S. Planejamento tributário em empresa da construção civil: O caso das sociedades de propósito específico (SPEs). **ConTexto, Contabilidade em Texto**, Porto Alegre, v. 21, n. 52, p. 101-118, jan./abr. 2021.
+3.  SCRAMIN, M. A. M. **Adoção do IFRS e CPCs no reconhecimento da receita e despesa em empresas de construção civil do ramo imobiliário: efeitos na qualidade das informações contábeis**. 2012. Dissertação (Mestrado em Ciências Contábeis), Pontifícia Universidade Católica de São Paulo, São Paulo, 2012.
 4.  BARBIERI ADVOGADOS. **Patrimônio De Afetação E SPE: Guia Completo De Proteção Na Incorporação Imobiliária**. 2025. Disponível em: [https://www.barbieriadvogados.com/patrimonio-de-afetacao-e-spe-guia-completo-de-protecao-na-incorporacao-imobiliaria-2025/](https://www.barbieriadvogados.com/patrimonio-de-afetacao-e-spe-guia-completo-de-protecao-na-incorporacao-imobiliaria-2025/). Acesso em: 19 abr. 2026.

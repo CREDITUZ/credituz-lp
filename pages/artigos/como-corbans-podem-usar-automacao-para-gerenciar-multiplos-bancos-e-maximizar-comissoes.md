@@ -46,7 +46,7 @@ A automação permite que um CORBAN integre os sistemas de diferentes bancos em 
 Sim, a automação pode aumentar as comissões de um CORBAN de diversas formas. Ao reduzir o tempo gasto em tarefas administrativas, a equipe pode focar mais em vendas e prospecção, aumentando o volume de negócios. Além disso, a eficiência operacional e a redução de erros contribuem para a satisfação do cliente e a fidelização, gerando mais indicações e oportunidades de negócio.
 
 ## Referências
-[1] ABECIP. Boletim Informativo de Crédito Imobiliário e Poupança – Janeiro de 2026. Disponível em: https://www.abecip.org.br/download?file=data-abecip-2026-01.pdf. Acesso em: 19 abr. 2026.
+[1] ABECIP. Boletim Informativo de Crédito Imobiliário e Poupança, Janeiro de 2026. Disponível em: https://www.abecip.org.br/download?file=data-abecip-2026-01.pdf. Acesso em: 19 abr. 2026.
 [2] RAUZEE. Como a tecnologia pode impactar a rotina dos correspondentes bancários?. Disponível em: https://rauzee.com/blog/como-a-tecnologia-pode-impactar-a-rotina-dos-correspondentes-bancarios/. Acesso em: 19 abr. 2026.
 [3] NEW CORBAN. Automatize sua Gestão de Vendas. Disponível em: https://newcorban.com.br/. Acesso em: 19 abr. 2026.
 [4] CELCOIN. Automatização no crédito em empresas não financeiras. Disponível em: https://www.celcoin.com.br/news/automatizacao-no-credito/. Acesso em: 19 abr. 2026.

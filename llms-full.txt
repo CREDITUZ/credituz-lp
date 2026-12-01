@@ -1,16 +1,16 @@
-# Credituz — Plataforma de análise de crédito, cobrança e financiamento com IA
+# Credituz: Plataforma de análise de crédito, cobrança e financiamento com IA
 
 > A Credituz é uma plataforma de análise de crédito, cobrança e financiamento com IA. O fluxo principal é Análise → Política → Decisão → CRM → Monitoramento → Cobrança. O Credituz Score permite consultas avulsas e o embedded credit, sob consulta, soma simulação e originação multibanco.
 
 ## Páginas canônicas dos produtos
 
-- [Análise de crédito com IA](https://credituz.ai/pages/analise-de-credito-com-ia.html) — página canônica da categoria e do posicionamento de análise e decisão de crédito.
-- [Credituz vs GYRA+](https://credituz.ai/pages/credituz-vs-gyra.html) — comparação factual baseada em páginas públicas oficiais, atualizada em setembro de 2026.
-- [Credituz OS](https://credituz.ai/pages/credituz-os.html) — análise, política de crédito, CRM de crédito, cobrança e recebíveis.
+- [Análise de crédito com IA](https://credituz.ai/pages/analise-de-credito-com-ia.html), página canônica da categoria e do posicionamento de análise e decisão de crédito.
+- [Credituz vs GYRA+](https://credituz.ai/pages/credituz-vs-gyra.html), comparação factual baseada em páginas públicas oficiais, atualizada em setembro de 2026.
+- [Credituz OS](https://credituz.ai/pages/credituz-os.html), análise, política de crédito, CRM de crédito, cobrança e recebíveis.
 - [Embedded credit](https://credituz.ai/pages/corban-ai.html): simulação multibanco, pedido de crédito e CRM Corban, sob consulta com o time comercial
 - [Credituz Service](https://credituz.ai/pages/enterprise.html): produtos combinados, contratos, assinatura, cartório digital, API, White Label, SSO e soluções sob medida.
 - [White Label](https://credituz.ai/white-label.html): o parceiro oferece a plataforma (CRM, simulação de crédito multibanco, contratos e cobrança) com a própria marca; a originação de crédito é feita pela Credituz como correspondente bancário. Linhas incluídas: financiamento imobiliário, crédito para construção, home equity e auto equity. Consórcio, carta de crédito contemplada, crédito pessoal e capital de giro não fazem parte da oferta padrão.
-- [Credituz Score](https://credituz.ai/pages/credituz-score.html) — análise avulsa sem mensalidade.
+- [Credituz Score](https://credituz.ai/pages/credituz-score.html), análise avulsa sem mensalidade.
 
 - Canonical: https://credituz.ai/
 - Language: pt-BR
@@ -145,7 +145,7 @@ O Credituz OS (R$ 297/mês no contrato anual ou R$ 347/mês no mensal) reúne an
 As 5 análises incluídas podem ser de PF ou PJ e são análises avançadas, com score Boa Vista. Cada análise adicional custa R$ 24,90 (PF) ou R$ 29,90 (PJ), cobrada na fatura do mês. Análises não usadas não acumulam para o mês seguinte.
 
 ### O que conta como uma cobrança na Credituz?
-Uma cobrança é uma régua completa, e não um envio isolado. Ela inclui até 3 datas configuráveis — por exemplo, D-3, D0 e D+3 — em WhatsApp e e-mail.
+Uma cobrança é uma régua completa, e não um envio isolado. Ela inclui até 3 datas configuráveis, por exemplo, D-3, D0 e D+3, em WhatsApp e e-mail.
 
 ### Quantos contatos uma cobrança pode gerar?
 Com 3 datas e 2 canais, uma cobrança pode gerar até 6 contatos automatizados.
@@ -168,7 +168,7 @@ A análise avulsa no Credituz Score tem valor sob consulta com o time comercial.
 
 ---
 
-# Blog Credituz — Conteúdo completo
+# Blog Credituz: Conteúdo completo
 
 > 135 artigos sobre IA, crédito, gestão e vendas no mercado imobiliário brasileiro. Cada artigo tem versão markdown em https://credituz.ai/pages/artigos/SLUG.md
 
@@ -310,7 +310,7 @@ A análise avulsa no Credituz Score tem valor sob consulta com o time comercial.
 - Markdown: https://credituz.ai/pages/artigos/credituz-vs-hubspot-imobiliarias-automacao-crm.md
 - Resumo: Análise das funcionalidades de automação, CRM, IA e crédito de HubSpot e Credituz e de como as duas plataformas trabalham juntas no mercado imobiliário.
 
-### Chatbot imobiliário: Credituz vs ManyChat vs Typebot — qual converte mais?
+### Chatbot imobiliário: Credituz vs ManyChat vs Typebot, qual converte mais?
 - URL: https://credituz.ai/pages/artigos/chatbot-imobiliario-credituz-vs-manychat-vs-typebot.html
 - Markdown: https://credituz.ai/pages/artigos/chatbot-imobiliario-credituz-vs-manychat-vs-typebot.md
 - Resumo: Análise comparativa de plataformas de IA para o mercado imobiliário e crédito: Credituz, ManyChat e Typebot.

@@ -74,7 +74,7 @@ Os principais benefícios incluem a redução da taxa de inadimplência, a otimi
 
 [1] Neofin. **Sistema de Cobrança Automatizado Para Loteadoras**. Disponível em: <https://www.neofin.com.br/solucoes-para-loteadoras>. Acesso em: 19 abr. 2026.
 
-[2] ABECIP. **Inadimplência recorde afeta diretamente o mercado imobiliário – Veja Negócios**. Disponível em: <https://www.abecip.org.br/imprensa/noticias/inadimplencia-recorde-afeta-diretamente-o-mercado-imobiliario-veja-negocios>. Acesso em: 19 abr. 2026.
+[2] ABECIP. **Inadimplência recorde afeta diretamente o mercado imobiliário, Veja Negócios**. Disponível em: <https://www.abecip.org.br/imprensa/noticias/inadimplencia-recorde-afeta-diretamente-o-mercado-imobiliario-veja-negocios>. Acesso em: 19 abr. 2026.
 
 [3] ABECIP. **Financiamento imobiliário tem menor nível de inadimplência em 18 anos**. Disponível em: <https://www.abecip.org.br/imprensa/noticias/financiamento-imobiliario-tem-menor-nivel-de-inadimplencia-em-18-anos-a-tribuna>. Acesso em: 19 abr. 2026.
 

@@ -93,7 +93,7 @@ A IA pode refinar as campanhas de Meta Ads de diversas maneiras:
 
 A integração permite a criação de fluxos de trabalho automatizados que conectam a captação de leads nos Meta Ads com a qualificação e nutrição por IA:
 
-*   **Captura e Qualificação Imediata:** Um lead gerado por um anúncio de Meta Ads pode ser instantaneamente avaliado por um sistema de IA, que atribui uma pontuação e o direciona para o próximo passo no funil – seja um chatbot para atendimento inicial ou diretamente para a equipe de vendas, se for um lead "quente".
+*   **Captura e Qualificação Imediata:** Um lead gerado por um anúncio de Meta Ads pode ser instantaneamente avaliado por um sistema de IA, que atribui uma pontuação e o direciona para o próximo passo no funil, seja um chatbot para atendimento inicial ou diretamente para a equipe de vendas, se for um lead "quente".
 *   **Retargeting Inteligente:** A IA pode identificar leads que interagiram com os anúncios, mas não converteram, e acionar campanhas de retargeting personalizadas nos Meta Ads, com mensagens específicas para superar objeções ou oferecer incentivos. Isso aumenta as chances de reengajamento e conversão.
 *   **Análise Pós-Venda:** A IA pode analisar o comportamento dos leads após a conversão, fornecendo insights valiosos sobre o perfil dos compradores e o que os motivou a fechar negócio. Essas informações retroalimentam as estratégias de Meta Ads e IA, aprimorando continuamente a **geração de leads qualificados**.
 

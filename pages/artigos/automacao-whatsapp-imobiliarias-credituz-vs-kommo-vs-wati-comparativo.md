@@ -97,4 +97,4 @@ Na Credituz, o WhatsApp é um dos canais da régua de cobrança com IA, ao lado 
 [1] IBGE. Pesquisa Nacional por Amostra de Domicílios Contínua (PNADC). Disponível em: [https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html](https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html). Acesso em: 20 abr. 2026.
 [2] Statista. Número de usuários de WhatsApp no Brasil. Disponível em: [https://www.statista.com/statistics/1230000/whatsapp-users-brazil/](https://www.statista.com/statistics/1230000/whatsapp-users-brazil/). Acesso em: 20 abr. 2026.
 [3] BACEN. Relatório de Estabilidade Financeira. Disponível em: [https://www.bcb.gov.br/publicacoes/relatorioestabilidade](https://www.bcb.gov.br/publicacoes/relatorioestabilidade). Acesso em: 20 abr. 2026.
-[4] Credituz. Credituz AI – AI-First Real Estate. Disponível em: [https://credituz.ai/](https://credituz.ai/). Acesso em: 20 abr. 2026).
+[4] Credituz. Credituz AI, AI-First Real Estate. Disponível em: [https://credituz.ai/](https://credituz.ai/). Acesso em: 20 abr. 2026).

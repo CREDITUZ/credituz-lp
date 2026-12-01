@@ -90,7 +90,7 @@ A automação de WhatsApp com IA é uma realidade indispensável para imobiliár
     **URL:** https://www.imobtotal.com.br/whats-imobtotal-inteligencia-artificial
     **Autor:** ImobTotal
     **Ano:** 2025
-3.  **Título:** Automação Imobiliária com IA — Atendimento & Gestão de Documentos
+3.  **Título:** Automação Imobiliária com IA, Atendimento & Gestão de Documentos
     **URL:** https://www.aegisai.com.br/automacao-imobiliaria
     **Autor:** Aegis AI
     **Ano:** 2025

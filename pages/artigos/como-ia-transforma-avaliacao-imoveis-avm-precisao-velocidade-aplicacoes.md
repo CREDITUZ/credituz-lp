@@ -90,7 +90,7 @@ A Credituz, atenta a essas transformações, busca integrar as mais recentes ino
 
 ## Referências
 
-[1] ABECIP. Inteligência Artificial avança no mercado imobiliário, mas não substitui o corretor aponta estudo – Papo Imobiliário. Disponível em: [https://www.abecip.org.br/imprensa/noticias/inteligencia-artificial-avanca-no-mercado-imobiliario-mas-nao-substitui-o-corretor-aponta-estudo-papo-imobiliario](https://www.abecip.org.br/imprensa/noticias/inteligencia-artificial-avanca-no-mercado-imobiliario-mas-nao-substitui-o-corretor-aponta-estudo-papo-imobiliario). Acesso em: 19 abr. 2026.
+[1] ABECIP. Inteligência Artificial avança no mercado imobiliário, mas não substitui o corretor aponta estudo, Papo Imobiliário. Disponível em: [https://www.abecip.org.br/imprensa/noticias/inteligencia-artificial-avanca-no-mercado-imobiliario-mas-nao-substitui-o-corretor-aponta-estudo-papo-imobiliario](https://www.abecip.org.br/imprensa/noticias/inteligencia-artificial-avanca-no-mercado-imobiliario-mas-nao-substitui-o-corretor-aponta-estudo-papo-imobiliario). Acesso em: 19 abr. 2026.
 
 [2] BRAIN Inteligência Estratégica. Inteligência Artificial nas empresas e no mercado imobiliário. Disponível em: [https://cdn.abrainc.org.br/files/2023/6/BRAIN-FILI-Inteligencia-Artificial-VF1.pdf](https://cdn.abrainc.org.br/files/2023/6/BRAIN-FILI-Inteligencia-Artificial-VF1.pdf). Acesso em: 19 abr. 2026.
 

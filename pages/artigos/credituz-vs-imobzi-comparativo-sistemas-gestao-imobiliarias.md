@@ -87,9 +87,9 @@ Sim. Para gestão completa de CRM e ERP com histórico comprovado e funcionalida
 
 ## Referências Bibliográficas
 
-[1] Credituz. **Credituz AI – AI-First Real Estate | Crédito Imobiliário com IA**. Disponível em: https://credituz.ai/. Acesso em: 20 abr. 2026.
+[1] Credituz. **Credituz AI, AI-First Real Estate | Crédito Imobiliário com IA**. Disponível em: https://credituz.ai/. Acesso em: 20 abr. 2026.
 [2] Imobzi. **Site e Sistema para Imobiliária e Cobrança Recorrente | Imobzi**. Disponível em: https://www.imobzi.com/. Acesso em: 20 abr. 2026.
 [3] Banco Central do Brasil. **Informações do Mercado Imobiliário**. Disponível em: https://www.bcb.gov.br/estatisticas/mercadoimobiliario. Acesso em: 20 abr. 2026.
-[4] ABECIP. **Indicadores – Financiamento**. Disponível em: https://www.abecip.org.br/credito-imobiliario/indicadores/financiamento. Acesso em: 20 abr. 2026.
+[4] ABECIP. **Indicadores, Financiamento**. Disponível em: https://www.abecip.org.br/credito-imobiliario/indicadores/financiamento. Acesso em: 20 abr. 2026.
 [5] ALMEIDA, R. P.; AMANO, F. H. F.; TUPY, I. S. **Mercados imobiliários e rede urbana no Brasil**. Revista Brasileira de Estudos Urbanos e Regionais, v. 24, n. 1, p. 1-20, 2022. Disponível em: https://www.scielo.br/j/rbeur/a/5zQLXsxDPv55CWq7CJV447P/. Acesso em: 20 abr. 2026.
 [6] IBGE. **Habitação**. Disponível em: https://www.ibge.gov.br/estatisticas/sociais/habitacao.html. Acesso em: 20 abr. 2026.

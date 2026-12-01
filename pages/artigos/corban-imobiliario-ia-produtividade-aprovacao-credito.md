@@ -31,7 +31,7 @@ Sistemas de IA podem ser treinados para extrair informações de documentos, com
 
 ### 2. Análise Preditiva de Crédito
 
-Algoritmos de IA podem analisar um vasto conjunto de dados do cliente – histórico financeiro, perfil de consumo, informações de mercado – para prever a probabilidade de aprovação de crédito. Essa análise preditiva permite que o CORBAN direcione seus esforços para clientes com maior potencial, aumentando a **taxa de aprovação de crédito** e otimizando o tempo da equipe. A IA também pode identificar rapidamente perfis de risco, evitando que o CORBAN invista tempo em propostas com baixa chance de sucesso.
+Algoritmos de IA podem analisar um vasto conjunto de dados do cliente, histórico financeiro, perfil de consumo, informações de mercado, para prever a probabilidade de aprovação de crédito. Essa análise preditiva permite que o CORBAN direcione seus esforços para clientes com maior potencial, aumentando a **taxa de aprovação de crédito** e otimizando o tempo da equipe. A IA também pode identificar rapidamente perfis de risco, evitando que o CORBAN invista tempo em propostas com baixa chance de sucesso.
 
 ### 3. Personalização da Oferta de Crédito
 

@@ -39,7 +39,6 @@ Para análise, política interna, CRM de crédito e cobrança, o [Credituz OS](h
 ## Indicadores divulgados
 
 - conectada às maiores instituições financeiras do país;
-- mais de 40 operações usando a infraestrutura Credituz.
 
 ## Links
 

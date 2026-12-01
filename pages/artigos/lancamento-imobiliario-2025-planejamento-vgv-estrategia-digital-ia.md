@@ -67,7 +67,7 @@ Para se manterem competitivas, as incorporadoras devem investir em conhecimento,
 
 1.  **Título:** Mercado imobiliário fechou quarto trimestre de 2025 com recordes em lançamentos e vendas
     **URL:** https://cbic.org.br/mercado-imobiliario-fechou-quarto-trimestre-de-2025-com-recordes-em-lancamentos-e-vendas/
-    **Autor:** CBIC – Câmara Brasileira da Indústria da Construção
+    **Autor:** CBIC, Câmara Brasileira da Indústria da Construção
     **Ano:** 2026
 2.  **Título:** Mercado imobiliário cresce 10% em 2025 e prevê queda da taxa Selic para estimular lançamentos em 2026
     **URL:** https://www.cimentoitambe.com.br/mercado-imobiliario-cresce-10-em-2025-e-preve-queda-da-taxa-selic-para-estimular-lancamentos-em-2026/

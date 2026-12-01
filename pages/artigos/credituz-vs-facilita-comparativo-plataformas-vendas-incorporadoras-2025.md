@@ -94,6 +94,6 @@ No Credituz OS, cada análise avançada (PF ou PJ) usa score Boa Vista e é deci
 
 [2] FACILITA. Facilita Vendas Incorporadora. Goiânia: Facilita, 2024. Disponível em: https://www.appfacilita.com/facilita-vendas-incorporadora/. Acesso em: 20 abr. 2026.
 
-[3] CREDITUZ. Credituz AI — AI-First Real Estate. São Paulo: Credituz, 2026. Disponível em: https://credituz.ai/. Acesso em: 20 abr. 2026.
+[3] CREDITUZ. Credituz AI, AI-First Real Estate. São Paulo: Credituz, 2026. Disponível em: https://credituz.ai/. Acesso em: 20 abr. 2026.
 
 [4] BANCO CENTRAL DO BRASIL (BACEN). Informações do Mercado Imobiliário. Brasília: BACEN, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/mercadoimobiliario. Acesso em: 20 abr. 2026.
