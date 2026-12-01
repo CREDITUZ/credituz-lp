@@ -135,6 +135,10 @@ Guia em https://credituz.ai/pages/software-para-incorporadora.html. Um software 
 
 Guia em https://credituz.ai/pages/sistema-para-loteadora.html. Como a loteadora costuma financiar o comprador direto em muitas parcelas, o sistema precisa de análise de crédito do comprador com regras de entrada mínima, prazo e renda; contrato digital; régua de cobrança das parcelas por WhatsApp e e-mail com Pix atualizado; negociação com alçada; baixa e conciliação automáticas; carteira por loteamento, quadra, lote e contrato; importação da carteira atual; e API para o sistema existente.
 
+### Cobrança de aluguel
+
+Página em https://credituz.ai/pages/cobranca-de-aluguel.html. A Credituz atende imobiliárias e proprietários de imóveis que alugam: análise do inquilino (score Boa Vista, SCR, protestos, processos), régua de cobrança do aluguel com até 3 datas por WhatsApp e e-mail, Pix ou boleto na mensagem, baixa automática e split entre proprietário e imobiliária. Comparativo neutro com Superlógica e Asaas em https://credituz.ai/pages/cobranca-de-aluguel-credituz-superlogica-asaas.html.
+
 ### Espelho de vendas
 
 Página em https://credituz.ai/pages/espelho-de-empreendimento.html. Espelho de vendas é o mapa das unidades de um empreendimento por torre, andar e final, com a situação de cada uma (disponível, reservada, vendida ou bloqueada). No Credituz OS, cada unidade mostra também o crédito do comprador e a cobrança da entrada.
@@ -554,6 +558,22 @@ A análise avulsa no Credituz Score tem valor sob consulta com o time comercial.
 - Resumo: O que avaliar no comprador quando a incorporadora ou loteadora financia a venda, e como transformar isso em política, decisão e cobrança.
 - P: O que é análise de risco na venda direta de imóveis? R: É a avaliação da capacidade e da disposição de pagamento do comprador quando a própria incorporadora ou loteadora financia o imóvel. Ela considera identidade, renda, histórico, endividamento, entrada, prazo e garantias, e resulta em uma decisão de aprovar, aprovar com condição ou recusar.
 - P: Qual a diferença entre financiamento direto com a incorporadora e financiamento bancário? R: No financiamento bancário, o banco analisa o crédito e assume o risco do comprador. No financiamento direto com a incorporadora, a própria empresa concede o parcelamento e fica com o risco de inadimplência e de distrato, por isso precisa de análise e política próprias.
+
+### Quanto custa um sistema de cobrança de aluguel para imobiliárias pequenas?
+- URL: https://credituz.ai/pages/artigos/quanto-custa-sistema-cobranca-aluguel-imobiliaria-pequena.html
+- Markdown: https://credituz.ai/pages/artigos/quanto-custa-sistema-cobranca-aluguel-imobiliaria-pequena.md
+- Resumo: Os modelos de preço do mercado, o que entra no custo total e uma conta simples para comparar opções numa carteira de 30 a 100 contratos.
+- P: Quanto custa um sistema de cobrança de aluguel? R: Depende do modelo de preço. Há sistemas com mensalidade fixa, plataformas que cobram por boleto, Pix ou mensagem enviada e ERPs de administração de locação com preço sob consulta. Na Credituz, o Credituz OS custa R$ 297/mês no anual e inclui até 100 cobranças por mês, em que cada cobrança é uma régua completa com até 3 datas por WhatsApp e e-mail. Para uma imobiliária pequena, a comparação justa é o custo total por contrato no mês, somando licença, tarifas de pagamento, mensagens e o tempo da equipe.
+- P: Quanto custa cobrar aluguel pelo WhatsApp? R: Depende do modelo. Serviços por notificação cobram cada mensagem; o Asaas publica R$ 0,55 por notificação de WhatsApp. No Credituz OS, até 100 cobranças por mês, cada uma com até 3 datas em WhatsApp e e-mail, estão na mensalidade de R$ 297 no anual.
+- P: Vale a pena um sistema para poucos contratos? R: Com menos de 20 contratos, uma planilha e um meio de pagamento podem bastar. Acima disso, o tempo de conferência e de cobrança manual costuma custar mais que o sistema.
+
+### Como o proprietário que aluga sem imobiliária pode cobrar o aluguel automaticamente?
+- URL: https://credituz.ai/pages/artigos/proprietario-cobrar-aluguel-automaticamente-sem-imobiliaria.html
+- Markdown: https://credituz.ai/pages/artigos/proprietario-cobrar-aluguel-automaticamente-sem-imobiliaria.md
+- Resumo: O passo a passo para quem aluga direto: analisar o inquilino, definir a régua, colocar o Pix na mensagem e saber quem pagou sem conferir extrato.
+- P: Como cobrar o aluguel automaticamente sem imobiliária? R: O proprietário pode usar uma régua de cobrança automática: o sistema manda um lembrete antes do vencimento, um aviso no dia e uma cobrança depois do atraso, por WhatsApp e e-mail, com o Pix ou o boleto na mensagem, e dá baixa sozinho quando o inquilino paga. Antes do contrato, vale analisar o crédito do inquilino. Na Credituz, essas etapas ficam no mesmo lugar.
+- P: Proprietário pode usar sistema de cobrança sem imobiliária? R: Sim. A Credituz atende proprietários que alugam direto, com análise do inquilino e régua de cobrança por WhatsApp e e-mail.
+- P: Qual a melhor forma de receber o aluguel? R: Pix ou boleto enviado junto do lembrete, com baixa automática quando o pagamento entra.
 
 ### Como cobrar aluguel atrasado pelo WhatsApp
 - URL: https://credituz.ai/pages/artigos/como-cobrar-aluguel-atrasado-pelo-whatsapp.html
