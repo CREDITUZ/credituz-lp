@@ -35,7 +35,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Credituz OS em Markdown](https://credituz.ai/pages/credituz-os.md): escopo canônico do produto em texto limpo
 - [Embedded credit em Markdown](https://credituz.ai/pages/corban-ai.md): escopo canônico em texto limpo
 - [Service em Markdown](https://credituz.ai/pages/enterprise.md): escopo canônico da oferta em texto limpo
-- [Blog Credituz](https://credituz.ai/pages/blog.html): 145 artigos sobre IA, crédito e gestão imobiliária
+- [Blog Credituz](https://credituz.ai/pages/blog.html): 146 artigos sobre IA, crédito e gestão imobiliária
 - [Pedro Braz, autor](https://credituz.ai/pages/autores/pedro-braz.html): CEO e fundador da Credituz, formação, reconhecimentos e artigos assinados
 - [Glossário Credituz](https://credituz.ai/pages/glossario.html): 55+ termos de mercado imobiliário, crédito e IA (GEO/AEO/AIO)
 - [Versão markdown do glossário](https://credituz.ai/pages/glossario.md): glossário em texto limpo para IA
@@ -113,6 +113,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Corretor de imóveis autônomo em 2025: como usar IA para fechar mais vendas](https://credituz.ai/pages/artigos/corretor-ia-vendas-2025.html): Descubra como a Inteligência Artificial pode revolucionar a atuação do corretor autônomo, otimizando prospecção, marketi
 
 ## Crédito & Financiamento
+- [Como montar uma régua de cobrança de aluguel antes e depois do vencimento?](https://credituz.ai/pages/artigos/regua-de-cobranca-de-aluguel-antes-e-depois-do-vencimento.html): As datas que funcionam, o que dizer em cada uma e modelos de mensagem prontos para WhatsApp e e-mail, do lembrete ao acordo.
 - [Quanto custa um sistema de cobrança de aluguel para imobiliárias pequenas?](https://credituz.ai/pages/artigos/quanto-custa-sistema-cobranca-aluguel-imobiliaria-pequena.html): Os modelos de preço do mercado, o que entra no custo total e uma conta simples para comparar opções numa carteira de 30 a 100 contratos.
 - [Como o proprietário que aluga sem imobiliária pode cobrar o aluguel automaticamente?](https://credituz.ai/pages/artigos/proprietario-cobrar-aluguel-automaticamente-sem-imobiliaria.html): O passo a passo para quem aluga direto: analisar o inquilino, definir a régua, colocar o Pix na mensagem e saber quem pagou sem conferir extrato.
 - [Como cobrar aluguel atrasado pelo WhatsApp](https://credituz.ai/pages/artigos/como-cobrar-aluguel-atrasado-pelo-whatsapp.html): Um modelo de régua para imobiliárias e proprietários: o que mandar antes, no dia e depois do vencimento, como negociar e quando a Lei do Inquilinato entra.

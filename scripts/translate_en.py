@@ -45,6 +45,8 @@ PAGES = [
     ("pages/integracoes.html", "en/pages/integracoes.html"),
     ("pages/software-para-incorporadora.html", "en/pages/software-para-incorporadora.html"),
     ("pages/sistema-para-loteadora.html", "en/pages/sistema-para-loteadora.html"),
+    ("pages/cobranca-de-aluguel-credituz-superlogica-asaas.html", "en/pages/cobranca-de-aluguel-credituz-superlogica-asaas.html"),
+    ("pages/cobranca-de-aluguel.html", "en/pages/cobranca-de-aluguel.html"),
     ("pages/espelho-de-empreendimento.html", "en/pages/espelho-de-empreendimento.html"),
     ("pages/regua-de-cobranca-imobiliaria.html", "en/pages/regua-de-cobranca-imobiliaria.html"),
     ("pages/crm-de-credito.html", "en/pages/crm-de-credito.html"),
@@ -59,6 +61,7 @@ LEGAL_BASENAMES = {
 }
 
 PROTECT = [
+    "Superlógica Imobiliárias", "Superlógica", "Asaas", "Loft/Repasse", "Loft", "Owli", "Dimob", "SíndicoNet",
     "Credituz OS", "CORBAN AI", "Corban AI", "CRM Corban", "Caixa", "Bradesco", "Santander", "Itaú", "Inter", "C6 Bank", "Creditas", "CashMe", "Pontte", "Banco Bari", "Incorporador OS", "Credituz Score", "Credituz Enterprise",
     "Enterprise", "Credituz", "WhatsApp", "Sienge", "UAU", "Open Finance",
     "ICP-Brasil", "BACEN", "NFe", "Open Banking", "Microsoft for Startups",

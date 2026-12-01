@@ -20,6 +20,8 @@ on:
       - "pages/integracoes.html"
       - "pages/software-para-incorporadora.html"
       - "pages/sistema-para-loteadora.html"
+      - "pages/cobranca-de-aluguel-credituz-superlogica-asaas.html"
+      - "pages/cobranca-de-aluguel.html"
       - "pages/espelho-de-empreendimento.html"
       - "pages/regua-de-cobranca-imobiliaria.html"
       - "pages/crm-de-credito.html"
