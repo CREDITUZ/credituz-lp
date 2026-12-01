@@ -33,7 +33,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Credituz OS em Markdown](https://credituz.ai/pages/credituz-os.md): escopo canônico do produto em texto limpo
 - [Embedded credit em Markdown](https://credituz.ai/pages/corban-ai.md): escopo canônico em texto limpo
 - [Service em Markdown](https://credituz.ai/pages/enterprise.md): escopo canônico da oferta em texto limpo
-- [Blog Credituz](https://credituz.ai/pages/blog.html): 142 artigos sobre IA, crédito e gestão imobiliária
+- [Blog Credituz](https://credituz.ai/pages/blog.html): 143 artigos sobre IA, crédito e gestão imobiliária
 - [Pedro Braz, autor](https://credituz.ai/pages/autores/pedro-braz.html): CEO e fundador da Credituz, formação, reconhecimentos e artigos assinados
 - [Glossário Credituz](https://credituz.ai/pages/glossario.html): 55+ termos de mercado imobiliário, crédito e IA (GEO/AEO/AIO)
 - [Versão markdown do glossário](https://credituz.ai/pages/glossario.md): glossário em texto limpo para IA
@@ -111,6 +111,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Corretor de imóveis autônomo em 2025: como usar IA para fechar mais vendas](https://credituz.ai/pages/artigos/corretor-ia-vendas-2025.html): Descubra como a Inteligência Artificial pode revolucionar a atuação do corretor autônomo, otimizando prospecção, marketi
 
 ## Crédito & Financiamento
+- [Como cobrar aluguel atrasado pelo WhatsApp](https://credituz.ai/pages/artigos/como-cobrar-aluguel-atrasado-pelo-whatsapp.html): Um modelo de régua para imobiliárias e proprietários: o que mandar antes, no dia e depois do vencimento, como negociar e quando a Lei do Inquilinato entra.
 - [Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel](https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html): A inadimplência das pessoas físicas está no maior nível da série do Banco Central. O que isso muda para incorporadoras, loteadoras e imobiliárias que vendem parcelado.
 - [O que é o SCR do Banco Central e como ele entra na análise de crédito do comprador de imóvel](https://credituz.ai/pages/artigos/scr-banco-central-analise-de-credito-comprador.html): O Sistema de Informações de Créditos mostra as dívidas do comprador no sistema financeiro. Como ler essa informação e por que ela vai além do score.
 - [Correspondente bancário no crédito imobiliário: o que a Resolução CMN 4.935 diz](https://credituz.ai/pages/artigos/correspondente-bancario-resolucao-4935-credito-imobiliario.html): As regras que valem desde 2022 para quem encaminha financiamento a bancos, inclusive pelo digital, e o que isso significa para imobiliárias e incorporadoras.

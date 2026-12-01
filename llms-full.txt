@@ -555,6 +555,14 @@ A análise avulsa no Credituz Score tem valor sob consulta com o time comercial.
 - P: O que é análise de risco na venda direta de imóveis? R: É a avaliação da capacidade e da disposição de pagamento do comprador quando a própria incorporadora ou loteadora financia o imóvel. Ela considera identidade, renda, histórico, endividamento, entrada, prazo e garantias, e resulta em uma decisão de aprovar, aprovar com condição ou recusar.
 - P: Qual a diferença entre financiamento direto com a incorporadora e financiamento bancário? R: No financiamento bancário, o banco analisa o crédito e assume o risco do comprador. No financiamento direto com a incorporadora, a própria empresa concede o parcelamento e fica com o risco de inadimplência e de distrato, por isso precisa de análise e política próprias.
 
+### Como cobrar aluguel atrasado pelo WhatsApp
+- URL: https://credituz.ai/pages/artigos/como-cobrar-aluguel-atrasado-pelo-whatsapp.html
+- Markdown: https://credituz.ai/pages/artigos/como-cobrar-aluguel-atrasado-pelo-whatsapp.md
+- Resumo: Um modelo de régua para imobiliárias e proprietários: o que mandar antes, no dia e depois do vencimento, como negociar e quando a Lei do Inquilinato entra.
+- P: Como cobrar aluguel atrasado pelo WhatsApp? R: Use uma régua com mensagens em datas definidas: um lembrete antes do vencimento, um aviso no dia e cobranças depois do atraso, sempre com o valor, a data e o Pix ou boleto na própria mensagem. Mantenha o tom respeitoso, registre cada contato e ofereça um caminho de negociação. Se o atraso persistir, a Lei do Inquilinato permite rescindir a locação por falta de pagamento e cobrar os aluguéis na mesma ação.
+- P: Posso cobrar aluguel atrasado pelo WhatsApp? R: Sim. O WhatsApp é um canal comum de cobrança. Fale só com o inquilino e o fiador, com tom respeitoso, valor correto e sem expor a dívida a terceiros, e guarde o histórico das mensagens.
+- P: Quando posso entrar com ação de despejo por falta de pagamento? R: A Lei 8.245/1991 permite desfazer a locação por falta de pagamento do aluguel e encargos. O inquilino pode evitar a rescisão pagando o débito atualizado em 15 dias. Consulte um advogado para o seu caso.
+
 ### Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel
 - URL: https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html
 - Markdown: https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.md
