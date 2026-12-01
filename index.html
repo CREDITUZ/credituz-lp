@@ -449,6 +449,15 @@ footer {
     margin-bottom: 20px;
     font-weight: 600;
 }
+.footer-col h2.footer-col-title{
+    font-family: var(--font-sans);
+    font-size: 11px;
+    text-transform: none;
+    letter-spacing: 0.1em;
+    color: var(--paper);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
 .footer-col ul {
     list-style: none;
     display: flex;
@@ -574,6 +583,11 @@ footer {
 }
 .cookie-banner.show { transform: translateY(0); }
 .cookie-banner h5 {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+} .cookie-banner .cookie-title{
     font-family: var(--font-sans);
     font-size: 18px;
     font-weight: 500;
@@ -1012,7 +1026,7 @@ nav.on-dark .btn-beam::before {
 .nz-hero{background:linear-gradient(#fff,var(--nz-mist));padding:136px 0 104px}
 .nz-hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
 .nz-hero-copy{display:flex;flex-direction:column;gap:26px}
-.nz-hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-0.035em;font-weight:700}
+.nz-hero h1{font-size:clamp(34px,4.2vw,54px);line-height:1.06;letter-spacing:-0.03em;font-weight:700}
 .nz-hero-sub{font-size:19px;line-height:1.5;color:var(--nz-muted);max-width:30em}
 .nz-swap{display:flex;gap:28px;flex-wrap:wrap;padding-top:6px}
 .nz-swap small{display:block;font-size:13px;color:var(--nz-soft)}
@@ -1252,8 +1266,8 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
   <div class="nz-wrap nz-hero-grid">
     <div class="nz-hero-copy">
       <p class="nz-kicker">Para incorporadoras, loteadoras, construtoras e imobiliárias</p>
-      <h1>Análise de crédito, cobrança e financiamento com IA.</h1>
-      <p class="nz-hero-sub">Você vende o imóvel. A Credituz cuida do crédito e da cobrança de cada unidade.</p>
+      <h1>As maiores empresas do setor imobiliário operam com a tecnologia da Credituz.</h1>
+      <p class="nz-hero-sub">Análise de crédito, cobrança e financiamento com agentes de IA. Você vende e a Credituz cuida do crédito e da cobrança de cada unidade.</p>
       <div class="nz-row">
         <a href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=saas-credituzai" class="nz-btn nz-btn--pri" target="_blank" rel="noopener" data-track="cta_hero_primary">Começar com Credituz OS</a>
         <a href="https://wa.me/5511936209409" class="nz-btn nz-btn--sec" target="_blank" rel="noopener" data-track="cta_hero_demo">Falar com um especialista</a>
@@ -1569,7 +1583,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
             </div>
 
             <div class="footer-col">
-      <h4>Soluções</h4>
+      <h2 class="footer-col-title">Soluções</h2>
       <ul>
           <li><a href="/pages/credituz-score.html">Análise de crédito</a></li>
           <li><a href="/pages/crm-de-credito.html">CRM de crédito</a></li>
@@ -1579,7 +1593,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
   </div>
 
             <div class="footer-col">
-                <h4>Integrações</h4>
+                <h2 class="footer-col-title">Integrações</h2>
                 <ul>
                     <li><a href="./pages/integracoes.html">Todas as integrações</a></li>
                     <li><a href="./pages/integracoes.html#api">Compatibilidade via API</a></li>
@@ -1587,7 +1601,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
             </div>
 
             <div class="footer-col">
-                <h4>Setor imobiliário</h4>
+                <h2 class="footer-col-title">Setor imobiliário</h2>
                 <ul>
                     <li><a href="./pages/construtoras.html">Construtoras</a></li>
                     <li><a href="./pages/imobiliarias.html">Imobiliárias</a></li>
@@ -1597,7 +1611,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
             </div>
 
             <div class="footer-col">
-                <h4>Empresa</h4>
+                <h2 class="footer-col-title">Empresa</h2>
                 <ul>
                     <li><a href="./pages/blog.html">Blog</a></li>
                     <li><a href="./pages/glossario.html">Glossário</a></li>
@@ -1611,7 +1625,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
             </div>
 
             <div class="footer-col">
-                <h4>Legal</h4>
+                <h2 class="footer-col-title">Legal</h2>
                 <ul>
                     <li><a href="./pages/termos.html">Termos de Uso</a></li>
                     <li><a href="./pages/imprensa.html">Imprensa</a></li>
@@ -1656,7 +1670,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 
 <!-- COOKIE BANNER -->
 <div class="cookie-banner" id="cookieBanner">
-    <h5>Privacidade e cookies</h5>
+    <p class="cookie-title">Privacidade e cookies</p>
     <p>Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos para melhorar a experiência. Seus dados são tratados conforme a <a href="./pages/privacidade.html">Política de Privacidade</a> e a LGPD.</p>
     <div class="cookie-actions">
         <button class="primary" onclick="acceptCookies()">Aceitar todos</button>

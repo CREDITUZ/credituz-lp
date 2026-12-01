@@ -16,11 +16,11 @@ Credituz serves companies that need to make credit decisions, automate receivabl
 
 **Homepage kicker:** “The credit and collections team for your real estate operation.”
 
-**Homepage title:** “AI-powered credit analysis, collections and financing.”
+**Homepage title:** “The largest companies in the real estate sector run on Credituz technology.”
 
 **Before and after:** credit analysis in seconds (not days), automated collections (not manual), credit across several banks (not just one).
 
-**Subtitle:** “You sell the property. Credituz handles the credit and collections for every unit.”
+**Subtitle:** “Credit analysis, collections and financing with AI agents. You sell, and Credituz handles the credit and collections for every unit.”
 
 **Primary flow:** Analyze → Decide → Collect → Finance.
 

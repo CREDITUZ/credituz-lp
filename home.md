@@ -20,11 +20,11 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 
 **Chamada da home (kicker):** “Você vende o imóvel. A Credituz cuida do crédito e da cobrança.”
 
-**Título da home:** “Análise de crédito, cobrança e financiamento com IA.”
+**Título da home:** “As maiores empresas do setor imobiliário operam com a tecnologia da Credituz.”
 
 **Antes e depois:** análise de crédito em segundos (e não em dias), cobrança automática (e não manual), crédito em vários bancos (e não em um só).
 
-**Subtítulo:** “Você vende o imóvel. A Credituz cuida do crédito e da cobrança de cada unidade.”
+**Subtítulo:** “Análise de crédito, cobrança e financiamento com agentes de IA. Você vende e a Credituz cuida do crédito e da cobrança de cada unidade.”
 
 **Recorte de tempo:** do antes da reserva ao depois do vencimento.
 
