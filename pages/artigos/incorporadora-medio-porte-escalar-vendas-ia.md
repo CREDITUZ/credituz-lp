@@ -73,3 +73,5 @@ Sim, especialmente para incorporadoras menores, o uso de um agente de IA faz mui
 [2] HALK. **Agente de IA para Imobiliárias: Guia Completo 2026**. Disponível em: https://halk.io/blog/pt/agente-ia-imobiliarias. Acesso em: 19 abr. 2026.
 [3] HALK. **Quanto custa implementar um agente de IA em uma imobiliária**. Disponível em: https://halk.io/blog/pt/agente-ia-imobiliarias. Acesso em: 19 abr. 2026.
 [4] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). **Boletim Informativo**. Disponível em: https://www.abecip.org.br/. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

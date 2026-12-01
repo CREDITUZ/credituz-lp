@@ -110,3 +110,5 @@ Não. A Credituz é solução parceira de CRMs e ERPs como CV CRM, Kenlo, Sienge
 [4] Facilita CRM. _CRM Facilita_. Disponível em: [https://www.appfacilita.com/](https://www.appfacilita.com/). Acesso em: 20 abr. 2026.
 [5] ImobiBrasil. _CRM Imobiliário com Site, Funil de Vendas e IA_. Disponível em: [https://www.imobibrasil.com.br/](https://www.imobibrasil.com.br/). Acesso em: 20 abr. 2026.
 [6] Kenlo. _O Sistema Imobiliário Mais Usado do Brasil_. Disponível em: [https://www.kenlo.com.br/](https://www.kenlo.com.br/). Acesso em: 20 abr. 2026.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

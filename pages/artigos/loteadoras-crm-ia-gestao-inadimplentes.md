@@ -81,3 +81,5 @@ Os principais benefícios incluem a redução da taxa de inadimplência, a otimi
 [4] Banco Central do Brasil. **Informações do Mercado Imobiliário**. Disponível em: <https://www.bcb.gov.br/estatisticas/mercadoimobiliario>. Acesso em: 19 abr. 2026.
 
 [5] Matera. **Aumente a recuperação de crédito com IA: descubra clientes com propensão ao pagamento**. Disponível em: <https://www.matera.com/br/blog/descoberta-de-propensao-a-recuperacao-de-credito/>. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

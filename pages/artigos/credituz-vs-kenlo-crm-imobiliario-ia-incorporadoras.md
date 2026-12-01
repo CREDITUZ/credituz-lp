@@ -99,3 +99,5 @@ Na Credituz, cada análise avançada (PF ou PJ) usa score Boa Vista e é decidid
 [2] FUNDAÇÃO GETULIO VARGAS (FGV). Sondagem da Construção: Indicadores e Tendências. Rio de Janeiro: FGV IBRE, 2025.
 [3] BANCO CENTRAL DO BRASIL (BACEN). Relatório de Economia Bancária e Crédito Imobiliário. Brasília: BACEN, 2026.
 [4] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). Informativo Mensal de Crédito Imobiliário. São Paulo: ABECIP, 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

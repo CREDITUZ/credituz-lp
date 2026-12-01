@@ -82,3 +82,5 @@ Não diretamente. A Salesbox foca em inteligência de dados e priorização de l
 
 **3. Como a IA ajuda na venda de lotes?**
 A IA ajuda a priorizar os contatos com maior potencial de compra, a analisar o crédito do comprador com critérios consistentes e a conduzir a cobrança das parcelas por WhatsApp e e-mail, evitando que o cliente desista da compra por burocracia ou demora e reduzindo a inadimplência da carteira.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

@@ -151,3 +151,5 @@ A principal vantagem é a otimização tributária e a flexibilidade na captaç�
 [5] ARQUIS. Sociedade em conta de participação (SCP) nas incorporações imobiliárias. Disponível em: <https://www.arquis.com.br/blog/sociedade-em-conta-de-partipacao-scp-nas-incorporacoes>. Acesso em: 19 abr. 2026.
 
 [6] GG CONTABILIDADE. SCP na incorporação imobiliária: vantagens, riscos e como funciona. Disponível em: <https://ggcontabilidade.com/scp-na-incorporacao-imobiliaria/>. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

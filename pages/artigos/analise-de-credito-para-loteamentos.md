@@ -124,3 +124,5 @@ Aprovando com critério, acompanhando a carteira por safra e empreendimento, avi
 3. [Lei 9.514/1997 (alienação fiduciária de imóvel)](https://www.planalto.gov.br/ccivil_03/leis/l9514.htm) (Planalto)
 4. [10 anos do Mapa da Inadimplência](https://www.serasa.com.br/imprensa/10-anos-do-mapa-de-inadimplencia/) (Serasa, fev/2026)
 5. [Lei 8.078/1990 (Código de Defesa do Consumidor), art. 42](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) (Planalto)
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

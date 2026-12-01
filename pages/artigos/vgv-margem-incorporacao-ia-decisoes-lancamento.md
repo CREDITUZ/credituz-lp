@@ -52,3 +52,5 @@ Os principais benefícios incluem a seleção mais assertiva de terrenos, defini
 [2] ABECIP. **Informativos mensais**. Disponível em: https://www.abecip.org.br/imprensa/informativos-mensais. Acesso em: 19 abr. 2026.
 [3] FGV. **Viabilidade de Empreendimentos e Incorporações Imobiliárias**. Disponível em: https://educacao-executiva.fgv.br/cursos/online/curta-media-duracao-online/viabilidade-de-empreendimentos-e-incorporacoes-imobiliarias-2. Acesso em: 19 abr. 2026.
 [4] SEGIMOB. **IA e mercado imobiliário: dados revelam nova era de decisões inteligentes**. Disponível em: https://segimob.com/ia-e-mercado-imobiliario-dados-revelam-era-de-decisoes-inteligentes/. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

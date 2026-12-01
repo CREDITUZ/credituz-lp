@@ -138,3 +138,5 @@ Com monitoramento periódico da carteira, indicadores de inadimplência por safr
 4. [Lei 9.514/1997 (alienação fiduciária de imóvel)](https://www.planalto.gov.br/ccivil_03/leis/l9514.htm) (Planalto)
 5. [Lei 14.711/2023 (Marco Legal das Garantias)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14711.htm) (Planalto)
 6. [Lei 13.786/2018 (Lei do Distrato)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13786.htm) (Planalto)
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

@@ -126,6 +126,18 @@ Página oficial: [Credituz Service](https://credituz.ai/pages/enterprise.html).
 
 A Credituz não é limitada ao mercado imobiliário. A plataforma pode atender empresas que vendem a prazo, cobram de forma recorrente ou querem incorporar crédito à própria experiência. Existem páginas específicas para construtoras e incorporadoras e para imobiliárias, além do embedded credit, sob consulta, para operações de originação e embedded credit.
 
+### Software para incorporadora
+
+Guia em https://credituz.ai/pages/software-para-incorporadora.html. Um software para incorporadora precisa cobrir o intervalo entre a venda e o repasse: espelho de vendas com status comercial, de crédito e de cobrança por unidade; análise de crédito do comprador pela política da incorporadora; documentos pelo WhatsApp; contrato e assinatura digital; régua de cobrança da entrada com baixa e conciliação; financiamento em mais de um banco até o repasse; integração com o ERP e o CRM (como Sienge); indicadores da carteira. A Credituz não substitui o ERP nem o CRM: soma crédito, cobrança e financiamento e se conecta a eles.
+
+### Sistema para loteadora
+
+Guia em https://credituz.ai/pages/sistema-para-loteadora.html. Como a loteadora costuma financiar o comprador direto em muitas parcelas, o sistema precisa de análise de crédito do comprador com regras de entrada mínima, prazo e renda; contrato digital; régua de cobrança das parcelas por WhatsApp e e-mail com Pix atualizado; negociação com alçada; baixa e conciliação automáticas; carteira por loteamento, quadra, lote e contrato; importação da carteira atual; e API para o sistema existente.
+
+### Espelho de vendas
+
+Página em https://credituz.ai/pages/espelho-de-empreendimento.html. Espelho de vendas é o mapa das unidades de um empreendimento por torre, andar e final, com a situação de cada uma (disponível, reservada, vendida ou bloqueada). No Credituz OS, cada unidade mostra também o crédito do comprador e a cobrança da entrada.
+
 ## Planos e preços na home
 
 A home apresenta um único plano com preço público:

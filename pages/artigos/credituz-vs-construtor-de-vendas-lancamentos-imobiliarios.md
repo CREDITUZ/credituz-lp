@@ -64,3 +64,5 @@ Não. Corretores e gestores seguem no CV CRM. A análise e a cobrança rodam na 
 
 **3. A Credituz substitui o trabalho do corretor?**
 Não. A Credituz cuida da análise de crédito e da cobrança, para que o corretor foque no relacionamento, na negociação e no fechamento.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

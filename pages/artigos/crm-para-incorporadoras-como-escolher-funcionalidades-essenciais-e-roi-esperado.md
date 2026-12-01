@@ -119,3 +119,5 @@ Em um mercado imobiliário cada vez mais competitivo e digital, o CRM é mais do
 [2] "CRM Imobiliário: Otimize sua Gestão Imobiliária com Eficiência" - Ideal Sales. Disponível em: [https://www.idealsales.com.br/blog/crm-imobiliario-otimize-sua-gestao-imobiliaria-com-eficiencia/](https://www.idealsales.com.br/blog/crm-imobiliario-otimize-sua-gestao-imobiliaria-com-eficiencia/)
 [3] "CRM com análise de ROI por imóvel promovido" - Ideal Sales. Disponível em: [https://www.idealsales.com.br/metricas-e-relatorios/crm-com-analise-de-roi-por-imovel-promovido-descubra-como-otimizar-vendas/](https://www.idealsales.com.br/metricas-e-relatorios/crm-com-analise-de-roi-por-imovel-promovido-descubra-como-otimizar-vendas/)
 [4] "Mercado imobiliário registra recordes em 2025" - Registro de Imóveis do Brasil. Disponível em: [https://www.registrodeimoveis.org.br/mercado-imobiliario-registra-recordes-em-2025](https://www.registrodeimoveis.org.br/mercado-imobiliario-registra-recordes-em-2025)
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

@@ -118,3 +118,5 @@ A gestão financeira é estratégica para a rentabilidade e sustentabilidade de 
 [3] ERP Construção Civil. **Relatório DRE: O Que É e Como Aplicar na Construção Civil**. Disponível em: [https://www.erpconstrucaocivil.com.br/blog/relatorio-dre-o-que-e-como-aplicar-na-construcao-civil/](https://www.erpconstrucaocivil.com.br/blog/relatorio-dre-o-que-e-como-aplicar-na-construcao-civil/). Acesso em: 19 abr. 2026.
 [4] Portas. **Construtoras usam IA para acelerar vendas e reduzir custos**. Disponível em: [https://portas.com.br/noticias/construtoras-usam-ia-para-acelerar-vendas-e-reduzir-custos/](https://portas.com.br/noticias/construtoras-usam-ia-para-acelerar-vendas-e-reduzir-custos/). Acesso em: 19 abr. 2026.
 [5] Sienge. **IA para orçamento de obra: como utilizar com GO+eCustos**. Disponível em: [https://sienge.com.br/blog/ia-para-orcamento-de-obra/](https://sienge.com.br/blog/ia-para-orcamento-de-obra/). Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

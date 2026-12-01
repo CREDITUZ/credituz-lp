@@ -75,3 +75,5 @@ Sim. No Credituz OS, a parcela é baixada quando o pagamento é identificado, e 
 ### Quanto custa?
 
 O Credituz OS custa R$ 297 por mês no anual ou R$ 347 no mensal, com 5 análises avançadas, até 100 cobranças por mês e 3 usuários.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

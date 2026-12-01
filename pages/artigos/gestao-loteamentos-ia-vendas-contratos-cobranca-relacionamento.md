@@ -96,3 +96,5 @@ Loteadoras que investirem em IA não apenas aumentarão sua lucratividade e efic
 2.  [Chatbot para loteadoras: como reduzir custos e aumentar as vendas com IA](https://iterup.com.br/chatbot-para-loteadoras-como-reduzir-custos-e-aumentar-as-vendas-com-ia/) - IterUp
 3.  [Inteligência artificial na gestão contratual, Uso estratégico e prático da IA em contratos](https://www.deloitte.com/br/pt/events/inteligencia-artificial-gestao-contratual.html) - Deloitte
 4.  [Soluções de cobrança para imobiliárias](https://www.moonflow.ai/pt/industrias/cobrancas-imobiliarias) - Moonflow
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

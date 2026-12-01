@@ -61,3 +61,5 @@ O dia a dia continua no Sienge. A análise e a régua de cobrança rodam na Cred
 ### Referências
 
 [1] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). Informativo Mensal: Balanço do Financiamento Imobiliário. São Paulo: ABECIP, 2026. Disponível em: https://www.abecip.org.br/imprensa/informativos-mensais.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

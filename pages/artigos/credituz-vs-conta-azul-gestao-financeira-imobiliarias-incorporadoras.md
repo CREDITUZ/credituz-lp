@@ -69,3 +69,5 @@ A Credituz oferece uma régua de cobrança com IA por WhatsApp e e-mail (até 10
 [3] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). **Financiamento Imobiliário**. Disponível em: https://www.abecip.org.br/credito-imobiliario/indicadores/financiamento. Acesso em: 20 abr. 2026.
 
 [4] FUNDAÇÃO GETULIO VARGAS (FGV). **Estudos e Pesquisas sobre o Mercado Imobiliário**. Disponível em: https://publicfiles.data.quintoandar.com.br/research/estudo_fgv_ibre_rentabilidade.pdf. Acesso em: 20 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

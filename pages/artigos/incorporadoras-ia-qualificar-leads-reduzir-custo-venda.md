@@ -74,3 +74,5 @@ Os principais benefícios da IA para incorporadoras incluem: maior eficiência n
 [4] CV CRM. Lais: IA avançada para qualificação de leads. Disponível em: [https://cvcrm.com.br/integracao/lais/](https://cvcrm.com.br/integracao/lais/). Acesso em: 19 abr. 2026.
 [5] Best SDR. IA para Qualificação de Leads em Construtoras. Disponível em: [https://bestsdr.com/](https://bestsdr.com/). Acesso em: 19 abr. 2026.
 [6] Morada.ai. Home. Disponível em: [https://morada.ai/](https://morada.ai/). Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

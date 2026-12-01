@@ -75,3 +75,5 @@ Os benefícios incluem a segmentação avançada de clientes, personalização d
 [3] TIMES BRASIL. **Imobiliárias que adotam IA acumulam R$ 12 bilhões em VGV**. 11 mar. 2026. Disponível em: https://timesbrasil.com.br/empresas-e-negocios/imoveis/imobiliarias-inteligencia-artificial-vgv-comissoes-corretores/. Acesso em: 19 abr. 2026.
 
 [4] FERREIRA, H. T. **Inteligência artificial no mercado imobiliário - Um cenário das pesquisas dos anos de 2018 até 2023**. Pontifícia Universidade Católica de Goiás, 2024. Disponível em: https://repositorio.pucgoias.edu.br/jspui/handle/123456789/7983. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

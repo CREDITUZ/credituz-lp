@@ -81,3 +81,5 @@ Sim, a Totvs oferece módulos específicos para a gestão de loteadoras, focando
 [2] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). Relatório de Desempenho do Crédito Imobiliário. São Paulo: ABECIP, 2025.
 [3] FUNDAÇÃO GETULIO VARGAS (FGV). Sondagem da Construção: Inovação e Tecnologia no Setor Imobiliário. Rio de Janeiro: FGV IBRE, 2025.
 [4] BANCO CENTRAL DO BRASIL (BACEN). Relatório de Economia Bancária: Crédito Imobiliário. Brasília: BACEN, 2025.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

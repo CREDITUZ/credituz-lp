@@ -118,3 +118,5 @@ A implementação da IA requer um amadurecimento digital das equipes e a integra
 [3] SENIOR. **Inteligência artificial na construção civil: a redefinição de obras, planejamento e gestão**. Disponível em: https://www.senior.com.br/blog/inteligencia-artificial-na-construcao. Acesso em: 19 abr. 2026.
 
 [4] JUSBRASIL. **Multa contratual por atraso na entrega de obra: direitos do consumidor e deveres da construtora**. Disponível em: https://www.jusbrasil.com.br/artigos/multa-contratual-por-atraso-na-entrega-de-obra-direitos-do-consumidor-e-deveres-da-construtora/2774454586. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

@@ -74,3 +74,5 @@ Os principais benefícios incluem maior eficiência operacional, redução de er
 [2] CONSELHO NACIONAL DE JUSTIÇA (CNJ). **Solo Seguro: IA ajuda no combate à grilagem de terras e ocupações irregulares**. Disponível em: https://www.cnj.jus.br/solo-seguro-ia-ajuda-no-combate-a-grilagem-de-terras-e-ocupacoes-irregulares/. Acesso em: 19 abr. 2026.
 [3] 4ASSET. **Como aplicar inteligência artificial na regularização fundiária**. Disponível em: https://www.4asset.com.br/inteligencia-artificial-na-regularizacao-fundiaria/. Acesso em: 19 abr. 2026.
 [4] AMIGOS DA NATUREZA. **Inteligência artificial como ferramenta para a urbanização**. Disponível em: https://publicacoes.amigosdanatureza.org.br/index.php/cidades_verdes/article/view/6091. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)

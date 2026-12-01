@@ -75,3 +75,5 @@ Não perca a chance de fazer parte dessa transformação e ajudar milhares de fa
 [^1]: ABECIP. (2026). *Balanço do Crédito Imobiliário 2025*. Disponível em: [https://www.abecip.org.br/credito-imobiliario/indicadores/financiamento](https://www.abecip.org.br/credito-imobiliario/indicadores/financiamento)
 [^2]: Ministério das Cidades. (2026). *Portaria MCID nº 333*. Disponível em: [https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/04/nova-portaria-atualiza-limites-de-renda-bruta-familiar-admitidos-para-familias-atendidas-pelo-minha-casa-minha-vida](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/04/nova-portaria-atualiza-limites-de-renda-bruta-familiar-admitidos-para-familias-atendidas-pelo-minha-casa-minha-vida)
 [^3]: Credituz. (2026). *Soluções de Crédito Imobiliário*. Disponível em: [https://credituz.ai/](https://credituz.ai/)
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

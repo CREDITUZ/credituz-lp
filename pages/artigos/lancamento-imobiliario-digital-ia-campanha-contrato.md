@@ -82,3 +82,5 @@ Não, a IA não substitui o trabalho dos corretores, mas atua como uma ferrament
 [2] WIDESYS. **A Inteligência Artificial no Mercado Imobiliário e Suas Aplicações**. [S. l.]: Widesys, 28 jan. 2026. Disponível em: https://widesys.com.br/blog/2026-o-ano-da-inteligencia-artificial-no-mercado-imobiliario-alem-do-basico/. Acesso em: 19 abr. 2026.
 [3] IMOBIREPORT. **A IA chegou na negociação imobiliária e o mercado ainda não percebeu como tudo muda**. [S. l.]: ImobiReport, 16 mar. 2026. Disponível em: https://imobireport.com.br/inovacao/a-ia-chegou-na-negociacao-imobiliaria-e-o-mercado-ainda-nao-percebeu-como-tudo-muda/. Acesso em: 19 abr. 2026.
 [4] DOCUSIGN. **Como Fazer Gestão de Contratos Imobiliários: guia completo**. [S. l.]: DocuSign, 18 dez. 2025. Disponível em: https://www.docusign.com/pt-br/blog/gestao-de-contratos-imobiliarios. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

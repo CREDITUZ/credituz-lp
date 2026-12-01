@@ -100,3 +100,5 @@ Os imóveis compactos e studios são, sem dúvida, o produto mais vendido de 202
 [2] Lounge.161. *Studios Compactos: Investimento Inteligente para 2025*. Disponível em: [https://lounge161.com.br/blog/2024/12/26/investir-2025-studios-compactos-escolha-futuro/](https://lounge161.com.br/blog/2024/12/26/investir-2025-studios-compactos-escolha-futuro/). Acesso em: 19 abr. 2026.
 
 [3] ABECIP. *Estudo do Mercado Imobiliário*. Disponível em: [https://www.abecip.org.br/imprensa/noticias/incorporadoras-de-alto-padrao-lancam-ofensiva-no-mercado-de-imoveis-compactos-e-economicos-estadao](https://www.abecip.org.br/imprensa/noticias/incorporadoras-de-alto-padrao-lancam-ofensiva-no-mercado-de-imoveis-compactos-e-economicos-estadao). Acesso em: 19 abr. 2026.)
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

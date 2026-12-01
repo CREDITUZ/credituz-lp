@@ -38,7 +38,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/company/credituz",
-        "https://usecredituz.com/"
+        "https://usecredituz.com/",
+        "https://www.instagram.com/credituz.ai",
+        "https://www.facebook.com/credituz.credit"
       ],
       "subjectOf": [
         {
@@ -72,6 +74,11 @@
         "Crédito imobiliário",
         "Embedded credit",
         "Inteligência artificial aplicada ao crédito"
+      ],
+      "alternateName": [
+        "Credituz AI",
+        "Credituz Tecnologia",
+        "credituz.ai"
       ]
     },
     {
@@ -154,7 +161,11 @@
       "publisher": {
         "@id": "https://credituz.ai/#organization"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "alternateName": [
+        "Credituz AI",
+        "credituz.ai"
+      ]
     },
     {
       "@type": "FAQPage",

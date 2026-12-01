@@ -99,3 +99,5 @@ Para potencializar ainda mais seus resultados, conheça as soluções da Creditu
 [6] Conversion. "Google Ads Benchmarks 2024: tendências e novidades". Disponível em: https://www.conversion.com.br/blog/google-ads-benchmarks-2024/
 
 [7] Widesys. "Tendências de marketing digital para o mercado imobiliário em 2025". Disponível em: https://widesys.com.br/blog/tendencias-de-marketing-digital-para-o-mercado-imobiliario-em-2025/
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

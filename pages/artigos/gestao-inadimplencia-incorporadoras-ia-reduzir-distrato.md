@@ -67,3 +67,5 @@ A IA prevê a inadimplência analisando grandes volumes de dados de clientes, in
 ### 3. Quais os principais benefícios da implementação da IA na gestão de inadimplência e redução de distrato para incorporadoras?
 
 Os principais benefícios incluem a significativa redução das taxas de inadimplência e distrato, uma análise de crédito mais precisa e preditiva, a personalização da comunicação com os clientes, a automação eficiente de processos de renegociação e uma visão estratégica aprofundada para a tomada de decisões. Isso resulta em maior rentabilidade, segurança jurídica e um relacionamento mais sólido com os clientes.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

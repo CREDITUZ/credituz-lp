@@ -97,3 +97,5 @@ No Credituz OS, cada análise avançada (PF ou PJ) usa score Boa Vista e é deci
 [3] CREDITUZ. Credituz AI, AI-First Real Estate. São Paulo: Credituz, 2026. Disponível em: https://credituz.ai/. Acesso em: 20 abr. 2026.
 
 [4] BANCO CENTRAL DO BRASIL (BACEN). Informações do Mercado Imobiliário. Brasília: BACEN, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/mercadoimobiliario. Acesso em: 20 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

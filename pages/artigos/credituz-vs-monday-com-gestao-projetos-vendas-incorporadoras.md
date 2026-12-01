@@ -97,3 +97,5 @@ Descubra como a análise de crédito e a cobrança com IA podem complementar a s
 [2] ASSOCIAÇÃO BRASILEIRA DAS ENTIDADES DE CRÉDITO IMOBILIÁRIO E POUPANÇA (ABECIP). Informativos mensais: Desempenho do crédito imobiliário. São Paulo: ABECIP, 2026. Disponível em: https://www.abecip.org.br/imprensa/informativos-mensais.
 
 [3] BANCO CENTRAL DO BRASIL (BACEN). Estatísticas do Mercado Imobiliário e de Crédito. Brasília: BACEN, 2026. Disponível em: https://www.bcb.gov.br/estatisticas/mercadoimobiliario.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

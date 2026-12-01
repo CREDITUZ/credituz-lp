@@ -60,3 +60,5 @@ A gestão financeira na construção civil é mais complexa devido a uma série 
 [2] IBGE. Pesquisa Anual da Indústria da Construção (PAIC). Disponível em: https://www.ibge.gov.br/estatisticas/economicas/industria/9018-pesquisa-anual-da-industria-da-construcao.html?=&t=o-que-e. Acesso em: 19 abr. 2026.
 [3] TEIXEIRA, T. Proposta de implantação do fluxo de caixa como ferramenta de gestão para o planejamento financeiro de uma empresa de pequeno porte do segmento de construção civil. Repositório UNESC, 2012. Disponível em: http://repositorio.unesc.net/handle/1/291. Acesso em: 19 abr. 2026.
 [4] PUCCI, H. C.; ZITTA, M. R. O papel dos controles financeiros na gestão eficiente de micro e pequenas empresas do ramo da construção civil em Curitiba. Revista Multidisciplinar do …, 2025. Disponível em: https://periodicos.unisantacruz.edu.br/index.php/revmulti/article/view/444. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

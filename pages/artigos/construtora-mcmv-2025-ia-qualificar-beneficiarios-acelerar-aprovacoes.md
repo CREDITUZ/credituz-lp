@@ -97,3 +97,5 @@ Não, a IA atua como uma ferramenta de apoio, automatizando tarefas repetitivas 
 [5] LINKEDIN. **De semanas a horas: IA agiliza crédito imobiliário, um salto para o futuro**. Disponível em: <https://pt.linkedin.com/pulse/de-semanas-horas-ia-agiliza-cr%C3%A9dito-imobili%C3%A1rio-um-salto-eky8e>. Acesso em: 19 abr. 2026.
 
 [6] BRASIL. Ministério das Cidades. **FAQ MCMV-Urbano (FAR) Ciclo 2025**. Disponível em: <https://www.gov.br/cidades/pt-br/assuntos/minha-casa-minha-vida-selecoes/mcmv-far-1/faq.pdf>. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

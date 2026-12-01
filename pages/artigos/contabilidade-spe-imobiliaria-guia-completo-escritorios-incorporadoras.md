@@ -82,3 +82,5 @@ A complexidade decorre da necessidade de escrituração contábil separada para 
 2.  BATISTA, A. K. P.; MACHADO, L. S. Planejamento tributário em empresa da construção civil: O caso das sociedades de propósito específico (SPEs). **ConTexto, Contabilidade em Texto**, Porto Alegre, v. 21, n. 52, p. 101-118, jan./abr. 2021.
 3.  SCRAMIN, M. A. M. **Adoção do IFRS e CPCs no reconhecimento da receita e despesa em empresas de construção civil do ramo imobiliário: efeitos na qualidade das informações contábeis**. 2012. Dissertação (Mestrado em Ciências Contábeis), Pontifícia Universidade Católica de São Paulo, São Paulo, 2012.
 4.  BARBIERI ADVOGADOS. **Patrimônio De Afetação E SPE: Guia Completo De Proteção Na Incorporação Imobiliária**. 2025. Disponível em: [https://www.barbieriadvogados.com/patrimonio-de-afetacao-e-spe-guia-completo-de-protecao-na-incorporacao-imobiliaria-2025/](https://www.barbieriadvogados.com/patrimonio-de-afetacao-e-spe-guia-completo-de-protecao-na-incorporacao-imobiliaria-2025/). Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

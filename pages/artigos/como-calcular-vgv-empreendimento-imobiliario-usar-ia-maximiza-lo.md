@@ -117,3 +117,5 @@ O Valor Geral de Vendas (VGV) continua sendo a espinha dorsal da avaliação de 
 [3] ABECIP. *Mercado Imobiliário: VGV sobe 23% em 12 meses, de acordo com a PMI 2025 (Papo Imobiliário)*. Disponível em: [https://www.abecip.org.br/imprensa/noticias/mercado-imobiliario-vgv-sobe-23-em-12-meses-de-acordo-com-a-pmi-2025-papo-imobiliario](https://www.abecip.org.br/imprensa/noticias/mercado-imobiliario-vgv-sobe-23-em-12-meses-de-acordo-com-a-pmi-2025-papo-imobiliario). Acesso em: 19 abr. 2026.
 [4] Portal VGV. *Inteligência artificial para incorporadoras: o novo padrão da incorporação moderna*. Disponível em: [https://www.portalvgv.com.br/inteligencia-artificial-para-incorporadoras-o-novo-padrao-da-incorporacao-moderna/](https://www.portalvgv.com.br/inteligencia-artificial-para-incorporadoras-o-novo-padrao-da-incorporacao-moderna/). Acesso em: 19 abr. 2026.
 [5] VGV HUB. *Software com inteligência artificial para incorporadoras*. Disponível em: [https://grupovgv.com.br/hub/](https://grupovgv.com.br/hub/). Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)

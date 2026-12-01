@@ -78,3 +78,5 @@ A **IA** pode aumentar a produtividade em vendas em até 40% [7]. Isso ocorre at
 [6] ARQUITECASA. **IA para Loteamentos**. Disponível em: https://arquitecasa.com.br/ia-para-loteamento/. Acesso em: 19 abr. 2026.
 [7] TRINUS. **Inteligência artificial para acelerar as vendas no mercado imobiliário**. Disponível em: https://trinus.co/blog/inteligencia-artificial-para-vendas/. Acesso em: 19 abr. 2026.
 [8] EXAME. **Entenda o impacto da tecnologia no mercado imobiliário**. Disponível em: https://exame.com/mercado-imobiliario/entenda-o-impacto-da-tecnologia-no-mercado-imobiliario/. Acesso em: 19 abr. 2026.
+
+Guia relacionado: [Sistema para loteadora: o que precisa ter](https://credituz.ai/pages/sistema-para-loteadora.html)
