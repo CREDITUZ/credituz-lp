@@ -152,6 +152,29 @@ def restore_terms(text, mapping):
     return text
 
 
+# Termos do setor que a DeepL traduz de formas diferentes a cada trecho.
+# Aplicado na saida (depois do cache), entao nao gasta cota nem invalida o cache.
+EN_TERMS = [
+    (r"[Ll]oteador", r"\b(?:real estate developers?|land subdividers?|subdividers?)\b", "land developer"),
+    (r"[Rr][ée]gua", r"\b(?:billing|collection|payment) (?:schedules?|rules?|guidelines?|rulers?)\b", "collection cadence"),
+]
+
+
+def normalize_terms(src, out):
+    for src_pat, out_pat, term in EN_TERMS:
+        if not re.search(src_pat, src):
+            continue
+        if "developer" in term and re.search(r"[Ii]ncorporador|[Cc]onstrutor", src):
+            continue
+        def rep(m):
+            word = m.group(0)
+            plural = word.endswith("s") and not term.endswith("s")
+            t = term + ("s" if plural and "developer" in term else "")
+            return t[0].upper() + t[1:] if word[0].isupper() else t
+        out = re.sub(out_pat, rep, out, flags=re.I)
+    return out
+
+
 def deepl_translate(unique_texts):
     USED.update(unique_texts)
     pending = [t for t in unique_texts if t not in CACHE]
@@ -319,12 +342,12 @@ def translate_file(src, out):
     deepl_translate(unique)
 
     def tr(s):
-        return CACHE.get(s.strip(), s)
+        return normalize_terms(s, CACHE.get(s.strip(), s))
 
     for n in text_nodes:
         original = str(n)
         stripped = original.strip()
-        translated = CACHE.get(stripped, stripped)
+        translated = normalize_terms(stripped, CACHE.get(stripped, stripped))
         prefix = original[:len(original) - len(original.lstrip())]
         suffix = original[len(original.rstrip()):]
         n.replace_with(NavigableString(prefix + translated + suffix))
