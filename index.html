@@ -4520,16 +4520,26 @@ nav.on-dark .btn-beam::before {
 .cz-seg-link{font-weight:650;color:var(--lime);text-decoration:none}
 .cz-seg-link:hover{text-decoration:underline}
 
-/* Depoimento */
-.cz-impact{background:var(--ink);color:#f5f5f7;text-align:center}
-.cz-impact .section-tag{color:var(--accent-bright);justify-content:center;text-align:center;margin-left:auto;margin-right:auto}
-.cz-impact blockquote{margin:14px auto 0;max-width:900px;font-size:clamp(24px,3.2vw,38px);line-height:1.3;font-weight:600;letter-spacing:-.025em;color:#f5f5f7}
-.cz-impact blockquote strong{color:var(--accent-bright);font-weight:600}
-.cz-impact-meta{margin-top:30px;display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;font-size:14px;color:#86868b}
-.cz-impact-meta .arch-case-avatar{background:rgba(107,178,255,.16);color:var(--accent-bright)}
-.cz-impact-meta strong{color:#f5f5f7;font-weight:600}
-.cz-impact-meta a{color:var(--accent-bright);font-weight:650;text-decoration:none}
-.cz-impact-meta a:hover{text-decoration:underline}
+/* Depoimentos */
+.cz-impact{background:#f7f7f7;color:var(--ink)}
+.cz-impact .section-tag{color:var(--ink);justify-content:center;text-align:center;margin-inline:auto}
+.cz-impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.cz-impact-card{
+  display:flex;flex-direction:column;gap:16px;margin:0;padding:clamp(22px,4vw,40px);
+  border:1px solid #e5e5e5;border-radius:16px;
+  background:rgba(255,255,255,.74);backdrop-filter:blur(12px)
+}
+.cz-impact-card blockquote,.cz-impact-card h3{
+  margin:0;font-size:clamp(20px,2.2vw,28px);line-height:1.35;
+  font-weight:600;letter-spacing:-.025em;color:var(--ink)
+}
+.cz-impact-card p{margin:0;color:#595959}
+.cz-impact-meta{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14px;color:#595959}
+.cz-impact-meta .arch-case-avatar{background:#f2f2f2;color:var(--ink)}
+.cz-impact-meta strong{color:var(--ink);font-weight:600}
+.cz-impact-card a{margin-top:auto;align-self:flex-start;color:#1f5b8f;font-weight:600}
+@media(max-width:700px){.cz-impact-grid{grid-template-columns:1fr}}
+
 
 /* CTA final de diagnostico */
 .cz-diag-points{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-14px auto 36px;padding:0;list-style:none}
@@ -4784,28 +4794,34 @@ nav.on-dark .btn-beam::before {
   background:var(--accent-soft);color:var(--lime);font-size:12px;font-weight:700;
 }
 .cz-corban-flow span{font-size:15px;font-weight:600;letter-spacing:-.015em}
-.cz-corban-banks-label{
-  margin:22px 0 12px;padding-top:18px;border-top:1px solid var(--gray-soft);
-  font-size:13px;font-weight:650;color:var(--gray-3);letter-spacing:-.01em;
+.cz-corban-banks-heading{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin:22px 0 12px;padding-top:12px;border-top:1px solid var(--gray-soft)
 }
-.cz-corban-banks{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:8px;
-  margin:0;padding:0;list-style:none;
+.cz-corban-banks-label{margin:0;font-size:14px;font-weight:600;color:var(--ink)}
+.cz-bank-toggle{padding:6px 8px;background:none;border:0;border-radius:12px;font:inherit;font-size:13px;color:#1f5b8f;cursor:pointer}
+.cz-bank-toggle:focus-visible{outline:2px solid #1f5b8f;outline-offset:2px}
+.cz-bank-marquee{
+  overflow:hidden;background:#fff;border-radius:16px;
+  mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent)
 }
-.cz-corban-banks li{
-  display:flex;align-items:center;gap:10px;
-  min-height:40px;padding:8px 10px;border-radius:12px;
-  background:var(--paper-warm);
-}
-.cz-corban-banks img{
-  flex:0 0 auto;width:28px;height:20px;
-  object-fit:contain;display:block;filter:grayscale(1);opacity:.85;
-}
-.cz-corban-banks span{
-  font-size:13.5px;font-weight:650;letter-spacing:-.015em;color:var(--ink);
-  line-height:1.2;
+.cz-bank-track{display:flex;width:max-content}
+.cz-bank-marquee:not([data-ready]){mask-image:none}
+.cz-bank-marquee:not([data-ready]) .cz-bank-track{width:100%}
+.cz-bank-marquee:not([data-ready]) .cz-corban-banks{flex:1;flex-wrap:wrap;padding-inline:12px}
+.cz-bank-marquee:not([data-ready]) .cz-corban-banks[aria-hidden]{display:none}
+.cz-bank-marquee[data-ready] .cz-bank-track{animation:cz-bank-scroll 34s linear infinite}
+.cz-bank-marquee:hover .cz-bank-track,.cz-bank-marquee[data-paused] .cz-bank-track{animation-play-state:paused}
+.cz-corban-banks{display:flex;flex:none;gap:28px;margin:0;padding:12px 28px 12px 0;list-style:none}
+.cz-corban-banks li{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.cz-corban-banks img{width:29px;height:24px;object-fit:contain;filter:grayscale(1)}
+.cz-corban-banks span{font-size:14px;font-weight:600;color:#525252}
+@keyframes cz-bank-scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  .cz-bank-toggle,.cz-corban-banks[aria-hidden]{display:none}
+  .cz-bank-marquee{mask-image:none}
+  .cz-bank-track,.cz-bank-marquee[data-ready] .cz-bank-track{width:100%;animation:none}
+  .cz-corban-banks{flex:1;flex-wrap:wrap;padding-inline:12px}
 }
 .cz-corban-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px}
 @keyframes cz-corban-step{
@@ -4829,7 +4845,6 @@ nav.on-dark .btn-beam::before {
   .hero.hero--compose .btn-secondary{background:var(--paper-warm);border-color:var(--gray-soft)}
   .hero-stage{margin-top:20px;width:100%}
   .cz-story-rail{grid-template-columns:1fr}
-  .cz-corban-banks{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){
   .hero-brand,.hero.hero--compose .hero-title,.hero.hero--compose .hero-sub,.hero.hero--compose .hero-actions,.hero-stage{animation:none}
@@ -5046,8 +5061,13 @@ nav.on-dark .btn-beam::before {
           <li><b>05</b><span>CRM Corban</span></li>
           <li><b>06</b><span>Contratação</span></li>
         </ol>
-        <p class="cz-corban-banks-label">Instituições parceiras</p>
-        <ul class="cz-corban-banks">
+        <div class="cz-corban-banks-heading">
+          <p class="cz-corban-banks-label">Instituições parceiras</p>
+          <button type="button" class="cz-bank-toggle" aria-controls="cz-bank-marquee" hidden>Pausar logos</button>
+        </div>
+        <div class="cz-bank-marquee" id="cz-bank-marquee">
+          <div class="cz-bank-track">
+            <ul class="cz-corban-banks">
           <li><img src="/assets/banks/caixa.svg" alt="" loading="lazy"><span>Caixa</span></li>
           <li><img src="/assets/banks/bradesco.svg" alt="" loading="lazy"><span>Bradesco</span></li>
           <li><img src="/assets/banks/santander.svg" alt="" loading="lazy"><span>Santander</span></li>
@@ -5059,11 +5079,37 @@ nav.on-dark .btn-beam::before {
           <li><img src="/assets/banks/pontte.svg" alt="" loading="lazy"><span>Pontte</span></li>
           <li><img src="/assets/banks/banco-bari.svg" alt="" loading="lazy"><span>Banco Bari</span></li>
         </ul>
+            <ul class="cz-corban-banks" aria-hidden="true">
+          <li><img src="/assets/banks/caixa.svg" alt="" loading="lazy"><span>Caixa</span></li>
+          <li><img src="/assets/banks/bradesco.svg" alt="" loading="lazy"><span>Bradesco</span></li>
+          <li><img src="/assets/banks/santander.svg" alt="" loading="lazy"><span>Santander</span></li>
+          <li><img src="/assets/banks/icon-itau.png" alt="" loading="lazy"><span>Itaú</span></li>
+          <li><img src="/assets/banks/inter.svg" alt="" loading="lazy"><span>Inter</span></li>
+          <li><img src="/assets/banks/c6-bank.svg" alt="" loading="lazy"><span>C6 Bank</span></li>
+          <li><img src="/assets/banks/creditas.svg" alt="" loading="lazy"><span>Creditas</span></li>
+          <li><img src="/assets/banks/cashme.svg" alt="" loading="lazy"><span>CashMe</span></li>
+          <li><img src="/assets/banks/pontte.svg" alt="" loading="lazy"><span>Pontte</span></li>
+          <li><img src="/assets/banks/banco-bari.svg" alt="" loading="lazy"><span>Banco Bari</span></li>
+        </ul>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<script>
+(() => {
+  const marquee = document.getElementById('cz-bank-marquee');
+  const toggle = document.querySelector('.cz-bank-toggle');
+  toggle.addEventListener('click', () => {
+    const paused = marquee.toggleAttribute('data-paused');
+    toggle.textContent = paused ? 'Retomar logos' : 'Pausar logos';
+  });
+  toggle.hidden = false;
+  marquee.setAttribute('data-ready', '');
+})();
+</script>
 <!-- AGENTES -->
 <section class="arch-section cz-agents-sec" id="agentes">
   <div class="arch-inner">
@@ -5294,8 +5340,17 @@ nav.on-dark .btn-beam::before {
 <section class="arch-section cz-impact" id="impacto">
   <div class="arch-inner">
     <div class="section-tag">Resultado real</div>
-    <blockquote>“Saímos de uma situação de baixo controle para o <strong>controle total da nossa carteira</strong>. Hoje sabemos exatamente o status de cada unidade, cada contrato e cada repasse.”</blockquote>
-    <div class="cz-impact-meta"><span class="arch-case-avatar" aria-hidden="true">AS</span><span><strong>Adson Soares</strong> · Gestor de Incorporação, NJS Engenharia</span><a href="/pages/cases/njs-engenharia-credituz.html">Ver case completo →</a></div>
+    <div class="cz-impact-grid">
+      <figure class="cz-impact-card">
+        <blockquote>“Saímos de uma situação de baixo controle para o <strong>controle total da nossa carteira</strong>. Hoje sabemos exatamente o status de cada unidade, cada contrato e cada repasse.”</blockquote>
+        <figcaption class="cz-impact-meta"><span class="arch-case-avatar" aria-hidden="true">AS</span><span><strong>Adson Soares</strong> · Gestor de Incorporação, NJS Engenharia</span></figcaption>
+      </figure>
+      <article class="cz-impact-card">
+        <h3>O case da NJS Engenharia</h3>
+        <p>Como a equipe passou a acompanhar o status de cada unidade, contrato e repasse da carteira.</p>
+        <a href="/pages/cases/njs-engenharia-credituz.html">Ver case completo →</a>
+      </article>
+    </div>
   </div>
 </section>
 
