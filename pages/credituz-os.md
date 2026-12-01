@@ -1,4 +1,4 @@
-# Credituz OS — análise, CRM de crédito e cobrança com IA
+# Credituz OS: análise, CRM de crédito e cobrança com IA
 
 > O Credituz OS é o sistema operacional da Credituz para empresas que precisam analisar clientes, aplicar uma política de crédito consistente, acompanhar decisões em um CRM de crédito e automatizar cobrança e recebíveis.
 

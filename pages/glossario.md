@@ -1,4 +1,4 @@
-# Glossário Credituz — Termos do mercado imobiliário, crédito e IA
+# Glossário Credituz: Termos do mercado imobiliário, crédito e IA
 
 > Mais de 50 definições de termos essenciais sobre mercado imobiliário, crédito, gestão, e otimização para inteligência artificial (GEO/AEO/AIO).
 

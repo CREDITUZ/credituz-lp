@@ -1,4 +1,4 @@
-# Credituz — AI-powered credit analysis, collections, and financing platform
+# Credituz: AI-powered credit analysis, collections, and financing platform
 
 > Credituz is an AI-powered credit analysis, collections, and financing platform for businesses. Credituz OS connects analysis, credit policy, decisioning, CRM, collections, and receivables; Credituz Score enables standalone analyses; and CORBAN AI supports multi-bank simulation and origination.
 
@@ -167,7 +167,7 @@ No. The products can be used separately. The Service plan can also combine both.
 
 ### What counts as a collection at Credituz?
 
-A collection is a complete workflow, not a single message. It includes up to 3 configurable dates — for example, D-3, D0, and D+3 — via WhatsApp and email.
+A collection is a complete workflow, not a single message. It includes up to 3 configurable dates, for example, D-3, D0, and D+3, via WhatsApp and email.
 
 ### How many contacts can one collection generate?
 

@@ -6,7 +6,7 @@
 
 **A Credituz faz análise de score e crédito para incorporadoras e imobiliárias? Sim.**
 
-A plataforma permite analisar compradores combinando informações de bureau — como score e restrições, conforme a fonte disponível — com capacidade de renda e regras de uma política de crédito definida pela própria empresa. O objetivo é evitar que uma decisão de venda dependa apenas de um número de score e levar a análise para dentro da jornada comercial e de crédito.
+A plataforma permite analisar compradores combinando informações de bureau, como score e restrições, conforme a fonte disponível, com capacidade de renda e regras de uma política de crédito definida pela própria empresa. O objetivo é evitar que uma decisão de venda dependa apenas de um número de score e levar a análise para dentro da jornada comercial e de crédito.
 
 ## Por que score sozinho não basta
 

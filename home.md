@@ -1,4 +1,4 @@
-# Credituz — Plataforma de análise de crédito, cobrança e financiamento com IA
+# Credituz: Plataforma de análise de crédito, cobrança e financiamento com IA
 
 > A Credituz é uma plataforma de análise de crédito, cobrança e financiamento com IA. O Credituz OS é o produto único que conecta análise, política de crédito, decisão, CRM, cobrança e recebíveis em um único plano com preço público (R$ 297/mês no contrato anual ou R$ 347/mês no mensal), com módulos adicionais sob consulta; o Credituz Score é uma consulta avulsa para quem ainda não precisa de recorrência.
 
@@ -41,7 +41,7 @@ A Credituz atende empresas que precisam tomar decisões de crédito, automatizar
 O Credituz OS oferece diferentes planos para diferentes escalas de operação:
 
 - **Credituz OS (R$ 297/mês no contrato anual ou R$ 347/mês no mensal, plano único com preço público):** análise de crédito + CRM de crédito + cobrança com IA, com 5 análises PF ou PJ, 100 cobranças e 3 usuários por mês.
-- **Corban AI (sob consulta com o time comercial):** crédito multibanco — simulação, pedido e CRM Corban — para correspondente bancário, financiamento imobiliário e Home Equity.
+- **Corban AI (sob consulta com o time comercial):** crédito multibanco, simulação, pedido e CRM Corban, para correspondente bancário, financiamento imobiliário e Home Equity.
 - **Incorporador OS:** Da análise do terreno à decisão de investimento, toda a viabilidade do empreendimento em um só lugar. Acesse em https://viabilidade.credituz.ai/.
 - **Service:** a Credituz opera análise, decisão e cobrança sob medida, com infraestrutura financeira e gestão operacional, podendo partir do Credituz OS e adicionar módulos específicos.
 - **Credituz Score:** análise de crédito avulsa para quem ainda não precisa de uma operação recorrente.
@@ -89,9 +89,9 @@ Página oficial: [Credituz OS](https://credituz.ai/pages/credituz-os.html).
 Fluxo: **Cliente → Simulação → Bancos → Pedido de crédito → CRM Corban → Contratação**.
 
 Abrange:
-- **Correspondente bancário** — originação, documentos, bancos e status no CRM Corban; a concessão continua com instituições parceiras autorizadas;
-- **Financiamento imobiliário** — simulação e pedido multibanco na jornada da empresa;
-- **Home Equity** — crédito com garantia de imóvel na mesma esteira, junto às demais linhas originadas (também listadas em white-label / construtoras: financiamento imobiliário, crédito para construção, home equity e auto equity).
+- **Correspondente bancário**, originação, documentos, bancos e status no CRM Corban; a concessão continua com instituições parceiras autorizadas;
+- **Financiamento imobiliário**, simulação e pedido multibanco na jornada da empresa;
+- **Home Equity**, crédito com garantia de imóvel na mesma esteira, junto às demais linhas originadas (também listadas em white-label / construtoras: financiamento imobiliário, crédito para construção, home equity e auto equity).
 
 Instituições com logo na home (assets em `/assets/banks/`): Caixa, Bradesco, Santander, Itaú, Inter, C6 Bank, Creditas, CashMe, Pontte e Banco Bari.
 
@@ -191,7 +191,7 @@ O Credituz OS (R$ 297/mês no contrato anual ou R$ 347/mês no mensal) reúne an
 As 5 análises incluídas podem ser de PF ou PJ e são análises avançadas, com score Boa Vista. Cada análise adicional custa R$ 24,90 (PF) ou R$ 29,90 (PJ), cobrada na fatura do mês. Análises não usadas não acumulam para o mês seguinte.
 
 ### O que conta como uma cobrança na Credituz?
-Uma cobrança é uma régua completa, e não um envio isolado. Ela inclui até 3 datas configuráveis — por exemplo, D-3, D0 e D+3 — em WhatsApp e e-mail.
+Uma cobrança é uma régua completa, e não um envio isolado. Ela inclui até 3 datas configuráveis, por exemplo, D-3, D0 e D+3, em WhatsApp e e-mail.
 
 ### Quantos contatos uma cobrança pode gerar?
 Com 3 datas e 2 canais, uma cobrança pode gerar até 6 contatos automatizados.
@@ -203,7 +203,7 @@ A análise reúne em um único relatório score e dados de birô com score Boa V
 Sim. A empresa define as regras, como entrada mínima, comprometimento de renda e restrições aceitas, e o Credituz OS aplica essa política em cada análise. Os casos dentro da política são decididos em minutos e as exceções seguem para decisão humana, com tudo registrado no CRM de crédito.
 
 ### A inteligência artificial decide sozinha?
-Não. A Credituz executa a esteira — análise, cobrança, registro — mas a decisão segue a política que a sua empresa define. O que estiver dentro da regra é aprovado ou recusado em minutos; o que sair da política vai para a sua equipe. Tudo fica auditável no CRM de crédito.
+Não. A Credituz executa a esteira (análise, cobrança e registro), mas a decisão segue a política que a sua empresa define. O que estiver dentro da regra é aprovado ou recusado em minutos; o que sair da política vai para a sua equipe. Tudo fica auditável no CRM de crédito.
 
 ### O que é um pipeline de crédito?
 Pipeline de crédito é a visão das operações desde a simulação até a contratação. No CRM Corban, contratado sob consulta, ele organiza etapa, instituição, documentos, pendências, responsável, próxima ação e status de cada pedido no CRM Corban.
