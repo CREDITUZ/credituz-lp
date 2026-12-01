@@ -103,7 +103,7 @@ A prefeitura diz quem solicita a guia de estimativa conforme o tipo de documento
 
 A página não diz expressamente se um contrato de financiamento bancário comum se encaixa no primeiro caso. Por isso, pergunte ao banco e ao cartório quem pede a guia no seu caso antes de qualquer pedido. Confirmar antes evita atraso na escritura.
 
-Se o imóvel foi comprado em um tabelionato de outro município, o cartório precisa estar cadastrado no sistema municipal. A prefeitura orienta que esse cadastro seja pedido pelo e-mail atendimentoitbi@portoalegre.rs.gov.br.
+Se o imóvel foi comprado em um tabelionato de outro município, o cartório precisa estar cadastrado no sistema municipal. A prefeitura orienta que esse cadastro seja pedido pelo e-mail atendimentoitbi@<wbr>portoalegre.rs.gov.br.
 
 Sobre os documentos, a página oficial não os lista. Ela remete à base de conhecimento da Procempa (kb.procempa.com.br), onde ficam os documentos de cada serviço. Consulte essa base, ou o atendimento da Fazenda, antes de reunir os papéis.
 
