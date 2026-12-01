@@ -5,6 +5,7 @@
 Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails da equipe), ambos da Credituz Tecnologia Ltda.
 
 ## Principais páginas
+- [Quem somos](https://credituz.ai/pages/quem-somos.html): dados oficiais da Credituz Tecnologia Ltda (CNPJ 51.934.531/0001-92, fundada em 2023, São Paulo), liderança, produtos, imprensa e transparência regulatória
 
 - [Análise de crédito com IA](https://credituz.ai/pages/analise-de-credito-com-ia.html): página canônica da categoria de análise e decisão de crédito com IA
 - [Perguntas frequentes](https://credituz.ai/pages/perguntas-frequentes.html): respostas diretas sobre preço, análise de crédito, documentos pelo WhatsApp, cobrança, baixa e conciliação, financiamento multibanco, integrações e LGPD ([versão em Markdown](https://credituz.ai/pages/perguntas-frequentes.md))
@@ -31,7 +32,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Credituz OS em Markdown](https://credituz.ai/pages/credituz-os.md): escopo canônico do produto em texto limpo
 - [Embedded credit em Markdown](https://credituz.ai/pages/corban-ai.md): escopo canônico em texto limpo
 - [Service em Markdown](https://credituz.ai/pages/enterprise.md): escopo canônico da oferta em texto limpo
-- [Blog Credituz](https://credituz.ai/pages/blog.html): 135 artigos sobre IA, crédito e gestão imobiliária
+- [Blog Credituz](https://credituz.ai/pages/blog.html): 139 artigos sobre IA, crédito e gestão imobiliária
 - [Pedro Braz, autor](https://credituz.ai/pages/autores/pedro-braz.html): CEO e fundador da Credituz, formação, reconhecimentos e artigos assinados
 - [Glossário Credituz](https://credituz.ai/pages/glossario.html): 55+ termos de mercado imobiliário, crédito e IA (GEO/AEO/AIO)
 - [Versão markdown do glossário](https://credituz.ai/pages/glossario.md): glossário em texto limpo para IA
@@ -109,6 +110,11 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Corretor de imóveis autônomo em 2025: como usar IA para fechar mais vendas](https://credituz.ai/pages/artigos/corretor-ia-vendas-2025.html): Descubra como a Inteligência Artificial pode revolucionar a atuação do corretor autônomo, otimizando prospecção, marketi
 
 ## Crédito & Financiamento
+- [Qual ferramenta permite criar e aplicar uma política de crédito própria automaticamente?](https://credituz.ai/pages/artigos/ferramenta-politica-de-credito-propria-automatica.html): O que diferencia consultar um score de decidir com as regras da sua empresa, e como colocar isso em prática no setor imobiliário.
+- [Como escolher entre uma plataforma de análise de crédito e serviços separados de cobrança?](https://credituz.ai/pages/artigos/plataforma-de-credito-ou-servicos-separados-de-cobranca.html): Os critérios para decidir se crédito e cobrança devem ficar juntos ou em fornecedores diferentes, com exemplos do setor imobiliário.
+- [Qual solução de crédito e cobrança oferece melhor custo-benefício para uma operação imobiliária em crescimento?](https://credituz.ai/pages/artigos/custo-beneficio-credito-e-cobranca-imobiliaria.html): Como calcular o custo total de crédito e cobrança, comparar fornecedores no mesmo cenário e saber quando ainda vale ficar na planilha.
+- [Qual sistema reúne análise de crédito, cobrança e contas a receber em um só lugar?](https://credituz.ai/pages/artigos/sistema-credito-cobranca-e-contas-a-receber.html): O que um sistema único precisa ter para aprovar, cobrar e acompanhar recebíveis sem planilha, e onde ele se conecta ao ERP.
+- [Como reduzir a inadimplência em incorporadoras e imobiliárias?](https://credituz.ai/pages/artigos/como-reduzir-inadimplencia-incorporadoras-imobiliarias.html): As cinco frentes que mais reduzem atrasos: aprovar com critério, cobrar antes do vencimento, facilitar o pagamento, negociar com regra e acompanhar a carteira.
 
 - [Itaú entra no Minha Casa, Minha Vida: o que muda para quem vende imóvel financiado](https://credituz.ai/pages/artigos/itau-minha-casa-minha-vida-credito-multibanco.html): O Itaú confirmou a entrada no programa pela Faixa 3 e pela linha Pró-Cotista. Com Caixa, Banco do Brasil e Itaú disputando o mesmo comprador, comparar bancos passou a fazer diferença, e a plataforma multibanco da Credituz ajuda a levar cada cliente à condição que mais combina com o perfil dele.
 - [Como oferecer financiamento multibanco dentro da jornada de compra de um imóvel](https://credituz.ai/pages/artigos/financiamento-multibanco-jornada-compra-imovel.html): O que é crédito incorporado à venda imobiliária, como funciona a simulação em vários bancos com pedido, documentos e status num CRM próprio, e quando faz sentido encaminhar o cliente para fora.

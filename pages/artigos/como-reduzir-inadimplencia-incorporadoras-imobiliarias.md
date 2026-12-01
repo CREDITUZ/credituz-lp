@@ -1,79 +1,67 @@
-# Como reduzir a inadimplência em incorporadoras e imobiliárias
+# Como reduzir a inadimplência em incorporadoras e imobiliárias?
 
-> As quatro frentes que reduzem atraso de verdade: decidir melhor na entrada, lembrar antes de vencer, facilitar o pagamento e tratar o atraso real, com o que dá para automatizar em cada uma.
+> As cinco frentes que mais reduzem atrasos: aprovar com critério, cobrar antes do vencimento, facilitar o pagamento, negociar com regra e acompanhar a carteira.
 
-- Categoria: Gestão
-- Publicado: 2026-11-20
-- Atualizado: 2026-11-20
-- Autor: Pedro Braz, CEO & Founder da Credituz (https://credituz.ai/pages/autores/pedro-braz.html)
+- Categoria: Crédito & Financiamento
+- Publicado: 2026-12-01
+- Autor: Pedro Braz, CEO & Founder da Credituz
 - Canonical: https://credituz.ai/pages/artigos/como-reduzir-inadimplencia-incorporadoras-imobiliarias.html
 
 ---
 
-## Como reduzir a inadimplência em incorporadoras e imobiliárias?
+## Como reduzir a inadimplência?
 
-**Atacando quatro frentes: decidir melhor na entrada com análise de crédito e política própria, lembrar o cliente antes do vencimento, facilitar o pagamento com Pix ou boleto na própria mensagem e tratar o atraso real com uma régua e uma pessoa para negociar.** A maior parte da inadimplência é decidida antes da primeira parcela: na aprovação de quem não tinha capacidade de pagar. O Credituz OS automatiza as quatro frentes no mesmo fluxo.
+**Reduzir a inadimplência começa antes da venda e continua até a última parcela. As frentes que mais funcionam são: aprovar com uma política de crédito clara, cobrar de forma preventiva antes do vencimento, colocar o Pix ou o boleto na própria mensagem, negociar atrasos com regras definidas e acompanhar a carteira por empreendimento e safra. Na Credituz, essas frentes ficam no mesmo fluxo, do crédito à baixa da parcela.**
 
-## 1. Decida melhor na entrada
+## 1. Aprovar com critério
 
-O atraso mais caro é o do cliente que nunca deveria ter sido aprovado.
+Boa parte da inadimplência nasce na aprovação. Defina renda mínima, comprometimento máximo e entrada mínima por empreendimento, consulte os dados do comprador e registre o motivo de cada decisão. Em incorporadoras, considere a entrada parcelada e a chance de aprovação do financiamento no repasse; em imobiliárias, a capacidade de pagamento do inquilino.
 
-- **Consulte as fontes certas:** score de birô, endividamento no SCR do Banco Central, protestos, restrições e processos judiciais.
-- **Calcule a capacidade de pagamento:** renda estimada e parcela máxima, e não só o score.
-- **Aplique uma política escrita:** entrada mínima, comprometimento de renda e restrições aceitas, iguais para todos os vendedores.
-- **Registre o motivo da decisão:** quando o atraso aparecer, você sabe se a regra falhou ou se foi exceção.
+Veja como estruturar: [análise de crédito para incorporadora](https://credituz.ai/pages/analise-de-credito-score-incorporadoras.html).
 
-No Credituz OS, a análise traz score Boa Vista, SCR, protestos, restrições, processos e listas de PEP e de sanções num relatório, aplica a política da empresa e registra a decisão no CRM de crédito. As exceções seguem para decisão humana.
+## 2. Cobrar antes do vencimento
 
-## 2. Lembre antes de vencer
+O lembrete em D-3 evita o esquecimento, que é uma das causas mais comuns de atraso. Uma [régua de cobrança](https://credituz.ai/pages/regua-de-cobranca-imobiliaria.html) com contatos antes, no dia e depois do vencimento, por WhatsApp e e-mail, transforma a cobrança em processo, sem depender de alguém lembrar.
 
-Boa parte do atraso é esquecimento. Um lembrete alguns dias antes do vencimento, com o valor, a data e o meio de pagamento, resolve muito antes de virar cobrança.
+## 3. Facilitar o pagamento
 
-## 3. Facilite o pagamento
+Quando o [Pix ou o boleto](https://credituz.ai/pages/pix-boleto-cobranca-imobiliaria.html) chega na mesma mensagem, o cliente paga sem pedir segunda via. Reajustes também devem ser avisados com antecedência, com o valor novo já calculado.
 
-Cada passo a mais entre a mensagem e o pagamento é uma chance de adiar. Mande o Pix ou o boleto atualizado na própria mensagem, no canal que o cliente usa.
+## 4. Negociar com regra
 
-## 4. Trate o atraso real
+Defina alçadas: até quanto de desconto em juros, quantas parcelas de acordo e quando escalar para uma pessoa. Negociação sem regra vira exceção permanente e ensina a carteira a atrasar.
 
-- **Baixe o que foi pago:** cobrar quem já pagou desgasta o relacionamento e polui a lista de atrasados.
-- **Continue a régua depois do vencimento,** com tom mais firme e novo link, nos intervalos definidos pela operação.
-- **Separe quem precisa de negociação:** renegociação é trabalho de uma pessoa, com a régua cuidando do resto.
-- **Registre o motivo da perda:** sem isso, não dá para ajustar a política.
+## 5. Acompanhar a carteira
 
-## Como a régua da Credituz funciona
+Acompanhe inadimplência e aging por empreendimento, por safra de vendas e por corretor. Isso mostra onde a política de crédito está frouxa e permite ajustar as regras antes que o problema cresça. Em incorporadoras, atrasos na entrada também sinalizam risco de distrato.
 
-Uma cobrança é uma régua completa com até 3 datas configuráveis, como D-3, D0 e D+3, em WhatsApp e e-mail. Com os dois canais ativos, uma cobrança pode gerar até 6 contatos automatizados. A baixa atualiza o status da parcela quando o pagamento é identificado, e a régua daquela parcela para. O Credituz OS inclui até 100 cobranças por mês, com volumes maiores sob consulta, por R$ 297 por mês no anual ou R$ 347 no mensal. No plano Service, a própria Credituz opera a cobrança da carteira.
+## Como a Credituz ajuda
 
-## O que medir
+O [Credituz OS](https://credituz.ai/pages/credituz-os.html) junta a análise com política própria, a régua de cobrança com Pix e boleto, a baixa e conciliação e a carteira por unidade ou lote. O Credituz OS custa R$ 297/mês no contrato anual ou R$ 347/mês no mensal, com 5 análises de crédito (PF ou PJ), até 100 cobranças por mês e 3 usuários. Análises adicionais custam R$ 24,90 (PF) ou R$ 29,90 (PJ). No plano Service, a Credituz opera a cobrança da carteira.
 
-- **Atraso por safra de aprovação:** mostra se o problema está na entrada.
-- **Atraso por empreendimento ou produto.**
-- **Tempo entre vencimento e pagamento.**
-- **Parcelas pagas depois do lembrete prévio.**
-- **Motivos de perda registrados.**
-
-## Quando automatizar não basta
-
-- **Política de crédito frouxa:** a régua não salva uma carteira mal aprovada.
-- **Condição de pagamento incompatível com o público:** às vezes o ajuste é no produto, e não na cobrança.
-- **Clientes em dificuldade real:** precisam de negociação humana, com regras claras de acordo.
+Para incorporadoras, veja também [gestão de inadimplência e distrato](https://credituz.ai/pages/artigos/gestao-inadimplencia-incorporadoras-ia-reduzir-distrato.html).
 
 ## Perguntas frequentes
 
-### O que mais reduz a inadimplência?
+### Qual a principal causa de inadimplência no setor imobiliário?
 
-Decidir melhor na entrada. Uma análise com capacidade de pagamento e uma política escrita evitam o atraso antes da primeira parcela. Depois disso, lembrete prévio e meio de pagamento fácil resolvem a maior parte do esquecimento.
+Duas causas aparecem com frequência: aprovação sem critério claro de renda e entrada, e esquecimento do vencimento. A primeira se resolve com política de crédito; a segunda, com cobrança preventiva.
 
-### A régua de cobrança substitui o time de cobrança?
+### Cobrar antes do vencimento funciona?
 
-Não. A régua cuida dos lembretes e da cobrança de rotina. A negociação de quem está em dificuldade continua com uma pessoa.
+Sim. O lembrete alguns dias antes, com o meio de pagamento na mensagem, reduz atrasos por esquecimento e não desgasta a relação com o cliente.
 
-### Dá para parar de cobrar quem já pagou?
+### Como negociar parcelas atrasadas sem perder controle?
 
-Sim. No Credituz OS, a parcela é baixada quando o pagamento é identificado, e a régua daquela parcela para.
+Com alçadas definidas: limite de desconto, número de parcelas do acordo e quando escalar para uma pessoa. Tudo registrado no histórico do cliente.
 
-### Quanto custa?
+### A Credituz faz a cobrança pela empresa?
 
-O Credituz OS custa R$ 297 por mês no anual ou R$ 347 no mensal, com 5 análises avançadas, até 100 cobranças por mês e 3 usuários.
+No Credituz OS, a régua roda automaticamente por WhatsApp e e-mail. No plano Service, a Credituz opera a cobrança da carteira.
 
-Guia relacionado: [Software para incorporadora: o que precisa ter](https://credituz.ai/pages/software-para-incorporadora.html)
+## Referências
+
+- [Lei 13.786/2018 (Lei do Distrato)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13786.htm) (Planalto)
+- [Régua de cobrança pelo WhatsApp](https://credituz.ai/pages/regua-de-cobranca-imobiliaria.html) (Credituz)
+
+Guia relacionado: [Régua de cobrança pelo WhatsApp: modelo e checklist](https://credituz.ai/pages/regua-de-cobranca-imobiliaria.html)

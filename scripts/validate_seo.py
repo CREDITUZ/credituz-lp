@@ -194,8 +194,10 @@ def main():
         "STATIC_ARTICLES_END", 1
     )[0]
     static_cards = len(re.findall(r'<a class="card" href="artigos/', static_section))
-    if static_cards != 135:
-        errors.append(f"blog deve pré-renderizar 135 cards; encontrou {static_cards}")
+    listed = re.search(r"const ARTICLES = (\[.*?\]);\s*\nlet activeCat", blog, re.S)
+    expected = len(json.loads(listed.group(1))) if listed else -1
+    if static_cards != expected:
+        errors.append(f"blog deve pré-renderizar {expected} cards (um por artigo em ARTICLES); encontrou {static_cards}")
     if "STATIC_ARTICLES_START" not in blog or "STATIC_ARTICLES_END" not in blog:
         errors.append("marcadores do índice estático do blog ausentes")
 
