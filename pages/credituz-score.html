@@ -51,6 +51,14 @@
   emit('landing_view',{ref:'credituz-score'});
 })(window,document);
 </script>
+<!-- czk:tracking -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x9164w0d5g");
+</script>
 </head>
 <body>
 <nav><div class="wrap navin"><a class="logo" href="../index.html"><img src="../assets/logo-credituz.png" alt="Credituz"></a><a class="back" href="analise-de-credito-score-incorporadoras.html">Solução para empresas →</a></div></nav>
@@ -153,5 +161,30 @@
 <section class="final wrap"><div class="box"><h2>Uma análise completa, sem assinatura.</h2><p>Sem assinatura. Sem mensalidade. Muito mais contexto para decidir melhor.</p><a class="btn" data-track="score_sales_final" href="https://wa.me/5511936209409" target="_blank" rel="noopener">Falar com o time comercial</a></div></section>
 </main>
 <footer><div class="wrap">© 2026 Credituz · <a href="../index.html">credituz.ai</a></div></footer>
+<!-- czk:cookies -->
+<style id="czk-css">
+.czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.czk-banner.show{transform:none}
+.czk-banner b{display:block;font-size:16px;margin-bottom:6px}
+.czk-banner p{margin:0 0 14px;color:#4E5766;font-size:13px}
+.czk-banner a{color:#0062C4}
+.czk-banner .czk-row{display:flex;gap:8px;flex-wrap:wrap}
+.czk-banner button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid #D5DDE7;background:#fff;color:#14171C}
+.czk-banner button.czk-ok{background:#0071E3;border-color:#0071E3;color:#fff}
+@media (prefers-reduced-motion:reduce){.czk-banner{transition:none}}
+</style>
+<div class="czk-banner" id="czkBanner" role="dialog" aria-live="polite" aria-label="Privacidade e cookies">
+<b>Privacidade e cookies</b>
+<p>Usamos cookies essenciais para o site funcionar e cookies analíticos para melhorar a experiência, conforme a <a href="/pages/privacidade.html">Política de Privacidade</a> e a LGPD.</p>
+<div class="czk-row"><button type="button" class="czk-ok" data-czk="all">Aceitar todos</button><button type="button" data-czk="essential">Somente essenciais</button></div>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('czkBanner'); if(!b) return;
+  var c=window.credituzConsent;
+  var lido=null;try{lido=localStorage.getItem('credituz_consent')}catch(x){}if(!lido) setTimeout(function(){b.classList.add('show')},1200);
+  b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
+})();
+</script>
 </body>
 </html>
