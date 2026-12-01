@@ -1,0 +1,20 @@
+/* Keep long article content and wide tables within the reading column. */
+.article .body {
+  overflow-wrap: anywhere;
+}
+
+.article-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.article .body .article-table-scroll table {
+  overflow-wrap: normal;
+  margin-bottom: 0;
+}
+
+.article-table-scroll:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
+}
