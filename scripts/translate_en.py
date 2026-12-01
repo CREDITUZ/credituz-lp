@@ -192,6 +192,9 @@ EN_TERMS = [
 
 # Traducoes fixas de trechos inteiros, quando a DeepL erra o sentido.
 EN_OVERRIDES = {
+    "Crédito Imobiliário Multibanco | Credituz": "Multi-bank Mortgage Credit | Credituz",
+    "Crédito imobiliário multibanco sem perder o cliente.": "Multi-bank mortgage credit without losing the customer.",
+    "Espelho de vendas e gestão de unidades | Credituz": "Sales map and unit management | Credituz",
     "Espelho de vendas: cada unidade do empreendimento em uma fonte única.": "Sales map: every unit in the development in a single source of truth.",
     "Cada unidade do empreendimento em uma fonte única.": "Every unit in the development in a single source of truth.",
 }
