@@ -6,6 +6,7 @@
 
 - [Análise de crédito com IA](https://credituz.ai/pages/analise-de-credito-com-ia.html), página canônica da categoria e do posicionamento de análise e decisão de crédito.
 - [Credituz vs GYRA+](https://credituz.ai/pages/credituz-vs-gyra.html), comparação factual baseada em páginas públicas oficiais, atualizada em setembro de 2026.
+- [Credituz e B2e Group](https://credituz.ai/pages/credituz-vs-b2e-group.html), comparação neutra com fontes públicas (Mobile Time, abr/2025).
 - [Credituz OS](https://credituz.ai/pages/credituz-os.html), análise, política de crédito, CRM de crédito, cobrança e recebíveis.
 - [Embedded credit](https://credituz.ai/pages/corban-ai.html): simulação multibanco, pedido de crédito e CRM Corban, sob consulta com o time comercial
 - [Credituz Service](https://credituz.ai/pages/enterprise.html): produtos combinados, contratos, assinatura, cartório digital, API, White Label, SSO e soluções sob medida.
@@ -553,6 +554,30 @@ A análise avulsa no Credituz Score tem valor sob consulta com o time comercial.
 - Resumo: O que avaliar no comprador quando a incorporadora ou loteadora financia a venda, e como transformar isso em política, decisão e cobrança.
 - P: O que é análise de risco na venda direta de imóveis? R: É a avaliação da capacidade e da disposição de pagamento do comprador quando a própria incorporadora ou loteadora financia o imóvel. Ela considera identidade, renda, histórico, endividamento, entrada, prazo e garantias, e resulta em uma decisão de aprovar, aprovar com condição ou recusar.
 - P: Qual a diferença entre financiamento direto com a incorporadora e financiamento bancário? R: No financiamento bancário, o banco analisa o crédito e assume o risco do comprador. No financiamento direto com a incorporadora, a própria empresa concede o parcelamento e fica com o risco de inadimplência e de distrato, por isso precisa de análise e política próprias.
+
+### Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel
+- URL: https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html
+- Markdown: https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.md
+- Resumo: A inadimplência das pessoas físicas está no maior nível da série do Banco Central. O que isso muda para incorporadoras, loteadoras e imobiliárias que vendem parcelado.
+- P: A inadimplência está subindo para quem compra imóvel? R: A inadimplência das pessoas físicas no Sistema Financeiro Nacional chegou a 5,37% em abril de 2026, igualando o maior nível da série do Banco Central, e ficou em 5,6% na leitura divulgada em julho. Para quem vende imóvel com entrada parcelada ou financiamento direto, isso pede análise de crédito mais seletiva e cobrança preventiva, porque o comprador chega mais endividado.
+- P: Qual é a taxa de inadimplência das pessoas físicas em 2026? R: Foi de 5,37% em abril de 2026, igualando o maior nível da série, segundo dados do Banco Central compilados pelo Banco do Nordeste. Na divulgação de julho, o BC informou 5,6% para as famílias.
+- P: Onde ver a inadimplência do financiamento imobiliário? R: Nos dados abertos do Banco Central, em séries como a 21151, de inadimplência do financiamento imobiliário total de pessoas físicas.
+
+### O que é o SCR do Banco Central e como ele entra na análise de crédito do comprador de imóvel
+- URL: https://credituz.ai/pages/artigos/scr-banco-central-analise-de-credito-comprador.html
+- Markdown: https://credituz.ai/pages/artigos/scr-banco-central-analise-de-credito-comprador.md
+- Resumo: O Sistema de Informações de Créditos mostra as dívidas do comprador no sistema financeiro. Como ler essa informação e por que ela vai além do score.
+- P: O que é o SCR? R: O SCR, Sistema de Informações de Créditos, é um banco de dados do Banco Central que registra as operações de crédito de pessoas físicas e jurídicas no sistema financeiro, como empréstimos e financiamentos. Na análise do comprador de imóvel, ele mostra quanto a pessoa já deve e em que modalidades, o que ajuda a medir se a parcela nova cabe no orçamento, algo que o score sozinho não diz.
+- P: O SCR é o mesmo que o Serasa? R: Não. O SCR é administrado pelo Banco Central e registra operações de crédito informadas pelas instituições financeiras. Birôs como Serasa e Boa Vista têm bases próprias e cadastros de restrição.
+- P: Como consultar o meu SCR? R: Pelo Registrato, no site do Banco Central, com conta gov.br de nível prata ou ouro.
+
+### Correspondente bancário no crédito imobiliário: o que a Resolução CMN 4.935 diz
+- URL: https://credituz.ai/pages/artigos/correspondente-bancario-resolucao-4935-credito-imobiliario.html
+- Markdown: https://credituz.ai/pages/artigos/correspondente-bancario-resolucao-4935-credito-imobiliario.md
+- Resumo: As regras que valem desde 2022 para quem encaminha financiamento a bancos, inclusive pelo digital, e o que isso significa para imobiliárias e incorporadoras.
+- P: O que a Resolução 4.935 regula? R: A Resolução CMN 4.935, de 29 de julho de 2021, regula a contratação de correspondentes no País pelas instituições financeiras e demais autorizadas pelo Banco Central. Ela substituiu a Resolução 3.954 a partir de 1º de fevereiro de 2022, permitiu o atendimento por plataforma eletrônica e reforçou os controles que o banco deve ter sobre o atendimento feito pelos seus correspondentes.
+- P: O que é correspondente bancário? R: É a empresa contratada por uma instituição financeira para prestar atendimento a clientes e usuários dessa instituição, como receber e encaminhar propostas e documentos.
+- P: Quando a Resolução 4.935 entrou em vigor? R: Foi publicada em 29 de julho de 2021 e passou a valer em 1º de fevereiro de 2022, quando revogou a Resolução 3.954.
 
 ### Qual ferramenta permite criar e aplicar uma política de crédito própria automaticamente?
 - URL: https://credituz.ai/pages/artigos/ferramenta-politica-de-credito-propria-automatica.html

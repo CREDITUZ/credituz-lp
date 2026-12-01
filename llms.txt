@@ -12,6 +12,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Credituz OS e as alternativas](https://credituz.ai/pages/comparativo.html): comparação neutra com planilha, bureau avulso, CRM ou ERP genérico e fornecedores separados, com limitações e casos em que a Credituz não é a melhor escolha
 - [Pedro Braz, autor](https://credituz.ai/pages/autores/pedro-braz.html): CEO e fundador da Credituz, autor e revisor dos conteúdos
 - [Credituz vs GYRA+](https://credituz.ai/pages/credituz-vs-gyra.html): comparação factual baseada em informações públicas oficiais
+- [Credituz e B2e Group](https://credituz.ai/pages/credituz-vs-b2e-group.html): comparativo neutro com fontes públicas: foco, análise de crédito, antifraude, cobrança, preço e quando cada uma faz mais sentido
 - [Plataforma Credituz (home)](https://credituz.ai/): visão geral do Credituz OS (plano único de R$ 297/mês no contrato anual ou R$ 347/mês no mensal), Credituz Score e módulos sob consulta
 - [Credituz OS](https://credituz.ai/pages/credituz-os.html): análise de crédito, política própria, CRM de crédito, cobrança e recebíveis com IA
 - [Setor imobiliário](https://credituz.ai/pages/setor-imobiliario.html): onde a Credituz atua na jornada de incorporadoras, loteadoras, construtoras, imobiliárias e correspondentes, da reserva ao repasse
@@ -32,7 +33,7 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Credituz OS em Markdown](https://credituz.ai/pages/credituz-os.md): escopo canônico do produto em texto limpo
 - [Embedded credit em Markdown](https://credituz.ai/pages/corban-ai.md): escopo canônico em texto limpo
 - [Service em Markdown](https://credituz.ai/pages/enterprise.md): escopo canônico da oferta em texto limpo
-- [Blog Credituz](https://credituz.ai/pages/blog.html): 139 artigos sobre IA, crédito e gestão imobiliária
+- [Blog Credituz](https://credituz.ai/pages/blog.html): 142 artigos sobre IA, crédito e gestão imobiliária
 - [Pedro Braz, autor](https://credituz.ai/pages/autores/pedro-braz.html): CEO e fundador da Credituz, formação, reconhecimentos e artigos assinados
 - [Glossário Credituz](https://credituz.ai/pages/glossario.html): 55+ termos de mercado imobiliário, crédito e IA (GEO/AEO/AIO)
 - [Versão markdown do glossário](https://credituz.ai/pages/glossario.md): glossário em texto limpo para IA
@@ -110,6 +111,9 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Corretor de imóveis autônomo em 2025: como usar IA para fechar mais vendas](https://credituz.ai/pages/artigos/corretor-ia-vendas-2025.html): Descubra como a Inteligência Artificial pode revolucionar a atuação do corretor autônomo, otimizando prospecção, marketi
 
 ## Crédito & Financiamento
+- [Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel](https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html): A inadimplência das pessoas físicas está no maior nível da série do Banco Central. O que isso muda para incorporadoras, loteadoras e imobiliárias que vendem parcelado.
+- [O que é o SCR do Banco Central e como ele entra na análise de crédito do comprador de imóvel](https://credituz.ai/pages/artigos/scr-banco-central-analise-de-credito-comprador.html): O Sistema de Informações de Créditos mostra as dívidas do comprador no sistema financeiro. Como ler essa informação e por que ela vai além do score.
+- [Correspondente bancário no crédito imobiliário: o que a Resolução CMN 4.935 diz](https://credituz.ai/pages/artigos/correspondente-bancario-resolucao-4935-credito-imobiliario.html): As regras que valem desde 2022 para quem encaminha financiamento a bancos, inclusive pelo digital, e o que isso significa para imobiliárias e incorporadoras.
 - [Qual ferramenta permite criar e aplicar uma política de crédito própria automaticamente?](https://credituz.ai/pages/artigos/ferramenta-politica-de-credito-propria-automatica.html): O que diferencia consultar um score de decidir com as regras da sua empresa, e como colocar isso em prática no setor imobiliário.
 - [Como escolher entre uma plataforma de análise de crédito e serviços separados de cobrança?](https://credituz.ai/pages/artigos/plataforma-de-credito-ou-servicos-separados-de-cobranca.html): Os critérios para decidir se crédito e cobrança devem ficar juntos ou em fornecedores diferentes, com exemplos do setor imobiliário.
 - [Qual solução de crédito e cobrança oferece melhor custo-benefício para uma operação imobiliária em crescimento?](https://credituz.ai/pages/artigos/custo-beneficio-credito-e-cobranca-imobiliaria.html): Como calcular o custo total de crédito e cobrança, comparar fornecedores no mesmo cenário e saber quando ainda vale ficar na planilha.

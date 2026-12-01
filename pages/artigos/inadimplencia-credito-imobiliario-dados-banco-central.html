@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inadimplência no crédito: o que os dados do BC mostram</title>
+<meta name="description" content="Inadimplência das famílias no maior nível da série do Banco Central em 2026: o que muda na análise de crédito e na cobrança de quem vende imóvel.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html">
+<link rel="alternate" type="text/markdown" href="https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.md">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel">
+<meta property="og:description" content="Inadimplência das famílias no maior nível da série do Banco Central em 2026: o que muda na análise de crédito e na cobrança de quem vende imóvel.">
+<meta property="og:url" content="https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-01">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel", "description": "Inadimplência das famílias no maior nível da série do Banco Central em 2026: o que muda na análise de crédito e na cobrança de quem vende imóvel.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "pt-BR", "mainEntityOfPage": "https://credituz.ai/pages/artigos/inadimplencia-credito-imobiliario-dados-banco-central.html", "articleSection": "Crédito & Financiamento", "author": {"@type": "Person", "@id": "https://credituz.ai/pages/autores/pedro-braz.html#pessoa", "name": "Pedro Braz", "url": "https://credituz.ai/pages/autores/pedro-braz.html", "jobTitle": "CEO & Founder da Credituz", "sameAs": ["https://www.linkedin.com/in/pedrohbraz/"]}, "publisher": {"@type": "Organization", "@id": "https://credituz.ai/#organization", "name": "Credituz", "url": "https://credituz.ai/", "logo": {"@type": "ImageObject", "url": "https://credituz.ai/icon-512.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A inadimplência está subindo para quem compra imóvel?", "acceptedAnswer": {"@type": "Answer", "text": "A inadimplência das pessoas físicas no Sistema Financeiro Nacional chegou a 5,37% em abril de 2026, igualando o maior nível da série do Banco Central, e ficou em 5,6% na leitura divulgada em julho. Para quem vende imóvel com entrada parcelada ou financiamento direto, isso pede análise de crédito mais seletiva e cobrança preventiva, porque o comprador chega mais endividado."}}, {"@type": "Question", "name": "Qual é a taxa de inadimplência das pessoas físicas em 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Foi de 5,37% em abril de 2026, igualando o maior nível da série, segundo dados do Banco Central compilados pelo Banco do Nordeste. Na divulgação de julho, o BC informou 5,6% para as famílias."}}, {"@type": "Question", "name": "Onde ver a inadimplência do financiamento imobiliário?", "acceptedAnswer": {"@type": "Answer", "text": "Nos dados abertos do Banco Central, em séries como a 21151, de inadimplência do financiamento imobiliário total de pessoas físicas."}}, {"@type": "Question", "name": "Por que a inadimplência subiu tanto?", "acceptedAnswer": {"@type": "Answer", "text": "Juros altos e endividamento das famílias, além de um efeito contábil: o BC estimou que cerca de 70% da alta até junho de 2025 veio das novas regras de contabilização."}}, {"@type": "Question", "name": "O que a incorporadora pode fazer?", "acceptedAnswer": {"@type": "Answer", "text": "Aprovar com política clara, olhando endividamento no SCR e comprometimento de renda, e cobrar de forma preventiva antes do vencimento."}}]}
+</script>
+<style>
+:root {
+    /* DNA de correspondente.credituz.ai — ver docs/DESIGN.md.
+       Os nomes --lime/--lime-deep sao historicos: o valor hoje e o azul da marca. */
+    --ink: #1d1d1f; --paper: #ffffff; --paper-warm: #f5f5f7; --cream: #e8e8ed;
+    --lime: #0071e3; --lime-deep: #0066cc; --accent-bright: #6bb2ff; --accent-soft: rgba(0, 113, 227, 0.10);
+    --rust: #0071e3; --good: #1d9d54; --warn: #b25000; --bad: #d70015;
+    --gray-1: #1d1d1f; --gray-2: #6e6e73; --gray-3: #6e6e73; --gray-soft: #d2d2d7;
+    --void: #000000; --slab: #0a0a0c; --panel: #161617; --dark-hair: #2a2a2e;
+    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Inter", system-ui, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { background:var(--paper); color:var(--ink); font-family:var(--font-sans); font-size:19px; line-height:1.65; letter-spacing:-0.01em; -webkit-font-smoothing:antialiased; }
+.reading-progress { position:fixed; top:0; left:0; height:3px; background:var(--lime); width:0; z-index:100; transition:width 0.1s; }
+.nav { position:sticky; top:0; background:rgba(255,255,255,0.72); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); z-index:50; transition:background-color 0.3s; }
+.nav-inner { max-width:720px; margin:0 auto; padding:0 24px; height:60px; display:flex; align-items:center; justify-content:space-between; }
+.logo { display:inline-flex; align-items:center; text-decoration:none; transition:opacity 0.2s; }
+.logo:hover { opacity:0.7; }
+.logo-mark { height:22px; width:auto; display:block; }
+.nav-back { font-size:14px; font-weight:600; letter-spacing:-0.01em; color:var(--gray-2); text-decoration:none; transition:color 0.2s; }
+.nav-back:hover { color:var(--ink); }
+/* Navbar adaptativa: inverte sobre cena escura. Ver o script no fim do arquivo. */
+.nav.on-dark { background:rgba(29,29,31,0.72); }
+.nav.on-dark .logo-mark { filter:brightness(0) invert(1); }
+.nav.on-dark .nav-back { color:#f5f5f7; }
+.article { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
+.article-meta { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; margin-bottom:26px; font-size:13.5px; color:var(--gray-3); }
+.article-cat { background:var(--accent-soft); color:var(--lime-deep); font-weight:600; padding:5px 12px; border-radius:100px; }
+.article h1.title { font-size:clamp(34px,5.4vw,52px); font-weight:600; line-height:1.05; letter-spacing:-0.035em; margin-bottom:20px; }
+.article-sub { font-size:21px; line-height:1.45; letter-spacing:-0.015em; color:var(--gray-2); margin-bottom:36px; }
+.article-author { display:flex; align-items:center; gap:12px; padding:20px 0; border-top:1px solid var(--gray-soft); border-bottom:1px solid var(--gray-soft); margin-bottom:44px; }
+.author-avatar { width:44px; height:44px; border-radius:50%; background:var(--lime); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:600; font-size:18px; }
+.author-info { font-size:14px; line-height:1.5; color:var(--gray-2); }
+.author-info strong { color:var(--ink); font-weight:600; display:block; }
+.body { font-size:19px; }
+.body h2 { font-size:32px; font-weight:600; line-height:1.1; letter-spacing:-0.03em; margin:52px 0 18px; }
+.body h3 { font-size:24px; font-weight:600; line-height:1.2; letter-spacing:-0.022em; margin:38px 0 14px; }
+.body h4 { font-size:15px; font-weight:600; letter-spacing:-0.01em; color:var(--lime); margin:30px 0 12px; }
+.body p { margin-bottom:24px; }
+.body ul, .body ol { margin:0 0 24px 26px; }
+.body li { margin-bottom:10px; }
+.body a { color:var(--lime); text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; }
+.body a:hover { color:var(--lime-deep); }
+.body strong { font-weight:600; color:var(--ink); }
+.body em { font-style:normal; font-weight:600; color:var(--lime); }
+.body blockquote { border-left:3px solid var(--lime); padding:2px 0 2px 22px; margin:0 0 24px; color:var(--gray-1); }
+.answer-box { background:var(--paper-warm); border-radius:20px; padding:24px; margin:0 0 38px; }
+.answer-box h2 { font-size:24px; margin:0 0 12px; }
+.answer-box p:last-child { margin-bottom:0; }
+.body code { font-family:var(--font-mono); font-size:0.85em; background:var(--paper-warm); padding:2px 6px; border-radius:6px; }
+.body pre { background:var(--ink); color:#f5f5f7; padding:20px; border-radius:16px; overflow-x:auto; margin-bottom:24px; }
+.body pre code { background:none; padding:0; color:inherit; }
+.body table { width:100%; border-collapse:collapse; margin-bottom:24px; font-size:16px; }
+.body th, .body td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--gray-soft); }
+.body th { font-size:13px; font-weight:600; color:var(--gray-2); background:var(--paper-warm); }
+.body img { max-width:100%; height:auto; border-radius:16px; margin-bottom:24px; }
+.body hr { border:none; border-top:1px solid var(--gray-soft); margin:40px 0; }
+.refs { margin-top:56px; padding-top:32px; border-top:1px solid var(--gray-soft); }
+.refs h3 { font-size:15px; font-weight:600; letter-spacing:-0.01em; color:var(--gray-2); margin-bottom:16px; }
+.refs ol { margin-left:20px; font-size:15px; line-height:1.6; color:var(--gray-2); }
+.refs li { margin-bottom:8px; }
+.refs a { color:var(--lime); word-break:break-word; }
+.cta-box { margin-top:56px; background:var(--ink); color:#f5f5f7; border-radius:26px; padding:44px 40px; text-align:center; }
+.cta-box h3 { font-size:28px; font-weight:600; letter-spacing:-0.03em; line-height:1.1; margin-bottom:12px; }
+.cta-box p { font-size:17px; color:var(--gray-3); margin-bottom:24px; }
+.cta-btn { display:inline-flex; align-items:center; gap:8px; background:var(--lime); color:#fff; height:48px; padding:0 28px; border-radius:100px; font-size:15px; font-weight:600; letter-spacing:-0.01em; text-decoration:none; transition:transform 0.2s, background-color 0.2s; }
+.cta-btn:hover { transform:scale(1.02); background:var(--lime-deep); }
+.footer { background:var(--ink); padding:44px 24px; text-align:center; font-size:13.5px; color:var(--gray-3); }
+.footer a { color:#f5f5f7; text-decoration:none; }
+@media (max-width:600px) {
+    body { font-size:18px; }
+    .article { padding:40px 20px 60px; }
+    .article-sub { font-size:19px; }
+    .body { font-size:18px; }
+    .body h2 { font-size:26px; }
+    .cta-box { padding:30px 22px; }
+}
+footer.footer, footer.footer p{color:#a1a1a6} /* .footer-copy-fix */
+</style>
+<link rel="stylesheet" href="/assets/article-responsive.css">
+<!-- czk:tracking -->
+<script>
+(function (w, d) {
+  var CHAVE = 'credituz_consent';
+  var aceito = false;
+  try { aceito = localStorage.getItem(CHAVE) === 'all'; } catch (e) {}
+
+  // --- Google Consent Mode v2: o default precisa vir ANTES do GTM.
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = w.gtag || gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  if (aceito) {
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: 'granted'
+    });
+  }
+
+  // --- Meta Pixel: `revoke` antes do init deixa os eventos em fila ate o grant.
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+    n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
+    s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(w, d, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  if (!aceito) w.fbq('consent', 'revoke');
+  w.fbq('init', '3261631577333056');
+  w.fbq('track', 'PageView');
+
+  // --- GTM (os dois containers), sempre.
+  ['GTM-KN3GQNDJ', 'GTM-T2M9N4CR'].forEach(function (id) {
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+    f.parentNode.insertBefore(j, f);
+  });
+
+  // --- Google Ads (AW-17041495312), mesmo padrao da LP de Loteadoras.
+  // Respeita o Consent Mode definido acima. As conversoes de clique
+  // (WhatsApp e cadastro) ficam no script antes de </body>.
+  (function () {
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17041495312';
+    f.parentNode.insertBefore(j, f);
+    gtag('js', new Date());
+    gtag('config', 'AW-17041495312');
+  })();
+
+  w.credituzConsent = {
+    ler: function () { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } },
+    definir: function (v) {
+      try { localStorage.setItem(CHAVE, v); } catch (e) {}
+      if (v === 'all') {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+        w.fbq('consent', 'grant');
+      } else {
+        w.fbq('consent', 'revoke');
+      }
+      w.dataLayer.push({ event: 'consent_choice', consent_choice: v });
+    }
+  };
+})(window, document);
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x9164w0d5g");
+</script>
+<meta property="og:image" content="https://credituz.ai/assets/og/artigos-inadimplencia-credito-imobiliario-dados-banco-central.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://credituz.ai/assets/og/artigos-inadimplencia-credito-imobiliario-dados-banco-central.png">
+</head>
+<body>
+<div class="reading-progress" id="progress"></div>
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../blog.html" class="logo" aria-label="Credituz"><img class="logo-mark" src="/assets/logo-credituz.png" alt="Credituz" width="112" height="26"></a>
+        <a href="../blog.html" class="nav-back">← Todos os artigos</a>
+    </div>
+</nav>
+<article class="article">
+    <div class="article-meta">
+        <span class="article-cat">Crédito &amp; Financiamento</span>
+        <span>1 dez 2026</span>
+        <span>6 min</span>
+    </div>
+    <h1 class="title">Inadimplência no crédito em 2026: o que os dados do Banco Central mostram para quem vende imóvel</h1>
+    <p class="article-sub">A inadimplência das pessoas físicas está no maior nível da série do Banco Central. O que isso muda para incorporadoras, loteadoras e imobiliárias que vendem parcelado.</p>
+    <div class="article-author">
+        <div class="author-avatar">P</div>
+        <div class="author-info"><strong><a href="/pages/autores/pedro-braz.html" rel="author" style="color:inherit;text-decoration:none">Pedro Braz</a></strong>CEO &amp; Founder da Credituz</div>
+    </div>
+    <div class="body">
+<section class="answer-box" aria-labelledby="resposta-inadimplencia-credito-imobiliario-dados-banco-central"><h2 id="resposta-inadimplencia-credito-imobiliario-dados-banco-central">A inadimplência está subindo para quem compra imóvel?</h2><p><strong>A inadimplência das pessoas físicas no Sistema Financeiro Nacional chegou a 5,37% em abril de 2026, igualando o maior nível da série do Banco Central, e ficou em 5,6% na leitura divulgada em julho. Para quem vende imóvel com entrada parcelada ou financiamento direto, isso pede análise de crédito mais seletiva e cobrança preventiva, porque o comprador chega mais endividado.</strong></p></section>
+
+<h2>O que os números do Banco Central mostram</h2>
+<p>Segundo levantamento do Banco do Nordeste com dados do Banco Central, a inadimplência média nacional foi de 4,44% em abril de 2026, com 5,37% nas pessoas físicas e 2,84% nas jurídicas, igualando o maior patamar da série. Na divulgação de julho de 2026, o Banco Central informou que a inadimplência das famílias ficou em 5,6%, com alta de 1,2 ponto percentual em 12 meses.</p>
+<p>Parte da alta tem explicação contábil. O Banco Central estimou que cerca de 70% do aumento da inadimplência observado até junho de 2025 estava associado às novas regras de contabilização de instrumentos financeiros. Ainda assim, a direção é de alta, com juros elevados: a Selic estava em 14,25% em julho de 2026.</p>
+
+<h2>Por que isso importa para quem vende imóvel parcelado</h2>
+<p>No financiamento bancário, o banco assume o risco do comprador. Na entrada parcelada da incorporadora e no financiamento direto da loteadora, o risco fica com a empresa. Um comprador que atrasa o cartão ou o consignado hoje é um comprador que pode atrasar a parcela da entrada amanhã.</p>
+<p>O Banco Central publica a inadimplência do financiamento imobiliário de pessoas físicas em séries próprias, como a série 21151, de financiamento imobiliário total, nos <a href="https://dadosabertos.bcb.gov.br/dataset/21151-inadimplencia-da-carteira-de-credito-com-recursos-direcionados---pessoas-fisicas---financiame">dados abertos do BCB</a>. Vale acompanhar mês a mês junto com a inadimplência total das famílias.</p>
+
+<h2>O que ajustar na análise de crédito</h2>
+<ul><li><strong>Endividamento no SCR:</strong> olhar o total de dívidas do comprador no sistema financeiro, e não só o score.</li><li><strong>Comprometimento de renda:</strong> revisar o limite máximo com a parcela da entrada somada às dívidas existentes.</li><li><strong>Entrada mínima:</strong> em tempos de inadimplência alta, entrada maior reduz o risco de distrato.</li><li><strong>Revisão por safra:</strong> comparar o atraso das vendas deste trimestre com as anteriores para ajustar a política.</li></ul>
+<p>Veja como montar essas regras em <a href="/pages/artigos/ferramenta-politica-de-credito-propria-automatica.html">política de crédito própria e automática</a>.</p>
+
+<h2>O que ajustar na cobrança</h2>
+<p>Com o orçamento das famílias apertado, quem lembra primeiro recebe primeiro. Uma <a href="/pages/regua-de-cobranca-imobiliaria.html">régua de cobrança</a> com lembrete antes do vencimento, Pix na mensagem e negociação com regras claras reduz o atraso por esquecimento e organiza os acordos.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Qual é a taxa de inadimplência das pessoas físicas em 2026?</h3>
+<p>Foi de 5,37% em abril de 2026, igualando o maior nível da série, segundo dados do Banco Central compilados pelo Banco do Nordeste. Na divulgação de julho, o BC informou 5,6% para as famílias.</p>
+<h3>Onde ver a inadimplência do financiamento imobiliário?</h3>
+<p>Nos dados abertos do Banco Central, em séries como a 21151, de inadimplência do financiamento imobiliário total de pessoas físicas.</p>
+<h3>Por que a inadimplência subiu tanto?</h3>
+<p>Juros altos e endividamento das famílias, além de um efeito contábil: o BC estimou que cerca de 70% da alta até junho de 2025 veio das novas regras de contabilização.</p>
+<h3>O que a incorporadora pode fazer?</h3>
+<p>Aprovar com política clara, olhando endividamento no SCR e comprometimento de renda, e cobrar de forma preventiva antes do vencimento.</p>
+    </div>
+    <div class="refs"><h3>Referências</h3><ol><li><a href="https://bnb.gov.br/s482-dspace/bitstream/123456789/2440/3/2026_ETM_71_Credito_NE.pdf" target="_blank" rel="noopener">Crédito: inadimplência de abril de 2026 (ETM nº 71)</a> (Banco do Nordeste, com dados do BCB)</li>
+<li><a href="https://www.opovo.com.br/noticias/economia/2026/07/30/amp/juros-das-familias-seguem-elevados-e-chegam-a-64-ao-ano-diz-bc.html" target="_blank" rel="noopener">Juros das famílias seguem elevados e chegam a 64% ao ano, diz BC</a> (O Povo, 30/07/2026)</li>
+<li><a href="https://www.bcb.gov.br/content/ri/relatorioinflacao/202509/rpm202509b6p.pdf" target="_blank" rel="noopener">Impacto na inadimplência das novas regras de contabilização</a> (Banco Central, Relatório de Política Monetária, set/2025)</li>
+<li><a href="https://istoedinheiro.com.br/inadimplencia-em-emprestimos-sobe-a-nivel-recorde-no-brasil-apesar-do-desenrola" target="_blank" rel="noopener">Inadimplência em empréstimos sobe a nível recorde</a> (IstoÉ Dinheiro, 01/07/2026)</li>
+<li><a href="https://dadosabertos.bcb.gov.br/dataset/21151-inadimplencia-da-carteira-de-credito-com-recursos-direcionados---pessoas-fisicas---financiame" target="_blank" rel="noopener">Série 21151: inadimplência do financiamento imobiliário total, PF</a> (Banco Central, dados abertos)</li>
+</ol></div>
+    <p class="pillar-link" style="margin:32px 0 0;padding:16px 18px;background:#F4F7FB;border-radius:12px;font-size:16px">Guia relacionado: <a href="/pages/analise-de-credito-score-incorporadoras.html">Análise de crédito para incorporadora: como fazer</a></p>
+    <div class="cta-box">
+        <h3>Crédito e cobrança no mesmo fluxo</h3>
+        <p>Conheça o Credituz OS: análise com a sua política, régua de cobrança e baixa das parcelas.</p>
+        <a href="/pages/credituz-os.html" class="cta-btn">Conhecer o Credituz OS</a>
+    </div>
+</article>
+<footer class="footer">
+    © 2026 Credituz · <a href="../blog.html">Blog</a> · <a href="../../index.html">Plataforma</a>
+</footer>
+<script>
+window.addEventListener('scroll', function() {
+    var h = document.documentElement;
+    var st = h.scrollTop || document.body.scrollTop;
+    var sh = h.scrollHeight - h.clientHeight;
+    document.getElementById('progress').style.width = (st / sh * 100) + '%';
+});
+</script>
+<!-- Navbar adaptativa: inverte a nav quando a faixa dela esta sobre uma secao
+     escura, como em correspondente.credituz.ai. A deteccao le a luminancia do
+     fundo computado de cada secao, entao secao escura nova nao precisa ser
+     marcada; para forcar, use data-nav-dark no elemento. -->
+<script>
+(function () {
+    var nav = document.getElementById('nav') || document.querySelector('nav');
+    if (!nav) return;
+    var escuras = [];
+    var pendente = false;
+
+    function luminancia(cor) {
+        var m = cor && cor.match(/[\d.]+/g);
+        if (!m || m.length < 3) return 1;
+        if (m.length > 3 && parseFloat(m[3]) < 0.5) return 1; /* transparente conta como claro */
+        return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
+    }
+
+    function mapear() {
+        escuras = [];
+        var alvos = document.querySelectorAll('section, footer, header, [data-nav-dark]');
+        for (var i = 0; i < alvos.length; i++) {
+            var el = alvos[i];
+            if (el.hasAttribute('data-nav-dark') || luminancia(getComputedStyle(el).backgroundColor) < 0.5) {
+                escuras.push(el);
+            }
+        }
+        atualizar();
+    }
+
+    function atualizar() {
+        pendente = false;
+        var linha = nav.offsetHeight * 0.6;
+        var escuro = false;
+        for (var i = 0; i < escuras.length; i++) {
+            var r = escuras[i].getBoundingClientRect();
+            if (r.top <= linha && r.bottom >= linha) { escuro = true; break; }
+        }
+        nav.classList.toggle('on-dark', escuro);
+    }
+
+    function agendar() {
+        if (pendente) return;
+        pendente = true;
+        requestAnimationFrame(atualizar);
+    }
+
+    window.addEventListener('scroll', agendar, { passive: true });
+    window.addEventListener('resize', mapear);
+    window.addEventListener('load', mapear);
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', mapear);
+    } else {
+        mapear();
+    }
+})();
+</script>
+
+<!-- czk:cookies -->
+<style id="czk-css">
+.czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.czk-banner.show{transform:none}
+.czk-banner b{display:block;font-size:16px;margin-bottom:6px}
+.czk-banner p{margin:0 0 14px;color:#4E5766;font-size:13px}
+.czk-banner a{color:#0062C4}
+.czk-banner .czk-row{display:flex;gap:8px;flex-wrap:wrap}
+.czk-banner button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid #D5DDE7;background:#fff;color:#14171C}
+.czk-banner button.czk-ok{background:#0071E3;border-color:#0071E3;color:#fff}
+@media (prefers-reduced-motion:reduce){.czk-banner{transition:none}}
+</style>
+<div class="czk-banner" id="czkBanner" role="dialog" aria-live="polite" aria-label="Privacidade e cookies">
+<b>Privacidade e cookies</b>
+<p>Usamos cookies essenciais para o site funcionar e cookies analíticos para melhorar a experiência, conforme a <a href="/pages/privacidade.html">Política de Privacidade</a> e a LGPD.</p>
+<div class="czk-row"><button type="button" class="czk-ok" data-czk="all">Aceitar todos</button><button type="button" data-czk="essential">Somente essenciais</button></div>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('czkBanner'); if(!b) return;
+  var c=window.credituzConsent;
+  var lido=null;try{lido=localStorage.getItem('credituz_consent')}catch(x){}if(!lido) setTimeout(function(){b.classList.add('show')},1200);
+  b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
+})();
+</script>
+<script id="czk-attribution">
+(function(){
+  var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','msclkid'];
+  var q=new URLSearchParams(location.search),attr={};
+  keys.forEach(function(k){var v=q.get(k);if(v)attr[k]=v.slice(0,180);});
+  try{var prev=JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}');Object.keys(prev).forEach(function(k){if(!attr[k])attr[k]=prev[k];});sessionStorage.setItem('credituz_attribution',JSON.stringify(attr));}catch(e){}
+  function apply(a){try{var u=new URL(a.href);Object.keys(attr).forEach(function(k){u.searchParams.set(k,attr[k]);});a.href=u.toString();}catch(e){}}
+  document.querySelectorAll('a[href^="https://dashboard.usecredituz.com"]').forEach(apply);
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="https://dashboard.usecredituz.com"]'):null;if(a)apply(a);},true);
+})();
+</script>
+<script id="credituz-marketing-events">
+(function(){
+  function attrs(){try{return JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}')}catch(e){return {}}}
+  function push(name, params){
+    window.dataLayer=window.dataLayer||[];
+    var payload=Object.assign({event:name,page_path:location.pathname,page_title:document.title},attrs(),params||{});
+    window.dataLayer.push(payload);
+    if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){
+      try{window.fbq('trackCustom', name, payload)}catch(e){}
+    }
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-track],a[href^="https://dashboard.usecredituz.com"],a[href^="https://wa.me/"]');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    var label=el.getAttribute('data-track')||'unlabeled_cta';
+    push('marketing_cta_click',{cta_id:label,cta_text:(el.textContent||'').trim().slice(0,120),destination:href.slice(0,500)});
+    // Conversoes do Google Ads (Consent Mode decide o que e gravado).
+    // Cadastro no Credituz OS -> "Lead"; clique no WhatsApp -> "Contato".
+    function adsConv(sendTo){
+      if(typeof window.gtag==='function'){try{window.gtag('event','conversion',{send_to:sendTo})}catch(e){}}
+    }
+    if(href.indexOf('screen_hint=signup')>-1){ adsConv('AW-17041495312/XSo2CKnV2-EbEJCqgr4_'); }
+    else if(href.indexOf('wa.me/')>-1){ adsConv('AW-17041495312/LrZ3CNme6-EbEJCqgr4_'); }
+    if(href.indexOf('dashboard.usecredituz.com')>-1){
+      push('signup_start',{cta_id:label,product:label.indexOf('score')>-1?'credituz_score':'credituz_os'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','InitiateCheckout',{content_name:label})}catch(e){}}
+    } else if(href.indexOf('wa.me/')>-1){
+      push('contact_start',{cta_id:label,channel:'whatsapp'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','Contact',{content_name:label})}catch(e){}}
+    }
+  },true);
+  push('landing_view',{ref:(new URLSearchParams(location.search)).get('ref')||'saas-credituzai'});
+})();
+</script>
+</body>
+</html>
