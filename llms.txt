@@ -14,6 +14,9 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Plataforma Credituz (home)](https://credituz.ai/): visão geral do Credituz OS (plano único de R$ 297/mês no contrato anual ou R$ 347/mês no mensal), Credituz Score e módulos sob consulta
 - [Credituz OS](https://credituz.ai/pages/credituz-os.html): análise de crédito, política própria, CRM de crédito, cobrança e recebíveis com IA
 - [Setor imobiliário](https://credituz.ai/pages/setor-imobiliario.html): onde a Credituz atua na jornada de incorporadoras, loteadoras, construtoras, imobiliárias e correspondentes, da reserva ao repasse
+- [Incorporadoras](https://credituz.ai/pages/incorporadoras.html): espelho de vendas com status de crédito e cobrança por unidade, régua da entrada e financiamento até o repasse
+- [Construtoras](https://credituz.ai/pages/construtoras.html): análise do comprador antes de parcelar a entrada, cobrança das parcelas da obra e financiamento multibanco no repasse
+- [Imobiliárias](https://credituz.ai/pages/imobiliarias.html): financiamento multibanco na venda e, na locação, análise do inquilino, cobrança do aluguel e split com o proprietário
 - [Embedded credit](https://credituz.ai/pages/corban-ai.html): simulação multibanco, pedido de crédito e CRM Corban, sob consulta com o time comercial
 - [Incorporador OS](https://viabilidade.credituz.ai/): da análise do terreno à decisão de investimento, toda a viabilidade do empreendimento em um só lugar
 - [Credituz Service](https://credituz.ai/pages/enterprise.html): operação de crédito e cobrança feita pela Credituz, infraestrutura financeira, integrações e fluxos customizados com IA
