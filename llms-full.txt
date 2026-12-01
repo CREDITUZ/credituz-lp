@@ -137,6 +137,7 @@ Guia em https://credituz.ai/pages/sistema-para-loteadora.html. Como a loteadora 
 
 ### Cobrança de aluguel
 
+Para proprietários que alugam sem imobiliária: https://credituz.ai/pages/proprietarios.html.
 Página em https://credituz.ai/pages/cobranca-de-aluguel.html. A Credituz atende imobiliárias e proprietários de imóveis que alugam: análise do inquilino (score Boa Vista, SCR, protestos, processos), régua de cobrança do aluguel com até 3 datas por WhatsApp e e-mail, Pix ou boleto na mensagem, baixa automática e split entre proprietário e imobiliária. Comparativo neutro com Superlógica e Asaas em https://credituz.ai/pages/cobranca-de-aluguel-credituz-superlogica-asaas.html. Comparativo neutro com o Alugo em https://credituz.ai/pages/credituz-vs-alugo.html. Comparativos com Imobih, Pilota e Imobia em https://credituz.ai/pages/credituz-vs-imobih.html, https://credituz.ai/pages/credituz-vs-pilota.html, https://credituz.ai/pages/credituz-vs-imobia.html.
 
 ### Espelho de vendas

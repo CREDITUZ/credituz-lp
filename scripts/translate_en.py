@@ -51,6 +51,7 @@ PAGES = [
     ("pages/credituz-vs-pilota.html", "en/pages/credituz-vs-pilota.html"),
     ("pages/credituz-vs-imobih.html", "en/pages/credituz-vs-imobih.html"),
     ("pages/cobranca-de-aluguel.html", "en/pages/cobranca-de-aluguel.html"),
+    ("pages/proprietarios.html", "en/pages/proprietarios.html"),
     ("pages/espelho-de-empreendimento.html", "en/pages/espelho-de-empreendimento.html"),
     ("pages/regua-de-cobranca-imobiliaria.html", "en/pages/regua-de-cobranca-imobiliaria.html"),
     ("pages/crm-de-credito.html", "en/pages/crm-de-credito.html"),
