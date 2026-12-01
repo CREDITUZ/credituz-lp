@@ -22,6 +22,9 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Cobrança de aluguel](https://credituz.ai/pages/cobranca-de-aluguel.html): sistema de cobrança de aluguel para imobiliárias e proprietários: análise do inquilino, régua por WhatsApp e e-mail, Pix na mensagem, baixa e split
 - [Cobrança de aluguel: Credituz, Superlógica e Asaas](https://credituz.ai/pages/cobranca-de-aluguel-credituz-superlogica-asaas.html): comparativo neutro com fontes públicas sobre análise do inquilino, régua, split, gestão da locação e preço
 - [Credituz e Alugo](https://credituz.ai/pages/credituz-vs-alugo.html): comparativo neutro com fontes públicas sobre análise do inquilino, cobrança, repasse, gestão da locação e preço
+- [Credituz e Imobih](https://credituz.ai/pages/credituz-vs-imobih.html): comparativo neutro com fontes públicas sobre análise do inquilino, cobrança, repasse, gestão da locação e preço
+- [Credituz e Pilota](https://credituz.ai/pages/credituz-vs-pilota.html): comparativo neutro com fontes públicas sobre análise do inquilino, cobrança, repasse, gestão da locação e preço
+- [Credituz e Imobia](https://credituz.ai/pages/credituz-vs-imobia.html): comparativo neutro com fontes públicas sobre análise do inquilino, cobrança, repasse, gestão da locação e preço
 - [Análise de crédito para incorporadora](https://credituz.ai/pages/analise-de-credito-score-incorporadoras.html): como analisar o comprador com score, capacidade de renda e a política da incorporadora, em quatro etapas
 - [CRM de crédito](https://credituz.ai/pages/crm-de-credito.html): o que é, o que organiza (análises, decisão com motivo, pendências, histórico) e a diferença para o CRM comercial
 - [Régua de cobrança pelo WhatsApp](https://credituz.ai/pages/regua-de-cobranca-imobiliaria.html): o que é régua de cobrança, modelo D-3, D0 e D+3, checklist e o que conta como 1 cobrança
