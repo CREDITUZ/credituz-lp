@@ -9,13 +9,21 @@ on:
       - "index.html"
       - "white-label.html"
       - "pages/credituz-os.html"
+      - "pages/setor-imobiliario.html"
       - "pages/corban-ai.html"
       - "pages/enterprise.html"
+      - "pages/construtoras.html"
       - "pages/incorporadoras.html"
       - "pages/imobiliarias.html"
       - "pages/seja-parceiro.html"
       - "pages/locacao-temporada.html"
       - "pages/integracoes.html"
+      - "pages/software-para-incorporadora.html"
+      - "pages/sistema-para-loteadora.html"
+      - "pages/espelho-de-empreendimento.html"
+      - "pages/regua-de-cobranca-imobiliaria.html"
+      - "pages/crm-de-credito.html"
+      - "pages/analise-de-credito-score-incorporadoras.html"
   workflow_dispatch:
 
 permissions:

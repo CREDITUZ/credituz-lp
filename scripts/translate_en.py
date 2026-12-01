@@ -43,6 +43,12 @@ PAGES = [
     ("pages/seja-parceiro.html", "en/pages/seja-parceiro.html"),
     ("pages/locacao-temporada.html", "en/pages/locacao-temporada.html"),
     ("pages/integracoes.html", "en/pages/integracoes.html"),
+    ("pages/software-para-incorporadora.html", "en/pages/software-para-incorporadora.html"),
+    ("pages/sistema-para-loteadora.html", "en/pages/sistema-para-loteadora.html"),
+    ("pages/espelho-de-empreendimento.html", "en/pages/espelho-de-empreendimento.html"),
+    ("pages/regua-de-cobranca-imobiliaria.html", "en/pages/regua-de-cobranca-imobiliaria.html"),
+    ("pages/crm-de-credito.html", "en/pages/crm-de-credito.html"),
+    ("pages/analise-de-credito-score-incorporadoras.html", "en/pages/analise-de-credito-score-incorporadoras.html"),
 ]
 
 # Paginas que NAO sao traduzidas; links para elas no EN apontam para o PT.
