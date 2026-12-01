@@ -30,7 +30,7 @@ Antes de qualquer regra, a diretoria precisa responder: qual taxa de aprovação
 
 ### 2. Escreva a política de crédito
 
-A **política de crédito** é o documento que traduz os objetivos em regras. Ela deve cobrir público-alvo, entrada mínima, prazo máximo, comprometimento de renda, garantias exigidas, tratamento de restrições e condições de renegociação. Um roteiro detalhado está em [política de crédito para incorporadoras](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html).
+A **política de crédito** é o documento que traduz os objetivos em regras. Ela deve cobrir público-alvo, entrada mínima, prazo máximo, comprometimento de renda, garantias exigidas, tratamento de restrições e condições de renegociação. Um roteiro detalhado está em [política de crédito para incorporadoras](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito).
 
 ### 3. Escolha dados e fontes
 
@@ -55,7 +55,7 @@ Defina prazos por etapa: recebimento da documentação completa, análise, decis
 
 ### 7. Formalize com garantias
 
-No financiamento direto, a garantia mais usada é a **alienação fiduciária de imóvel**, prevista na Lei 9.514/1997 [1]: o comprador transfere a propriedade fiduciária ao credor até quitar a dívida, e em caso de inadimplência o procedimento de consolidação da propriedade é extrajudicial, via cartório de registro de imóveis. O contrato deve prever prazo de carência, intimação e leilão conforme a lei. Contratos e assinatura podem ser digitais, como explicado em [contratos imobiliários digitais](https://credituz.ai/pages/contratos-imobiliarios-digitais.html).
+No financiamento direto, a garantia mais usada é a **alienação fiduciária de imóvel**, prevista na Lei 9.514/1997 [1]: o comprador transfere a propriedade fiduciária ao credor até quitar a dívida, e em caso de inadimplência o procedimento de consolidação da propriedade é extrajudicial, via cartório de registro de imóveis. O contrato deve prever prazo de carência, intimação e leilão conforme a lei. Contratos e assinatura podem ser digitais, como explicado em [contratos imobiliários digitais](https://credituz.ai/pages/contratos-imobiliarios-com-ia.html).
 
 ### 8. Monitore e cobre
 

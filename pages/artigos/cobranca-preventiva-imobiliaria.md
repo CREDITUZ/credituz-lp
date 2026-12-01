@@ -100,7 +100,7 @@ Quando o cliente sinaliza dificuldade antes do vencimento, a empresa ganha tempo
 - Carência curta com incorporação ao saldo devedor.
 - Revisão do plano de pagamento em casos de mudança estrutural de renda.
 
-A renegociação antecipada deve ter critérios escritos, alçadas definidas e registro formal do novo acordo. Sem isso, vira exceção caso a caso, o que dificulta medir resultado e abre espaço para tratamento desigual entre clientes. A [política de crédito para incorporadoras](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html) é o lugar certo para documentar essas regras.
+A renegociação antecipada deve ter critérios escritos, alçadas definidas e registro formal do novo acordo. Sem isso, vira exceção caso a caso, o que dificulta medir resultado e abre espaço para tratamento desigual entre clientes. A [política de crédito para incorporadoras](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito) é o lugar certo para documentar essas regras.
 
 ## Integração com a análise de crédito na origem
 

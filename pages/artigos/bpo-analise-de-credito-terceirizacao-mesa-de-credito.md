@@ -70,7 +70,7 @@ Para quem já tem equipe e quer apenas ferramenta, o Credituz OS em modalidade s
 
 Terceirizar a operação não é terceirizar a responsabilidade pelo risco. Alguns pontos devem continuar dentro de casa:
 
-- **Política de crédito:** público-alvo, critérios mínimos, entrada, prazo, comprometimento de renda e garantias. Um bom ponto de partida é o guia de [política de crédito para incorporadoras](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html).
+- **Política de crédito:** público-alvo, critérios mínimos, entrada, prazo, comprometimento de renda e garantias. Um bom ponto de partida é o guia de [política de crédito para incorporadoras](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito).
 - **Alçadas:** até onde o parceiro decide sozinho e a partir de onde a decisão sobe para a diretoria ou o comitê.
 - **Metas:** taxa de aprovação desejada, inadimplência tolerada, prazo de resposta e metas de recuperação.
 - **Exceções estratégicas:** condições especiais de lançamento, permutas, vendas para investidores.

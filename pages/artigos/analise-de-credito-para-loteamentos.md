@@ -45,7 +45,7 @@ Uma boa análise de crédito para compra de lote segue sempre o mesmo roteiro. O
 
 ### Política por empreendimento
 
-Uma única regra para todos os loteamentos raramente funciona. Um empreendimento de alto padrão, um loteamento popular e um condomínio de lotes têm públicos, tickets e riscos diferentes. A política deve permitir parâmetros por empreendimento: entrada mínima, prazo máximo, comprometimento de renda aceito e alçada para exceções. A lógica é a mesma de uma [política de crédito para incorporadoras](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html), ajustada ao contexto do lote.
+Uma única regra para todos os loteamentos raramente funciona. Um empreendimento de alto padrão, um loteamento popular e um condomínio de lotes têm públicos, tickets e riscos diferentes. A política deve permitir parâmetros por empreendimento: entrada mínima, prazo máximo, comprometimento de renda aceito e alçada para exceções. A lógica é a mesma de uma [política de crédito para incorporadoras](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito), ajustada ao contexto do lote.
 
 ### Entrada mínima
 

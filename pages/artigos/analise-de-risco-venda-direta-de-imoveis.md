@@ -66,7 +66,7 @@ O risco não é só individual. Uma carteira concentrada em um mesmo perfil de r
 
 ## Como transformar a análise em política e matriz de decisão
 
-A análise gera informação. A política transforma informação em decisão repetível. Uma [política de crédito para incorporadoras](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html) deve responder, por escrito: quem pode ser aprovado, em quais condições, com qual entrada mínima, qual prazo máximo, qual garantia e quem tem alçada para exceções.
+A análise gera informação. A política transforma informação em decisão repetível. Uma [política de crédito para incorporadoras](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito) deve responder, por escrito: quem pode ser aprovado, em quais condições, com qual entrada mínima, qual prazo máximo, qual garantia e quem tem alçada para exceções.
 
 A forma mais prática é uma matriz com três saídas:
 

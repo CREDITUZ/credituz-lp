@@ -43,7 +43,7 @@ Bureaus de crédito, Cadastro Positivo, protestos, processos e dados cadastrais.
 
 ### 5. Aplicação da política de crédito
 
-A [política de crédito](https://credituz.ai/pages/politica-de-credito-para-incorporadoras.html) vira regra de sistema: comprometimento máximo de renda, entrada mínima, prazo máximo, restrições aceitas ou não, exigência de coobrigado. Essa é a etapa que mais ganha com automação, porque tira a subjetividade das decisões simples.
+A [política de crédito](https://credituz.ai/pages/analise-de-credito-com-ia.html#politica-de-credito) vira regra de sistema: comprometimento máximo de renda, entrada mínima, prazo máximo, restrições aceitas ou não, exigência de coobrigado. Essa é a etapa que mais ganha com automação, porque tira a subjetividade das decisões simples.
 
 ### 6. Decisão com alçadas
 
@@ -55,7 +55,7 @@ Aprovado o crédito, a automação de formalização de crédito gera o contrato
 
 ### 8. Assinatura eletrônica
 
-A Lei 14.063/2020 classifica as assinaturas eletrônicas em simples, avançada e qualificada e trata dos usos de cada uma [1]. A esteira deve permitir escolher o nível adequado por tipo de documento e guardar as evidências da assinatura. Veja mais sobre [assinatura digital imobiliária](https://credituz.ai/pages/assinatura-digital-imobiliaria.html).
+A Lei 14.063/2020 classifica as assinaturas eletrônicas em simples, avançada e qualificada e trata dos usos de cada uma [1]. A esteira deve permitir escolher o nível adequado por tipo de documento e guardar as evidências da assinatura. Veja mais sobre [assinatura digital imobiliária](https://credituz.ai/pages/contratos-imobiliarios-com-ia.html).
 
 ### 9. Registro e constituição da garantia
 

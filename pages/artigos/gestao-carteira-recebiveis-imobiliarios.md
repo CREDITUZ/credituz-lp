@@ -76,7 +76,7 @@ O prazo médio indica em quanto tempo, em média, as parcelas vencem. A duration
 
 Nenhum indicador é confiável se a baixa estiver errada. Pagamentos por Pix sem identificação, boletos pagos em duplicidade, depósitos de terceiros e pagamentos parciais geram diferenças entre o que o banco recebeu e o que o sistema registra. Quando a baixa atrasa, o cliente que pagou recebe cobrança indevida, o que desgasta a relação e pode gerar reclamação.
 
-A rotina ideal concilia diariamente o extrato bancário com as parcelas em aberto, com regras para os casos que não batem automaticamente. O guia de [baixa e conciliação de recebíveis imobiliários](https://credituz.ai/pages/baixa-conciliacao-recebiveis-imobiliarios.html) detalha esse processo.
+A rotina ideal concilia diariamente o extrato bancário com as parcelas em aberto, com regras para os casos que não batem automaticamente. O guia de [baixa e conciliação de recebíveis imobiliários](https://credituz.ai/pages/cobranca-e-recebiveis-imobiliarios.html#baixa-e-conciliacao) detalha esse processo.
 
 ## Monitoramento contínuo do comprador
 
