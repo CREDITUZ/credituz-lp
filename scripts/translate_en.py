@@ -162,7 +162,7 @@ def protect_terms(text):
     mapping = {}
     out = text
     for i, (pat, en) in enumerate(TERM_MAP):
-        token = "\u2063T{}\u2063".format(i)
+        token = "\u2063X{}\u2063".format(500 + i)
         if re.search(pat, out):
             out = re.sub(pat, token, out)
             mapping[token] = en
@@ -185,11 +185,21 @@ def restore_terms(text, mapping):
 EN_TERMS = [
     (r"[Ll]oteador", r"\b(?:real estate developers?|land subdividers?|subdividers?)\b", "land developer"),
     (r"[Rr][ée]gua", r"(?<!down )\b(?:billing|collection|payment) (?:schedules?|rules?|guidelines?|rulers?)\b", "collection cadence"),
+    (r"fonte única", r"\bsingle water source\b", "single source of truth"),
     (r"[Ee]ntrada", r"\b(?:entrance fees?|entry fees?|entrance)\b", "down payment"),
 ]
 
 
+# Traducoes fixas de trechos inteiros, quando a DeepL erra o sentido.
+EN_OVERRIDES = {
+    "Espelho de vendas: cada unidade do empreendimento em uma fonte única.": "Sales map: every unit in the development in a single source of truth.",
+    "Cada unidade do empreendimento em uma fonte única.": "Every unit in the development in a single source of truth.",
+}
+
+
 def normalize_terms(src, out):
+    if src.strip() in EN_OVERRIDES:
+        return EN_OVERRIDES[src.strip()]
     for src_pat, out_pat, term in EN_TERMS:
         if not re.search(src_pat, src):
             continue
