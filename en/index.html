@@ -447,6 +447,15 @@ footer {
     margin-bottom: 20px;
     font-weight: 600;
 }
+.footer-col h2.footer-col-title{
+    font-family: var(--font-sans);
+    font-size: 11px;
+    text-transform: none;
+    letter-spacing: 0.1em;
+    color: var(--paper);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
 .footer-col ul {
     list-style: none;
     display: flex;
@@ -572,6 +581,11 @@ footer {
 }
 .cookie-banner.show { transform: translateY(0); }
 .cookie-banner h5 {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+} .cookie-banner .cookie-title{
     font-family: var(--font-sans);
     font-size: 18px;
     font-weight: 500;
@@ -1006,7 +1020,7 @@ nav.on-dark .btn-beam::before {
 .nz-hero{background:linear-gradient(#fff,var(--nz-mist));padding:136px 0 104px}
 .nz-hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
 .nz-hero-copy{display:flex;flex-direction:column;gap:26px}
-.nz-hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-0.035em;font-weight:700}
+.nz-hero h1{font-size:clamp(34px,4.2vw,54px);line-height:1.06;letter-spacing:-0.03em;font-weight:700}
 .nz-hero-sub{font-size:19px;line-height:1.5;color:var(--nz-muted);max-width:30em}
 .nz-swap{display:flex;gap:28px;flex-wrap:wrap;padding-top:6px}
 .nz-swap small{display:block;font-size:13px;color:var(--nz-soft)}
@@ -1242,8 +1256,8 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 <div class="nz-wrap nz-hero-grid">
 <div class="nz-hero-copy">
 <p class="nz-kicker">For real estate developers, land subdividers, construction companies, and real estate agencies</p>
-<h1>Credit analysis, collections, and financing with AI.</h1>
-<p class="nz-hero-sub">You sell the property. Credituz handles the credit and billing for each unit.</p>
+<h1>The largest companies in the real estate sector use Credituz technology.</h1>
+<p class="nz-hero-sub">Credit analysis, collections, and financing with AI agents. You handle sales, and Credituz takes care of credit and collections for each unit.</p>
 <div class="nz-row">
 <a class="nz-btn nz-btn--pri" data-track="cta_hero_primary" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=saas-credituzai" rel="noopener" target="_blank">Start with Credituz OS</a>
 <a class="nz-btn nz-btn--sec" data-track="cta_hero_demo" href="https://wa.me/5511936209409" rel="noopener" target="_blank">Talk to an expert</a>
@@ -1545,7 +1559,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 </div>
 </div>
 <div class="footer-col">
-<h4>Solutions</h4>
+<h2 class="footer-col-title">Solutions</h2>
 <ul>
 <li><a href="/pages/credituz-score.html">Credit analysis</a></li>
 <li><a href="/pages/crm-de-credito.html">Credit CRM</a></li>
@@ -1554,14 +1568,14 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 </ul>
 </div>
 <div class="footer-col">
-<h4>Integrations</h4>
+<h2 class="footer-col-title">Integrations</h2>
 <ul>
 <li><a href="./pages/integracoes.html">All Integrations</a></li>
 <li><a href="./pages/integracoes.html#api">Compatibility via API</a></li>
 </ul>
 </div>
 <div class="footer-col">
-<h4>Real Estate Sector</h4>
+<h2 class="footer-col-title">Real Estate Sector</h2>
 <ul>
 <li><a href="./pages/construtoras.html">Construction Companies</a></li>
 <li><a href="./pages/imobiliarias.html">Real Estate Agencies</a></li>
@@ -1570,7 +1584,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 </ul>
 </div>
 <div class="footer-col">
-<h4>Company</h4>
+<h2 class="footer-col-title">Company</h2>
 <ul>
 <li><a href="/pages/blog.html">Blog</a></li>
 <li><a href="/pages/glossario.html">Glossary</a></li>
@@ -1583,7 +1597,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 </ul>
 </div>
 <div class="footer-col">
-<h4>Cool</h4>
+<h2 class="footer-col-title">Cool</h2>
 <ul>
 <li><a href="/pages/termos.html">Terms of Use</a></li>
 <li><a href="/pages/imprensa.html">Press</a></li>
@@ -1624,7 +1638,7 @@ main.nz>section#produto,main.nz>section#agentes,main.nz>section#cobranca-ai,main
 </footer>
 <!-- COOKIE BANNER -->
 <div class="cookie-banner" id="cookieBanner">
-<h5>Privacy and Cookies</h5>
+<p class="cookie-title">Privacy and Cookies</p>
 <p>We use cookies that are essential for the website to function and analytical cookies to improve your experience. Your data is processed in accordance with the <a href="/pages/privacidade.html">Privacy Policy</a> and the LGPD.</p>
 <div class="cookie-actions">
 <button class="primary" onclick="acceptCookies()">Accept All</button>
