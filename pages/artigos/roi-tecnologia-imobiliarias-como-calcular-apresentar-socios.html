@@ -486,6 +486,17 @@ window.addEventListener('scroll', function() {
   b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
 })();
 </script>
+<script id="czk-attribution">
+(function(){
+  var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','msclkid'];
+  var q=new URLSearchParams(location.search),attr={};
+  keys.forEach(function(k){var v=q.get(k);if(v)attr[k]=v.slice(0,180);});
+  try{var prev=JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}');Object.keys(prev).forEach(function(k){if(!attr[k])attr[k]=prev[k];});sessionStorage.setItem('credituz_attribution',JSON.stringify(attr));}catch(e){}
+  function apply(a){try{var u=new URL(a.href);Object.keys(attr).forEach(function(k){u.searchParams.set(k,attr[k]);});a.href=u.toString();}catch(e){}}
+  document.querySelectorAll('a[href^="https://dashboard.usecredituz.com"]').forEach(apply);
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="https://dashboard.usecredituz.com"]'):null;if(a)apply(a);},true);
+})();
+</script>
 <script id="credituz-marketing-events">
 (function(){
   function attrs(){try{return JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}')}catch(e){return {}}}
