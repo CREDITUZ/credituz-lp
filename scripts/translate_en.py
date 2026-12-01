@@ -135,9 +135,37 @@ def is_translatable_text(s):
     return True
 
 
+# Termos do setor com traducao fixa: a DeepL traduzia "multibanco" como ATM,
+# "espelho de vendas" como mirror e "regua" como ruler. O termo PT vira token e
+# volta ja em ingles. Mudar esta lista exige tirar do cache os trechos afetados.
+TERM_MAP = [
+    (r"\bcrédito multibanco\b", "multi-bank credit"),
+    (r"\bCrédito multibanco\b", "Multi-bank credit"),
+    (r"\bmultibancos?\b", "multi-bank"),
+    (r"\bMultibancos?\b", "Multi-bank"),
+    (r"\bespelhos? de vendas\b", "sales map"),
+    (r"\bEspelhos? de vendas\b", "Sales map"),
+    (r"\bespelho\b", "sales map"),
+    (r"\bEspelho\b", "Sales map"),
+    (r"\bréguas? de cobrança\b", "collection cadence"),
+    (r"\bRéguas? de cobrança\b", "Collection cadence"),
+    (r"\brégua\b", "cadence"),
+    (r"\bRégua\b", "Cadence"),
+    (r"\brepasse\b", "mortgage handover"),
+    (r"\bRepasse\b", "Mortgage handover"),
+    (r"\bIA\b", "AI"),
+]
+TERM_SOURCE = re.compile("|".join(p for p, _ in TERM_MAP))
+
+
 def protect_terms(text):
     mapping = {}
     out = text
+    for i, (pat, en) in enumerate(TERM_MAP):
+        token = "\u2063T{}\u2063".format(i)
+        if re.search(pat, out):
+            out = re.sub(pat, token, out)
+            mapping[token] = en
     for i, term in enumerate(PROTECT):
         token = "\u2063X{}\u2063".format(i)
         if term in out:
@@ -156,7 +184,8 @@ def restore_terms(text, mapping):
 # Aplicado na saida (depois do cache), entao nao gasta cota nem invalida o cache.
 EN_TERMS = [
     (r"[Ll]oteador", r"\b(?:real estate developers?|land subdividers?|subdividers?)\b", "land developer"),
-    (r"[Rr][ée]gua", r"\b(?:billing|collection|payment) (?:schedules?|rules?|guidelines?|rulers?)\b", "collection cadence"),
+    (r"[Rr][ée]gua", r"(?<!down )\b(?:billing|collection|payment) (?:schedules?|rules?|guidelines?|rulers?)\b", "collection cadence"),
+    (r"[Ee]ntrada", r"\b(?:entrance fees?|entry fees?|entrance)\b", "down payment"),
 ]
 
 
