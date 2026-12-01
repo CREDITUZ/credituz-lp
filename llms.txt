@@ -17,6 +17,9 @@ Domínios oficiais: credituz.ai (site) e usecredituz.com (aplicativo e e-mails d
 - [Incorporadoras](https://credituz.ai/pages/incorporadoras.html): espelho de vendas com status de crédito e cobrança por unidade, régua da entrada e financiamento até o repasse
 - [Software para incorporadora](https://credituz.ai/pages/software-para-incorporadora.html): o que um software para incorporadora precisa ter, do espelho de vendas ao repasse, e onde a Credituz entra
 - [Sistema para loteadora](https://credituz.ai/pages/sistema-para-loteadora.html): o que um sistema para loteadora precisa ter, com análise de crédito do comprador, cobrança das parcelas e carteira por lote
+- [Análise de crédito para incorporadora](https://credituz.ai/pages/analise-de-credito-score-incorporadoras.html): como analisar o comprador com score, capacidade de renda e a política da incorporadora, em quatro etapas
+- [CRM de crédito](https://credituz.ai/pages/crm-de-credito.html): o que é, o que organiza (análises, decisão com motivo, pendências, histórico) e a diferença para o CRM comercial
+- [Régua de cobrança pelo WhatsApp](https://credituz.ai/pages/regua-de-cobranca-imobiliaria.html): o que é régua de cobrança, modelo D-3, D0 e D+3, checklist e o que conta como 1 cobrança
 - [Construtoras](https://credituz.ai/pages/construtoras.html): análise do comprador antes de parcelar a entrada, cobrança das parcelas da obra e financiamento multibanco no repasse
 - [Imobiliárias](https://credituz.ai/pages/imobiliarias.html): financiamento multibanco na venda e, na locação, análise do inquilino, cobrança do aluguel e split com o proprietário
 - [Embedded credit](https://credituz.ai/pages/corban-ai.html): simulação multibanco, pedido de crédito e CRM Corban, sob consulta com o time comercial
