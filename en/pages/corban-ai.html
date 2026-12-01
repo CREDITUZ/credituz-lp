@@ -11,6 +11,96 @@ html
 <style>
 :root{--ink:#1d1d1f;--paper:#fff;--soft:#f5f5f7;--line:#d2d2d7;--muted:#6e6e73;--blue:#0071e3;--blue2:#0066cc;--dark:#0a0a0c;--sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,system-ui,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 24px}nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(210,210,215,.6)}.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo img{display:block;width:112px;height:auto}.links{display:flex;align-items:center;gap:18px;font-size:14px}.links a{text-decoration:none;color:var(--muted)}.links a[aria-current]{color:var(--ink);font-weight:700}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700}.nav-cta{padding:10px 16px;background:var(--blue);color:#fff!important}.hero{padding:92px 0 70px}.eyebrow{color:var(--blue);font-size:14px;font-weight:800}.hero h1{font-size:clamp(44px,7vw,78px);line-height:.98;letter-spacing:-.05em;max-width:900px;margin:16px 0 22px}.lead{font-size:20px;color:var(--muted);max-width:800px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:14px 21px;background:var(--blue);color:#fff}.btn.secondary{background:var(--soft);color:var(--ink)}.journey{background:var(--dark);color:#fff;padding:44px 0}.journey-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.journey-item{border:1px solid #2b2b30;border-radius:17px;padding:18px}.journey-item b{display:block;color:#6bb2ff;margin-bottom:7px}.journey-item span{font-size:13px;color:#d2d2d7}.section{padding:78px 0}.soft{background:var(--soft)}h2{font-size:clamp(32px,4.5vw,50px);line-height:1.05;letter-spacing:-.04em;margin:0 0 16px}.sub{font-size:18px;color:var(--muted);max-width:790px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px}.soft .card{border:0}.card h3{font-size:21px;margin:0 0 10px}.card p{color:var(--muted);margin:0}.answer{border-left:4px solid var(--blue);padding:8px 0 8px 22px;margin-top:28px;font-size:19px;max-width:850px}.proofs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}.proof{background:var(--dark);color:#fff;border-radius:24px;padding:28px}.proof strong{font-size:38px}.proof p{color:#b8b8bd}.faq details{border-top:1px solid var(--line);padding:18px 0}.faq summary{font-weight:750;cursor:pointer}.faq details p{color:var(--muted);max-width:800px}.final{background:var(--blue);color:#fff;border-radius:28px;padding:42px;margin:60px auto}.final p{color:#e7f2ff;max-width:700px}.final .btn{background:#fff;color:var(--ink)}footer{padding:36px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}@media(max-width:900px){.journey-grid{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}@media(max-width:700px){.links>a:not(.nav-cta){display:none}.journey-grid,.grid,.proofs{grid-template-columns:1fr}.hero h1{font-size:44px}}
 </style>
+<!-- czk:tracking -->
+<script>
+(function (w, d) {
+  var CHAVE = 'credituz_consent';
+  var aceito = false;
+  try { aceito = localStorage.getItem(CHAVE) === 'all'; } catch (e) {}
+
+  // --- Google Consent Mode v2: o default precisa vir ANTES do GTM.
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = w.gtag || gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  if (aceito) {
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: 'granted'
+    });
+  }
+
+  // --- Meta Pixel: `revoke` antes do init deixa os eventos em fila ate o grant.
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+    n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
+    s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(w, d, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  if (!aceito) w.fbq('consent', 'revoke');
+  w.fbq('init', '3261631577333056');
+  w.fbq('track', 'PageView');
+
+  // --- GTM (os dois containers), sempre.
+  ['GTM-KN3GQNDJ', 'GTM-T2M9N4CR'].forEach(function (id) {
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+    f.parentNode.insertBefore(j, f);
+  });
+
+  // --- Google Ads (AW-17041495312), mesmo padrao da LP de Loteadoras.
+  // Respeita o Consent Mode definido acima. As conversoes de clique
+  // (WhatsApp e cadastro) ficam no script antes de </body>.
+  (function () {
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17041495312';
+    f.parentNode.insertBefore(j, f);
+    gtag('js', new Date());
+    gtag('config', 'AW-17041495312');
+  })();
+
+  w.credituzConsent = {
+    ler: function () { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } },
+    definir: function (v) {
+      try { localStorage.setItem(CHAVE, v); } catch (e) {}
+      if (v === 'all') {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+        w.fbq('consent', 'grant');
+      } else {
+        w.fbq('consent', 'revoke');
+      }
+      w.dataLayer.push({ event: 'consent_choice', consent_choice: v });
+    }
+  };
+})(window, document);
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x9164w0d5g");
+</script>
 </head>
 <body>
 <nav><div class="wrap nav"><a aria-label="Credituz" class="logo" href="/"><img alt="Credituz" height="26" src="/assets/logo-credituz.png" width="112"/></a><div class="links"><a href="/pages/credituz-os.html">Credituz OS</a><a aria-current="page" href="/pages/corban-ai.html">Multi-bank credit</a><a href="/pages/credituz-score.html">Score</a><a href="/pages/enterprise.html">Service</a><a class="nav-cta" href="https://wa.me/5511936209409" rel="noopener" target="_blank">Talk to Sales</a></div></div></nav>
@@ -23,4 +113,64 @@ html
 <section class="section faq"><div class="wrap"><h2>Frequently Asked Questions</h2><details><summary>Does Corban CRM replace a sales CRM?</summary><p>It was not designed as a generic CRM. Its focus is the credit process: simulation, application, documents, pending items, banks, status, and contract signing.</p></details><details><summary>How do I apply for an ATM loan?</summary><p>It is contracted through the sales team, along with Credituz OS (R$ 297/month for an annual contract or R$ 347/month for a monthly contract, including 5 individual or business analyses, up to 100 collections, and 3 users; additional analysis at R$ 24.90 for individuals or R$ 29.90 for businesses). Banks, transaction volumes, and integrations are determined during the qualification process.</p></details><details><summary>What if I need more volume?</summary><p>The Service customizes analytics, billing, users, integrations, and modules such as contracts using AI and digital signatures.</p></details><details><summary>Is Credituz the one providing the financing?</summary><p>No. Credituz coordinates the process and works through authorized partners. The final review, approval, and granting of the loan are the responsibility of the financial institutions.</p></details></div></section>
 <section class="wrap final"><h2>Bring the credit journey into your operation.</h2><p>Talk to Credituz about banks, transaction volumes, and ATM credit integrations.</p><a class="btn" href="https://wa.me/5511936209409" rel="noopener" target="_blank">Talk to an expert</a></section></main>
 <footer><div class="wrap">© 2026 Credituz Tecnologia Ltda · <a href="/pages/privacidade.html">Privacy</a> · <a href="/pages/dpo.html">LGPD</a> · <a href="/home.md">Agent Version</a></div></footer>
+<!-- czk:cookies -->
+<style id="czk-css">
+.czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.czk-banner.show{transform:none}
+.czk-banner b{display:block;font-size:16px;margin-bottom:6px}
+.czk-banner p{margin:0 0 14px;color:#4E5766;font-size:13px}
+.czk-banner a{color:#0062C4}
+.czk-banner .czk-row{display:flex;gap:8px;flex-wrap:wrap}
+.czk-banner button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid #D5DDE7;background:#fff;color:#14171C}
+.czk-banner button.czk-ok{background:#0071E3;border-color:#0071E3;color:#fff}
+@media (prefers-reduced-motion:reduce){.czk-banner{transition:none}}
+</style>
+<div aria-label="Privacy and Cookies" aria-live="polite" class="czk-banner" id="czkBanner" role="dialog">
+<b>Privacy and Cookies</b>
+<p>We use essential cookies to make the website work and analytical cookies to improve the user experience, in accordance with the <a href="/pages/privacidade.html">Privacy Policy</a> and the LGPD.</p>
+<div class="czk-row"><button class="czk-ok" data-czk="all" type="button">Accept All</button><button data-czk="essential" type="button">Essentials Only</button></div>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('czkBanner'); if(!b) return;
+  var c=window.credituzConsent;
+  var lido=null;try{lido=localStorage.getItem('credituz_consent')}catch(x){}if(!lido) setTimeout(function(){b.classList.add('show')},1200);
+  b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
+})();
+</script>
+<script id="credituz-marketing-events">
+(function(){
+  function attrs(){try{return JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}')}catch(e){return {}}}
+  function push(name, params){
+    window.dataLayer=window.dataLayer||[];
+    var payload=Object.assign({event:name,page_path:location.pathname,page_title:document.title},attrs(),params||{});
+    window.dataLayer.push(payload);
+    if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){
+      try{window.fbq('trackCustom', name, payload)}catch(e){}
+    }
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-track],a[href^="https://dashboard.usecredituz.com"],a[href^="https://wa.me/"]');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    var label=el.getAttribute('data-track')||'unlabeled_cta';
+    push('marketing_cta_click',{cta_id:label,cta_text:(el.textContent||'').trim().slice(0,120),destination:href.slice(0,500)});
+    // Conversoes do Google Ads (Consent Mode decide o que e gravado).
+    // Cadastro no Credituz OS -> "Lead"; clique no WhatsApp -> "Contato".
+    function adsConv(sendTo){
+      if(typeof window.gtag==='function'){try{window.gtag('event','conversion',{send_to:sendTo})}catch(e){}}
+    }
+    if(href.indexOf('screen_hint=signup')>-1){ adsConv('AW-17041495312/XSo2CKnV2-EbEJCqgr4_'); }
+    else if(href.indexOf('wa.me/')>-1){ adsConv('AW-17041495312/LrZ3CNme6-EbEJCqgr4_'); }
+    if(href.indexOf('dashboard.usecredituz.com')>-1){
+      push('signup_start',{cta_id:label,product:label.indexOf('score')>-1?'credituz_score':'credituz_os'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','InitiateCheckout',{content_name:label})}catch(e){}}
+    } else if(href.indexOf('wa.me/')>-1){
+      push('contact_start',{cta_id:label,channel:'whatsapp'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','Contact',{content_name:label})}catch(e){}}
+    }
+  },true);
+  push('landing_view',{ref:(new URLSearchParams(location.search)).get('ref')||'saas-credituzai'});
+})();
+</script>
 </body></html>

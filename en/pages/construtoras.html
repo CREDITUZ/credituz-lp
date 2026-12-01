@@ -2,559 +2,572 @@ html
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Credit and Financing for Construction Companies | Credituz</title>
-<meta content="Analyze buyers with Credituz OS and track financing until funds are disbursed using Multibanco credit. Add contracts and integrations in Service." name="description"/>
+<meta content="Evaluate the buyer before allowing the down payment to be paid in installments, collect payments for the construction work using IA, and monitor the financing with various banks until the funds are transferred." name="description"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
 <link href="https://credituz.ai/en/pages/construtoras.html" rel="canonical"/>
-<link href="../favicon.ico" rel="icon"/>
+<link href="https://credituz.ai/pages/construtoras.html" hreflang="pt-BR" rel="alternate"/>
+<link href="https://credituz.ai/en/pages/construtoras.html" hreflang="en" rel="alternate"/>
+<link href="https://credituz.ai/pages/construtoras.html" hreflang="x-default" rel="alternate"/>
+<link href="/favicon.ico" rel="icon"/>
+<meta content="website" property="og:type"/><meta content="Credituz" property="og:site_name"/>
+<meta content="Credit and Financing for Construction Companies | Credituz" property="og:title"/>
+<meta content="Evaluate the buyer before allowing the down payment to be paid in installments, collect payments for the construction work using IA, and monitor the financing with various banks until the funds are transferred." property="og:description"/>
+<meta content="https://credituz.ai/en/pages/construtoras.html" property="og:url"/>
+<meta content="https://credituz.ai/assets/credituz-ai.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://credituz.ai/en/pages/construtoras.html#webpage","name":"Análise de crédito e financiamento para construtoras","url":"https://credituz.ai/en/pages/construtoras.html","description":"Analise o comprador antes de parcelar a entrada, cobre as parcelas da obra com IA e acompanhe o financiamento em vários bancos até o repasse.","inLanguage":"en-US","isPartOf":{"@id":"https://credituz.ai/#website"}},{"@type":"Service","name":"Credituz para construtoras","provider":{"@type":"Organization","@id":"https://credituz.ai/#organization","name":"Credituz","legalName":"Credituz Tecnologia Ltda","url":"https://credituz.ai/","logo":{"@type":"ImageObject","url":"https://credituz.ai/icon-512.png","width":512,"height":512}},"areaServed":"BR","serviceType":"Análise de crédito e operação de financiamento imobiliário","url":"https://credituz.ai/en/pages/construtoras.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Credituz","item":"https://credituz.ai/"},{"@type":"ListItem","position":2,"name":"Setor imobiliário","item":"https://credituz.ai/pages/setor-imobiliario.html"},{"@type":"ListItem","position":3,"name":"Construtoras","item":"https://credituz.ai/en/pages/construtoras.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como a análise evita distrato no repasse?","acceptedAnswer":{"@type":"Answer","text":"O motor aplica a sua política de crédito e consulta bureaus no ato da venda, antes de você financiar a entrada. Em vez de descobrir a reprovação dois anos depois, você já sabe no dia da proposta se aquele comprador chega ao repasse aprovado."}},{"@type":"Question","name":"Posso escrever minha própria política de crédito?","acceptedAnswer":{"@type":"Answer","text":"Sim, é o núcleo do produto. Você define renda mínima, comprometimento máximo, entrada, perfil aceito e as regras que quiser. No Service, as políticas podem ser diferentes por empresa e por produto."}},{"@type":"Question","name":"Quais linhas de crédito vocês originam?","acceptedAnswer":{"@type":"Answer","text":"Financiamento imobiliário, crédito para construção, home equity e auto equity, com simulação e formalização nas maiores instituições financeiras do país, numa consulta só."}},{"@type":"Question","name":"Preciso trocar o meu ERP ou CRM (Sienge, CV)?","acceptedAnswer":{"@type":"Answer","text":"Não. A Credituz é uma solução parceira e não substitui o seu ERP nem o seu CRM. Eles continuam sendo o sistema de gestão da empresa, e a Credituz entra como complemento nas etapas de análise de crédito, política de decisão e régua de cobrança com IA, conectada via API. Sua operação ganha uma camada de crédito e cobrança sem mudar de sistema."}},{"@type":"Question","name":"O espelho de empreendimento substitui minha planilha?","acceptedAnswer":{"@type":"Answer","text":"Sim. Unidades, reservas, status de contrato e disponibilidade por tipologia ficam numa fonte única, que comercial, operações e financeiro enxergam ao mesmo tempo."}},{"@type":"Question","name":"A cobrança da entrada é automática?","acceptedAnswer":{"@type":"Answer","text":"Sim. No Credituz OS, a régua automatiza até 100 cobranças por mês por WhatsApp e e-mail, com volumes maiores sob consulta, com até três datas configuráveis por cobrança. SMS e fluxos adicionais podem ser incluídos em projetos do plano Service."}}]}]}</script>
 <style>
-:root {
-    /* DNA de correspondente.credituz.ai — ver docs/DESIGN.md.
-       Os nomes --lime/--lime-deep sao historicos: o valor hoje e o azul da marca. */
-    --ink: #1d1d1f; --paper: #ffffff; --paper-warm: #f5f5f7; --cream: #e8e8ed;
-    --lime: #0071e3; --lime-deep: #0066cc; --accent-bright: #6bb2ff; --accent-soft: rgba(0, 113, 227, 0.10);
-    --rust: #0071e3; --good: #1d9d54; --warn: #b25000; --bad: #d70015;
-    --gray-1: #1d1d1f; --gray-2: #6e6e73; --gray-3: #86868b; --gray-soft: #d2d2d7;
-    --void: #000000; --slab: #0a0a0c; --panel: #161617; --dark-hair: #2a2a2e;
-    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Inter", system-ui, sans-serif;
-    --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
-}
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { font-family: var(--font-sans); background: var(--paper); color: var(--ink); line-height: 1.5; letter-spacing: -0.01em; -webkit-font-smoothing: antialiased; }
-nav { position: sticky; top: 0; z-index: 100; padding: 0 32px; background: rgba(255, 255, 255, 0.72); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); transition: background-color 0.3s; }
-nav .inner { max-width: 1100px; height: 64px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-.logo { display: inline-flex; align-items: center; text-decoration: none; transition: opacity 0.2s; }
-.logo:hover { opacity: 0.7; }
-.logo-mark { height: 24px; width: auto; display: block; }
-.nav-cta { background: var(--lime); color: #fff; height: 40px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 100px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 0.2s; }
-.nav-cta:hover { background: var(--lime-deep); }
-/* Navbar adaptativa: inverte sobre cena escura (o footer). Ver o script no fim do arquivo. */
-nav.on-dark { background: rgba(29, 29, 31, 0.72); }
-nav.on-dark .logo-mark { filter: brightness(0) invert(1); }
-nav.on-dark .nav-cta { background: var(--paper); color: var(--ink); }
-.wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-.tag { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: var(--lime); margin-bottom: 14px; }
-.hero { padding: 88px 0 56px; }
-h1 { font-size: clamp(38px, 6vw, 68px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.04; max-width: 880px; }
-h1 .hl { color: var(--lime); }
-.hero p.lead { margin-top: 20px; font-size: clamp(17px, 1.5vw, 21px); color: var(--gray-2); max-width: 680px; }
-.hero-actions { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; }
-.btn { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 100px; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; transition: transform 0.2s, background-color 0.2s; }
-.btn:hover { transform: scale(1.02); }
-.btn-dark { background: var(--lime); color: #fff; }
-.btn-dark:hover { background: var(--lime-deep); }
-.btn-soft { background: var(--paper-warm); color: var(--ink); }
-.hero-meta { margin-top: 16px; font-size: 13.5px; color: var(--gray-3); }
-section { padding: 72px 0; }
-h2 { font-size: clamp(28px, 4vw, 46px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.06; margin-bottom: 12px; }
-.sub { color: var(--gray-2); max-width: 700px; margin-bottom: 34px; font-size: 17px; }
-.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.card { border-radius: 26px; padding: 28px; background: var(--paper-warm); }
-.card .num { font-family: var(--font-mono); font-size: 12px; color: var(--gray-3); margin-bottom: 10px; font-variant-numeric: tabular-nums; }
-.card h3 { font-size: 21px; font-weight: 600; letter-spacing: -0.022em; margin-bottom: 8px; }
-.card p { font-size: 15px; color: var(--gray-2); }
-.badge-ready { display: inline-block; background: var(--lime); color: #fff; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 100px; margin-bottom: 12px; }
-.badge-soon { display: inline-block; background: var(--accent-soft); color: var(--lime); font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 100px; margin-bottom: 12px; }
-.otas { background: var(--paper-warm); border-radius: 26px; padding: 56px 40px; }
-.otas-chips { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
-.otas-chips span { background: var(--paper); border-radius: 100px; padding: 9px 16px; font-size: 13.5px; font-weight: 600; }
-form { margin-top: 28px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; max-width: 760px; }
-label { font-size: 13px; font-weight: 600; color: var(--gray-2); display: block; margin-bottom: 6px; }
-input[type=text], input[type=email], select, textarea { width: 100%; padding: 13px 14px; border: 1px solid var(--gray-soft); border-radius: 12px; background: var(--paper); font-family: inherit; font-size: 15px; color: var(--ink); transition: border-color 0.2s; }
-input[type=text]:focus, input[type=email]:focus, select:focus, textarea:focus { outline: none; border-color: var(--lime); }
-textarea { resize: vertical; min-height: 88px; }
-.f-full { grid-column: 1 / -1; }
-.checks { display: flex; gap: 16px; flex-wrap: wrap; }
-.checks label { display: inline-flex; align-items: center; gap: 7px; font-weight: 500; margin: 0; cursor: pointer; }
-.hp { position: absolute; left: -9999px; opacity: 0; height: 0; overflow: hidden; }
-button.btn-dark { border: none; cursor: pointer; font-family: inherit; }
-.form-msg { grid-column: 1 / -1; font-size: 15px; display: none; padding: 14px 16px; border-radius: 12px; }
-.form-msg.ok { display: block; background: rgba(29, 157, 84, 0.10); color: var(--good); }
-.form-msg.err { display: block; background: rgba(215, 0, 21, 0.08); color: var(--bad); }
-.plans-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.plan-mini { border-radius: 22px; padding: 24px; background: var(--paper-warm); }
-.plan-mini .name { font-weight: 600; }
-.plan-mini .price { font-size: 30px; font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin: 6px 0 8px; }
-.plan-mini .price span { font-size: 14px; font-weight: 400; letter-spacing: -0.01em; color: var(--gray-3); }
-.plan-mini p { font-size: 14px; color: var(--gray-2); }
-.faq-item { border-bottom: 1px solid var(--gray-soft); padding: 20px 0; cursor: pointer; }
-.faq-item h4 { font-size: 17px; font-weight: 600; letter-spacing: -0.015em; display: flex; justify-content: space-between; gap: 20px; }
-.faq-item .a { display: none; margin-top: 10px; color: var(--gray-2); font-size: 15px; max-width: 760px; }
-.faq-item.open .a { display: block; }
-footer { background: var(--ink); color: var(--gray-3); padding: 48px 0; margin-top: 64px; font-size: 13.5px; }
-footer a { color: #f5f5f7; }
-@media (max-width: 760px) {
-    nav { padding: 0 20px; }
-    .grid, form, .plans-strip { grid-template-columns: 1fr; }
-    .otas { padding: 32px 22px; }
-}
+/* ===== Redesign dez/2026: visual claro, menos texto, sem cenas pretas (prefixo nz-) ===== */
+.nz{--nz-ink:#14171C;--nz-muted:#4E5766;--nz-soft:#5B6472;--nz-mist:#F4F7FB;--nz-line:#E6EBF1;--nz-line2:#D5DDE7;--nz-blue:#0071E3;--nz-blue-ink:#0062C4;--nz-blue-tint:#E8F1FC;--nz-blue-light:#BFD8F6;--nz-amber:#F6D58C;--nz-rose:#EFA99E;--nz-green-bg:#E7F8EC;--nz-green-ink:#14532D;
+  font-family:var(--font-sans);color:var(--nz-ink);letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+.nz *,.nz *::before,.nz *::after{box-sizing:border-box}
+.nz h1,.nz h2,.nz h3,.nz p{margin:0}
+.nz.reveal,.nz .reveal{opacity:1!important;transform:none!important}
+.nz-wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.nz-sec{padding:112px 0}
+.nz-mist{background:var(--nz-mist)}
+.nz-h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-0.03em;font-weight:700;max-width:16em}
+.nz-lead{font-size:18px;line-height:1.5;color:var(--nz-muted);margin-top:16px;max-width:34em}
+.nz-kicker{font-size:15px;font-weight:600;color:var(--nz-blue-ink)}
+.nz-note{font-size:14px;color:var(--nz-soft);line-height:1.5}
+.nz-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;font-size:16px;font-weight:600;padding:14px 22px;border-radius:12px;text-decoration:none;transition:opacity .15s}
+.nz-btn:hover{opacity:.88}
+.nz-btn--pri{background:var(--nz-blue);color:#fff}
+.nz-btn--sec{background:#fff;color:var(--nz-ink);border:1px solid var(--nz-line2)}
+.nz-btn:focus-visible,.nz button:focus-visible,.nz a:focus-visible,.nz summary:focus-visible{outline:3px solid var(--nz-blue);outline-offset:2px}
+.nz-row{display:flex;gap:12px;flex-wrap:wrap}
+.nz-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.nz-ic{width:48px;height:48px;border-radius:14px;background:var(--nz-blue-tint);display:grid;place-items:center;flex-shrink:0}
+.nz-ic svg{width:24px;height:24px;stroke:var(--nz-blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nz-ring{border-radius:50%;background:conic-gradient(var(--nz-blue) 0 81%,#DCE5F0 81% 100%);display:grid;place-items:center;flex-shrink:0}
+.nz-ring b{border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:700}
 
-/* cowork-mobile-hardening v1 */
-@media (max-width: 900px){
-  html,body{max-width:100%;overflow-x:hidden;}
-  img,svg,video,iframe,canvas,table{max-width:100%;height:auto;}
-  pre,code{white-space:pre-wrap;word-break:break-word;}
-}
-@media (max-width: 768px){
-  nav .inner{flex-wrap:wrap;height:auto;row-gap:10px;padding-top:10px;padding-bottom:10px;}
-  .grid,form,.plans-strip,[class*="grid"]{grid-template-columns:1fr !important;}
-  .hero{padding:60px 0 36px !important;}
-  section{padding:48px 0 !important;}
-  .otas{padding:32px 22px !important;}
-}
-@media (max-width: 480px){
-  .wrap{padding-left:18px !important;padding-right:18px !important;}
-  h1{font-size:clamp(28px,8.5vw,40px) !important;}
-  h2{font-size:clamp(22px,6.5vw,30px) !important;}
-  .card,.plan-mini{padding:22px !important;}
-}
+/* hero */
+.nz-hero{background:linear-gradient(#fff,var(--nz-mist));padding:136px 0 104px}
+.nz-hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.nz-hero-copy{display:flex;flex-direction:column;gap:26px}
+.nz-hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-0.035em;font-weight:700}
+.nz-hero-sub{font-size:19px;line-height:1.5;color:var(--nz-muted);max-width:30em}
+.nz-swap{display:flex;gap:28px;flex-wrap:wrap;padding-top:6px}
+.nz-swap small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-swap b{font-size:17px;font-weight:600}
+.nz-swap s{color:#8A94A3;font-weight:400;margin-right:6px}
+.nz-espelho-wrap{position:relative;padding-bottom:40px}
+.nz-espelho{background:#fff;border-radius:24px;padding:24px;border:1px solid var(--nz-line);box-shadow:0 30px 60px -30px rgba(20,40,80,.25)}
+.nz-esp-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.nz-esp-head small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-esp-head b{font-size:17px}
+.nz-units{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;list-style:none;margin:0;padding:0}
+.nz-units li{border-radius:8px;height:34px;display:grid;place-items:center;font-size:11px;font-weight:600}
+.u-dia{background:var(--nz-blue);color:#fff}.u-apr{background:var(--nz-blue-light);color:#0B3B70}.u-ana{background:var(--nz-amber);color:#5A3D00}.u-cob{background:var(--nz-rose);color:#5C1A10}.u-liv{background:#fff;color:#6B7584;border:1px solid var(--nz-line2)}
+.u-hl{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--nz-blue)}
+.nz-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--nz-muted)}
+.nz-legend span{display:inline-flex;align-items:center;gap:6px}
+.nz-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.nz-float-card{position:absolute;left:-28px;bottom:0;width:270px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 20px 40px -18px rgba(20,40,80,.35);border:1px solid var(--nz-line);display:flex;gap:14px;align-items:center}
+.nz-float-card small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-float-card b{display:block;font-size:15px}
+.nz-float-card em{display:block;font-style:normal;font-size:12px;color:var(--nz-blue-ink);font-weight:500}
+.nz-float-msg{position:absolute;right:-16px;top:-22px;max-width:240px;background:var(--nz-green-bg);color:var(--nz-green-ink);border-radius:16px 16px 4px 16px;padding:12px 14px;font-size:13px;line-height:1.4;box-shadow:0 16px 30px -18px rgba(20,40,80,.35)}
 
-/* ===== v2 segmento: prova, dor, motor, jornada, modulos, antes/depois, logos, preco ===== */
-.proof-strip{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:20px;border-top:1px solid var(--gray-soft);font-size:13.5px;color:var(--gray-2)}
-.proof-strip b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
-.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
-.dor-card{background:var(--paper-warm);border-radius:22px;padding:26px 24px}
-.dor-num{font-size:44px;font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--lime);margin-bottom:14px;font-variant-numeric:tabular-nums}
-.dor-num sub{font-size:15px;font-weight:500;color:var(--gray-3);margin-left:5px;vertical-align:baseline}
-.dor-card h3{font-size:18px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
-.dor-card p{font-size:14.5px;color:var(--gray-2);line-height:1.55}
-.motor-box{background:var(--ink);color:var(--paper);border-radius:26px;padding:44px 38px}
-.motor-box h2{color:var(--paper)}
-.motor-box .sub{color:rgba(255,255,255,.68);max-width:70ch}
-.motor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
-.motor-item{background:rgba(255,255,255,.06);border-radius:16px;padding:22px 20px}
-.motor-item h3{font-size:16.5px;font-weight:600;margin:12px 0 6px;color:var(--paper)}
-.motor-item p{font-size:14px;line-height:1.55;color:rgba(255,255,255,.66);margin:0}
-.ico{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:var(--accent-soft);color:var(--lime)}
-.ico svg{width:20px;height:20px}
-.motor-item .ico{background:rgba(107,178,255,.16);color:var(--accent-bright)}
-.jornada{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
-.j-step{background:var(--paper-warm);border-radius:16px;padding:20px}
-.j-step.hot{background:var(--accent-soft);outline:1px solid rgba(0,113,227,.22)}
-.j-n{display:block;font-family:var(--font-mono);font-size:12px;color:var(--lime);font-weight:600;margin-bottom:8px}
-.j-step b{display:block;font-size:16px;font-weight:600;letter-spacing:-.02em}
-.j-d{display:block;font-size:13.5px;color:var(--gray-2);line-height:1.5;margin-top:5px}
-.mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
-.mod-card{background:var(--paper-warm);border-radius:22px;padding:26px 24px}
-.mod-card h3{font-size:17.5px;font-weight:600;letter-spacing:-.02em;margin:14px 0 8px}
-.mod-card p{font-size:14.5px;color:var(--gray-2);line-height:1.55;margin:0}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
-.ba-col{border-radius:22px;padding:26px 24px}
-.ba-col.before{background:var(--paper-warm)}
-.ba-col.after{background:var(--accent-soft)}
-.ba-col h4{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
-.ba-col.before h4{color:var(--gray-3)}
-.ba-col.after h4{color:var(--lime)}
-.ba-col ul{list-style:none;padding:0;margin:0}
-.ba-col li{font-size:14.5px;line-height:1.5;color:var(--gray-2);padding:9px 0 9px 24px;position:relative;border-top:1px solid rgba(0,0,0,.05)}
-.ba-col li:first-child{border-top:none}
-.ba-col.before li::before{content:"\2715";position:absolute;left:0;color:var(--gray-3);font-size:13px}
-.ba-col.after li::before{content:"\2713";position:absolute;left:0;color:var(--lime);font-weight:700;font-size:13px}
-.ba-col.after li{color:var(--ink)}
-.prova-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
-.prova-stat{background:var(--paper-warm);border-radius:18px;padding:24px;text-align:center}
-.prova-stat b{display:block;font-size:34px;font-weight:600;letter-spacing:-.03em;color:var(--lime);line-height:1;font-variant-numeric:tabular-nums}
-.prova-stat span{display:block;font-size:13.5px;color:var(--gray-2);margin-top:8px}
-.depo{margin:20px 0 0;padding:28px 26px;background:var(--paper-warm);border-radius:22px}
-.depo p{font-size:19px;line-height:1.45;letter-spacing:-.02em;color:var(--ink);margin:0}
-.depo strong{font-weight:600;color:var(--lime)}
-.depo footer{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:13.5px;color:var(--gray-2)}
-.depo .av{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--lime);color:#fff;font-weight:600;font-size:14px;flex:0 0 auto}
-.depo footer b{color:var(--ink);font-weight:600}
-.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.logos span{background:var(--paper-warm);border-radius:100px;padding:10px 18px;font-size:14px;font-weight:600;color:var(--ink)}
-.preco-box{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:24px}
-.preco-main,.preco-ent{border-radius:22px;padding:26px 24px}
-.preco-main{background:var(--accent-soft)}
-.preco-ent{background:var(--paper-warm)}
-.preco-name{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-3);font-weight:600}
-.preco-val{font-size:34px;font-weight:600;letter-spacing:-.03em;margin:6px 0 10px;color:var(--ink)}
-.preco-val span{font-size:15px;font-weight:400;color:var(--gray-3);letter-spacing:-.01em}
-.preco-val.small{font-size:24px}
-.preco-box p{font-size:14px;color:var(--gray-2);line-height:1.55;margin:0}
-@media (max-width:900px){
-  .dor-grid,.motor-grid,.jornada,.mod-grid,.prova-grid{grid-template-columns:repeat(2,1fr)}
-  .preco-box{grid-template-columns:1fr}
-}
-@media (max-width:640px){
-  .dor-grid,.motor-grid,.jornada,.mod-grid,.prova-grid,.ba{grid-template-columns:1fr}
-  .motor-box{padding:30px 22px}
-  .depo p{font-size:17px}
-}
+/* prova */
+.nz-proof{padding:44px 0;border-bottom:1px solid var(--nz-line);background:#fff}
+.nz-proof .nz-wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.nz-proof p{font-size:15px;color:var(--nz-muted);max-width:17em}
+.nz-banks{display:flex;align-items:center;gap:40px;flex-wrap:wrap;opacity:.75;filter:grayscale(1)}
+.nz-banks img{height:24px;width:auto}
+.nz-banks img.itau{height:34px}
+.nz-users b{font-size:22px;color:var(--nz-ink)}
 
-/* ===== v3: respiro e contraste entre blocos ===== */
-section{padding:96px 0}
-.grid{gap:20px}
-.card,.dor-card,.mod-card,.j-step,.prova-stat{
-  background:var(--paper);
-  border:1px solid var(--gray-soft);
-  box-shadow:0 1px 2px rgba(29,29,31,.04),0 14px 30px -22px rgba(29,29,31,.30);
-}
-.j-step.hot{background:var(--accent-soft);border-color:rgba(0,113,227,.28);box-shadow:none}
-.dor-grid,.mod-grid,.prova-grid{gap:20px}
-.jornada{gap:16px}
-.otas{background:var(--ink);color:var(--paper);padding:60px 44px;border-radius:26px}
-.otas h2{color:var(--paper)}
-.otas .sub{color:rgba(255,255,255,.70)}
-.otas .badge-soon{background:rgba(107,178,255,.18);color:var(--accent-bright)}
-.otas .btn-soft{background:rgba(255,255,255,.14);color:var(--paper)}
-.depo{background:var(--cream)}
-@media (max-width:640px){ section{padding:64px 0} .otas{padding:34px 24px} }
+/* esteira */
+.nz-track{position:relative;margin-top:64px}
+.nz-track::before{content:"";position:absolute;left:0;right:0;top:257px;height:2px;background:linear-gradient(90deg,var(--nz-blue),var(--nz-blue-light))}
+.nz-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;list-style:none;margin:0;padding:0}
+.nz-step{display:flex;flex-direction:column;gap:20px}
+.nz-step-vis{height:230px;background:var(--nz-mist);border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.nz-step-dot{width:16px;height:16px;border-radius:50%;background:var(--nz-blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--nz-blue)}
+.nz-step h3{font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.nz-step p{font-size:15px;color:var(--nz-muted);line-height:1.5}
+.nz-pill{background:#fff;border-radius:10px;padding:10px 12px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.nz-pill b{color:var(--nz-blue-ink)}
+.nz-pill--go{background:var(--nz-blue);color:#fff;font-weight:600;justify-content:center}
+.nz-pill img{height:16px;width:auto}
+.nz-bubble-in{background:var(--nz-green-bg);color:var(--nz-green-ink);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.4}
+.nz-bubble-out{align-self:flex-end;background:#fff;border-radius:14px 14px 4px 14px;padding:8px 12px;font-size:13px}
+.nz-regua{display:flex;align-items:center}
+.nz-regua i{display:block}
+.nz-regua .d{width:12px;height:12px;border-radius:50%;background:var(--nz-blue)}
+.nz-regua .l{flex:1;height:2px;background:var(--nz-blue)}
+.nz-regua .off{background:#DCE5F0}
+.nz-regua-lab{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--nz-soft)}
 
-/* ===== v4: corrige especificidade — .wrap (classe) anulava section (elemento) ===== */
-section.wrap{padding:96px 24px}
-header.hero.wrap{padding:96px 24px 64px}
-.hero h1{text-wrap:balance}
-.proof-strip{gap:14px 34px}
-.proof-strip b{font-size:17px}
-@media (max-width:900px){
-  section.wrap{padding:72px 22px}
-  header.hero.wrap{padding:72px 22px 48px}
-}
-@media (max-width:640px){
-  section.wrap{padding:56px 18px}
-  header.hero.wrap{padding:52px 18px 36px}
-}
+/* agentes */
+.nz-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.nz-tab{font:inherit;font-size:14px;font-weight:600;padding:10px 16px;border-radius:12px;cursor:pointer;min-height:44px;background:#fff;color:var(--nz-ink);border:1px solid var(--nz-line2)}
+.nz-tab[aria-selected="true"]{background:var(--nz-ink);color:#fff;border-color:var(--nz-ink)}
+.nz-tab-text{font-size:16px;line-height:1.5;font-weight:500;min-height:48px}
+.nz-phone{width:min(100%,380px);margin:0 auto;background:#fff;border-radius:32px;padding:14px;box-shadow:0 40px 70px -35px rgba(20,40,80,.35);border:1px solid var(--nz-line)}
+.nz-phone-head{display:flex;align-items:center;gap:10px;padding:10px 10px 14px;border-bottom:1px solid #EEF2F6}
+.nz-phone-head .av{width:34px;height:34px;border-radius:50%;background:var(--nz-blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.nz-phone-head b{display:block;font-size:14px}
+.nz-phone-head small{font-size:12px;color:#1A7F43}
+.nz-chat{display:flex;flex-direction:column;gap:10px;padding:16px 6px;min-height:330px;background:#FAFBFC}
+.nz-msg{max-width:82%;font-size:14px;line-height:1.4;padding:10px 12px}
+.nz-msg small{display:block;font-size:11px;font-weight:600;color:var(--nz-soft);margin-bottom:3px}
+.nz-msg--ia{align-self:flex-start;background:#fff;border:1px solid var(--nz-line);border-radius:14px 14px 14px 4px}
+.nz-msg--hu{align-self:flex-end;background:var(--nz-green-bg);border-radius:14px 14px 4px 14px}
 
-/* ===== v5: colisoes de cascata e refinos ===== */
-.depo footer{background:transparent;padding:0;margin-top:18px;color:var(--gray-2);font-size:13.5px}
-.depo footer b{color:var(--ink)}
-.dor-num sub{vertical-align:baseline;font-size:15px;bottom:auto;margin-left:6px}
-#faq .faq-item{max-width:860px}
-.preco-main,.preco-ent{display:flex;flex-direction:column}
+/* split */
+.nz-split{margin-top:56px;background:var(--nz-mist);border-radius:24px;padding:32px}
+.nz-split-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nz-split-top b{font-size:28px}
+.nz-bar{display:flex;height:72px;border-radius:14px;overflow:hidden;gap:4px}
+.nz-bar div{padding:14px 18px;display:flex;flex-direction:column;justify-content:center}
+.nz-bar span{font-size:13px}
+.nz-bar strong{font-size:18px}
+.nz-bar .own{flex:9;background:var(--nz-blue);color:#fff}
+.nz-bar .agy{flex:1.6;background:var(--nz-blue-light);color:#0B3B70;min-width:130px}
+.nz-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px;list-style:none;padding:0}
+.nz-benefits li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4}
+.nz-benefits svg{width:22px;height:22px;flex-shrink:0;stroke:var(--nz-blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* ===== v6: barra de prova no mobile ===== */
-@media (max-width:640px){
-  .proof-strip{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
-  .proof-strip span{display:flex;flex-direction:column;font-size:12.5px;line-height:1.35}
-  .proof-strip b{font-size:18px}
+/* segmentos */
+.nz-segs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:48px}
+.nz-seg{background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;color:var(--nz-ink);min-height:200px;text-decoration:none;border:2px solid transparent;transition:border-color .15s}
+.nz-seg:hover{border-color:var(--nz-blue-light)}
+.nz-seg b{font-size:19px}
+.nz-seg span{font-size:13px;color:var(--nz-soft);line-height:1.5;margin-top:auto}
+
+/* depoimento */
+.nz-quote{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:center}
+.nz-quote blockquote{margin:0;font-size:clamp(23px,2.6vw,34px);line-height:1.3;letter-spacing:-0.02em;font-weight:600}
+.nz-quote-who{display:flex;align-items:center;gap:14px;margin-top:28px}
+.nz-quote-who .av{width:48px;height:48px;border-radius:50%;background:var(--nz-blue-tint);color:var(--nz-blue-ink);display:grid;place-items:center;font-weight:700}
+.nz-quote-who b{display:block;font-size:15px}
+.nz-quote-who small{font-size:14px;color:var(--nz-soft)}
+.nz-case{background:var(--nz-mist);border-radius:20px;padding:28px;color:var(--nz-ink);display:flex;flex-direction:column;gap:10px;text-decoration:none}
+.nz-case b{font-size:19px;line-height:1.35}
+.nz-case em{font-style:normal;font-size:15px;font-weight:600;color:var(--nz-blue-ink);margin-top:8px}
+
+/* preco */
+.nz-toggle{display:inline-flex;background:#fff;border-radius:12px;padding:4px;border:1px solid var(--nz-line)}
+.nz-toggle button{font:inherit;font-size:14px;font-weight:600;padding:10px 18px;border-radius:9px;border:0;cursor:pointer;min-height:44px;background:transparent;color:var(--nz-muted)}
+.nz-toggle button[aria-pressed="true"]{background:var(--nz-ink);color:#fff}
+.nz-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin:40px auto 0;max-width:900px}
+.nz-plan{background:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:20px;border:2px solid transparent}
+.nz-plan--main{border-color:var(--nz-blue)}
+.nz-plan-name b{display:block;font-size:20px}
+.nz-plan-name small{font-size:14px;color:var(--nz-soft)}
+.nz-price b{font-size:48px;letter-spacing:-0.03em}
+.nz-price span{font-size:15px;color:var(--nz-soft)}
+.nz-plan ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.nz-plan li{display:flex;gap:10px;align-items:flex-start}
+.nz-plan li::before{content:"";width:18px;height:18px;flex-shrink:0;margin-top:1px;background:no-repeat center/18px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230071E3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.nz-plan .nz-btn{margin-top:auto}
+
+/* faq */
+.nz-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));column-gap:48px;margin-top:40px}
+.nz-faq details{border-top:1px solid var(--nz-line);padding:22px 0}
+.nz-faq summary{font-size:17px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.nz-faq summary::-webkit-details-marker{display:none}
+.nz-faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--nz-soft);transition:transform .15s}
+.nz-faq details[open] summary::after{transform:rotate(45deg)}
+.nz-faq details p{font-size:15px;color:var(--nz-muted);line-height:1.55;margin-top:12px}
+
+/* cta */
+.nz-cta{background:var(--nz-blue-tint);border-radius:32px;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px;align-items:center}
+.nz-cta h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-0.03em;font-weight:700}
+.nz-cta p{font-size:17px;color:#33415A;line-height:1.5}
+.nz-cta-card{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+
+/* rodape claro */
+footer.nz-foot{background:var(--nz-mist,#F4F7FB)!important;color:#4E5766!important;border-top:1px solid #E6EBF1!important}
+footer.nz-foot a,footer.nz-foot p,footer.nz-foot li,footer.nz-foot span,footer.nz-foot div{color:#4E5766}
+footer.nz-foot h4,footer.nz-foot h5,footer.nz-foot strong,footer.nz-foot .footer-col-title{color:#14171C!important}
+footer.nz-foot a:hover{color:#0062C4!important}
+footer.nz-foot .footer-social a{background:#fff!important;border-color:#D5DDE7!important;color:#14171C!important}
+footer.nz-foot *{border-color:#DCE3EC}
+
+/* barra fixa mobile */
+.nz-sticky{display:none}
+
+@media (max-width:1080px){
+  .nz-segs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nz-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nz-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nz-track::before{display:none}
+}
+@media (max-width:720px){
+  .nz-wrap{padding:0 20px}
+  .nz-sec{padding:56px 0}
+  .nz-hero{padding:104px 0 44px}
+  .nz-hero-copy{gap:20px}
+  .nz-hero-sub{font-size:17px}
+  .nz-hero .nz-row{flex-direction:column}
+  .nz-hero .nz-btn{width:100%}
+  .nz-espelho{padding:16px;border-radius:20px}
+  .nz-units{gap:4px}
+  .nz-units li{height:30px;font-size:10px;border-radius:6px}
+  .nz-units li.u-x{display:none}
+  .nz-espelho-wrap{padding-bottom:0}
+  .nz-float-card{position:static;width:auto;margin-top:12px;box-shadow:none;background:var(--nz-mist);border:0}
+  .nz-float-msg{display:none}
+  .nz-proof .nz-wrap{gap:16px}
+  .nz-banks{gap:0;justify-content:space-between;width:100%}
+  .nz-banks img{height:16px}.nz-banks img.itau{height:28px}
+  .nz-track{margin-top:32px;border-left:2px solid var(--nz-blue-light);margin-left:7px}
+  .nz-steps{grid-template-columns:1fr;gap:28px}
+  .nz-step{position:relative;padding-left:24px;gap:10px}
+  .nz-step-dot{position:absolute;left:-9px;top:4px}
+  .nz-step-vis{order:3;height:auto;padding:14px}
+  .nz-step-vis .nz-hide-m{display:none}
+  .nz-step h3{font-size:22px}
+  .nz-tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px}
+  .nz-tab{flex-shrink:0}
+  .nz-chat{min-height:290px}
+  .nz-split{padding:18px;margin-top:24px}
+  .nz-bar{flex-direction:column;height:auto}
+  .nz-bar div{flex-direction:row;justify-content:space-between;padding:12px 14px}
+  .nz-benefits{gap:14px}
+  .nz-benefits svg{display:none}
+  .nz-benefits li{font-size:14px}
+  .nz-segs{display:flex;overflow-x:auto;margin:24px -20px 0;padding:0 20px;gap:12px}
+  .nz-seg{flex:0 0 156px;min-height:170px;padding:18px}
+  .nz-quote{grid-template-columns:1fr;gap:24px}
+  .nz-plans{margin-top:16px}
+  .nz-plan{padding:22px}
+  .nz-price b{font-size:40px}
+  .nz-cta{border-radius:24px}
+  .nz-cta .nz-btn{width:100%}
+  .nz-sticky{display:flex;position:sticky;bottom:0;z-index:40;padding:12px 88px 18px 20px;background:rgba(255,255,255,.95);border-top:1px solid var(--nz-line);gap:10px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .nz-sticky .go{flex:1;min-height:52px}
+}
+@media (prefers-reduced-motion:reduce){.nz *{transition:none!important}}
+
+body{margin:0;background:#fff;-webkit-font-smoothing:antialiased}
+:root{--font-sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:#0062C4}
+.nz-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #E6EBF1;font-family:var(--font-sans)}
+.nz-nav .nz-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.nz-nav img{height:26px;width:auto;display:block}
+.nz-nav-links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.nz-nav-links a{color:#14171C;text-decoration:none}
+.nz-nav-links a[aria-current="page"]{color:#0062C4}
+.nz-nav .nz-btn{min-height:40px;padding:9px 16px;font-size:15px}
+.nz-hero{padding:72px 0 0}
+.nz-foot2{background:#F4F7FB;border-top:1px solid #E6EBF1;font-family:var(--font-sans);color:#4E5766;font-size:14px;padding:56px 0 32px}
+.nz-foot2 .cols{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.nz-foot2 .col{display:flex;flex-direction:column;gap:10px}
+.nz-foot2 .col b{color:#14171C}
+.nz-foot2 a{color:#4E5766;text-decoration:none}
+.nz-foot2 a:hover{color:#0062C4}
+.nz-foot2 .legal{font-size:12px;line-height:1.6;color:#5B6472;border-top:1px solid #DCE3EC;padding-top:20px;margin-top:32px}
+@media (max-width:860px){
+  .nz-nav .nz-wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;row-gap:10px}
+  .nz-nav-links{order:3;width:100%;overflow-x:auto;gap:20px;font-size:14px;padding-bottom:2px}
+  .nz-nav-links a{white-space:nowrap}
+  .nz-hero{padding:40px 0 0}
+}
+.sg-hero{padding:72px 0 96px}
+.sg-hero .nz-hero-grid{align-items:center}
+.sg-vis{background:#fff;border-radius:24px;border:1px solid #E6EBF1;box-shadow:0 30px 60px -30px rgba(20,40,80,.25);padding:24px;display:flex;flex-direction:column;gap:12px}
+.sg-vis-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sg-vis-head small{display:block;font-size:13px;color:#5B6472}
+.sg-vis-head b{font-size:17px}
+.sg-tl{list-style:none;margin:0;padding:0}
+.sg-tl li{display:flex;gap:14px}
+.sg-tl .rail{display:flex;flex-direction:column;align-items:center}
+.sg-tl .dot{width:12px;height:12px;border-radius:50%;background:#0071E3;margin-top:18px;flex-shrink:0}
+.sg-tl .dot.next{background:#fff;border:2px solid #BFD8F6}
+.sg-tl .line{width:2px;flex:1;background:#BFD8F6}
+.sg-tl li:last-child .line{background:transparent}
+.sg-tl .card{flex:1;background:#F4F7FB;border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sg-tl .card b{display:block;font-size:14px}
+.sg-tl .card small{font-size:12px;color:#5B6472}
+.sg-pill{font-size:12px;font-weight:600;padding:5px 9px;border-radius:8px;white-space:nowrap;background:#E8F1FC;color:#0062C4}
+.sg-pill.wip{background:#F6D58C;color:#5A3D00}
+.sg-pill.next{background:#fff;color:#5B6472;border:1px solid #D5DDE7}
+.sg-banks{display:flex;flex-direction:column;gap:6px}
+.sg-banks div{background:#F4F7FB;border-radius:10px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.sg-banks img{height:16px;width:auto}
+.sg-pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px;list-style:none;padding:0}
+.sg-pains li{background:#F4F7FB;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.sg-pains b{font-size:19px;line-height:1.25;letter-spacing:-0.01em}
+.sg-pains span{font-size:15px;color:#4E5766;line-height:1.5}
+.sg-journey{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));gap:10px;counter-reset:j}
+.sg-journey li{background:#fff;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;position:relative}
+.sg-journey li::after{content:"";position:absolute;right:-10px;top:42px;width:10px;height:2px;background:#BFD8F6}
+.sg-journey li:last-child::after{display:none}
+.sg-journey small{font-size:12px;font-weight:600;color:#0062C4}
+.sg-journey b{font-size:16px}
+.sg-journey span{font-size:13px;color:#4E5766;line-height:1.45}
+.sg-vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.sg-vs div{border-radius:20px;padding:26px}
+.sg-vs .a{background:#F4F7FB}
+.sg-vs .b{background:#E8F1FC}
+.sg-vs p{font-size:14px;font-weight:600;color:#5B6472;margin-bottom:14px}
+.sg-vs ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.4}
+.sg-vs .a li{color:#4E5766}
+.sg-vs .a li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#A3ACB9;margin:0 10px 2px 4px}
+.sg-vs .b li::before{content:"";display:inline-block;width:16px;height:16px;margin-right:8px;vertical-align:-3px;background:no-repeat center/16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230071E3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.sg-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.sg-tags li{font-size:15px;font-weight:600;background:#F4F7FB;border-radius:12px;padding:12px 16px}
+.sg-price{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border-radius:24px;padding:28px 32px;border:2px solid #0071E3}
+.sg-price b.v{font-size:40px;letter-spacing:-0.03em}
+@media (max-width:960px){.sg-journey{grid-template-columns:repeat(2,minmax(0,1fr))}.sg-journey li::after{display:none}.sg-pains{grid-template-columns:1fr}}
+@media (max-width:720px){
+  .sg-hero{padding:40px 0 48px}
+  .sg-vis{padding:16px}
+  .sg-vs{grid-template-columns:1fr}
+  .sg-journey{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+  .sg-journey li{padding:14px}
+  .sg-pains{margin-top:24px}
+  .sg-price{padding:22px}
+  .nz-sticky{padding-right:20px}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Análise de crédito e financiamento para construtoras","url":"https://credituz.ai/en/pages/construtoras.html","description":"Análise de crédito, acompanhamento de financiamento, contratos, cobrança e gestão de unidades para construtoras e incorporadoras."},{"@type":"Service","name":"Credituz para construtoras e incorporadoras","provider":{"@type":"Organization","@id":"https://credituz.ai/#organization","name":"Credituz","legalName":"Credituz Tecnologia Ltda","url":"https://credituz.ai/","logo":{"@type":"ImageObject","url":"https://credituz.ai/icon-512.png","width":512,"height":512}},"areaServed":"BR","serviceType":"Análise de crédito e operação de financiamento imobiliário","url":"https://credituz.ai/en/pages/construtoras.html"}]}</script>
-<link href="https://credituz.ai/pages/construtoras.html" hreflang="pt-BR" rel="alternate"/><link href="https://credituz.ai/en/pages/construtoras.html" hreflang="en" rel="alternate"/><link href="https://credituz.ai/pages/construtoras.html" hreflang="x-default" rel="alternate"/></head>
+<!-- czk:tracking -->
+<script>
+(function (w, d) {
+  var CHAVE = 'credituz_consent';
+  var aceito = false;
+  try { aceito = localStorage.getItem(CHAVE) === 'all'; } catch (e) {}
+
+  // --- Google Consent Mode v2: o default precisa vir ANTES do GTM.
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = w.gtag || gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  if (aceito) {
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: 'granted'
+    });
+  }
+
+  // --- Meta Pixel: `revoke` antes do init deixa os eventos em fila ate o grant.
+  !function (f, b, e, v, n, t, s) {
+    if (f.fbq) return; n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+    n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
+    s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+  }(w, d, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  if (!aceito) w.fbq('consent', 'revoke');
+  w.fbq('init', '3261631577333056');
+  w.fbq('track', 'PageView');
+
+  // --- GTM (os dois containers), sempre.
+  ['GTM-KN3GQNDJ', 'GTM-T2M9N4CR'].forEach(function (id) {
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+    f.parentNode.insertBefore(j, f);
+  });
+
+  // --- Google Ads (AW-17041495312), mesmo padrao da LP de Loteadoras.
+  // Respeita o Consent Mode definido acima. As conversoes de clique
+  // (WhatsApp e cadastro) ficam no script antes de </body>.
+  (function () {
+    var f = d.getElementsByTagName('script')[0], j = d.createElement('script');
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17041495312';
+    f.parentNode.insertBefore(j, f);
+    gtag('js', new Date());
+    gtag('config', 'AW-17041495312');
+  })();
+
+  w.credituzConsent = {
+    ler: function () { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } },
+    definir: function (v) {
+      try { localStorage.setItem(CHAVE, v); } catch (e) {}
+      if (v === 'all') {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+        w.fbq('consent', 'grant');
+      } else {
+        w.fbq('consent', 'revoke');
+      }
+      w.dataLayer.push({ event: 'consent_choice', consent_choice: v });
+    }
+  };
+})(window, document);
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x9164w0d5g");
+</script>
+</head>
 <body>
-<nav>
-<div class="inner">
-<a aria-label="Credituz" class="logo" href="../index.html"><img alt="Credituz" class="logo-mark" height="26" src="/assets/logo-credituz.png" width="112"/></a>
-<a class="nav-cta" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=saas-credituzai" rel="noopener" target="_blank">Try it now!</a>
+<nav aria-label="Home" class="nz-nav"><div class="nz-wrap">
+<a aria-label="Credituz, Home Page" href="/"><img alt="Credituz" height="26" src="/assets/logo-credituz.png" width="112"/></a>
+<div class="nz-nav-links"><a href="/pages/credituz-os.html">Credituz OS</a><a aria-current="page" href="/pages/setor-imobiliario.html">Real Estate Sector</a><a href="/#pricing">Prices</a><a href="/pages/blog.html">Contents</a></div>
+<a class="nz-btn nz-btn--pri" data-track="cta_nav" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=seg-construtoras" rel="noopener" target="_blank">Get Started</a>
+</div></nav>
+<main class="nz">
+<header class="nz-hero sg-hero">
+<div class="nz-wrap nz-hero-grid">
+<div class="nz-hero-copy">
+<p class="nz-kicker">For Construction Companies</p>
+<h1>Sell today to those whom the bank will finance tomorrow.</h1>
+<p class="nz-hero-sub">Evaluate the buyer before splitting the down payment into installments, and monitor each transaction until the funds are transferred.</p>
+<div class="nz-row">
+<a class="nz-btn nz-btn--pri" data-track="cta_seg-construtoras_hero" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=seg-construtoras" rel="noopener" target="_blank">Start with Credituz OS</a>
+<a class="nz-btn nz-btn--sec" data-track="cta_seg-construtoras_wa" href="https://wa.me/5511936209409?text=Quero%20conhecer%20a%20Credituz%20para%20construtoras" rel="noopener" target="_blank">Talk to an expert</a>
 </div>
-</nav>
-<header class="hero wrap">
-<div class="tag">For construction companies and real estate developers</div>
-<h1>Sell it today to whoever the bank <span class="hl">will provide funding tomorrow.</span></h1>
-<p class="lead">Evaluate the buyer before financing the down payment, run credit simulations with multiple banks, and monitor each transaction until the funds are disbursed. This results in less risk of contract termination, greater portfolio predictability, and a single view of the sale all the way through to the handover.</p>
-<div class="hero-actions">
-<a class="btn btn-dark" data-track="segment_construtoras_start" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=construtoras" rel="noopener" target="_blank">Get Started Now</a>
-<a class="btn btn-soft" data-track="segment_construtoras_how" href="#jornada-credito">See how it works</a>
 </div>
-<div class="proof-strip">
-<span><b>Score</b> and its own credit policy</span>
-<span><b>ATMs</b> in a single day</span>
-<span><b>Credit CRM</b> until the transfer</span>
-<span><b>Portfolio</b> by unit</span>
+<figure aria-label="Example of an off-plan sale tracked through to the transfer of ownership" class="sg-vis" style="margin:0">
+<div class="sg-vis-head"><div><small>Off-Plan Sales</small><b>Unit 803, Jardim Residential Complex</b></div><small style="font-size:12px;color:#5B6472">Illustrative example</small></div>
+<ol class="sg-tl"><li><span aria-hidden="true" class="rail"><span class="dot"></span><span class="line"></span></span><span class="card"><span><b>Proposal</b><small>Buyer evaluated based on its policy</small></span><span class="sg-pill">Approved</span></span></li><li><span aria-hidden="true" class="rail"><span class="dot"></span><span class="line"></span></span><span class="card"><span><b>Down payment</b><small>Installment 8 of 24 charged by the ruler</small></span><span class="sg-pill">Up to date</span></span></li><li><span aria-hidden="true" class="rail"><span class="dot"></span><span class="line"></span></span><span class="card"><span><b>Financing</b><small>Practice tests at various banks</small></span><span class="sg-pill wip">In progress</span></span></li><li><span aria-hidden="true" class="rail"><span class="dot next"></span><span class="line"></span></span><span class="card"><span><b>Payout</b><small>Escorted until release</small></span><span class="sg-pill next">Next</span></span></li></ol><div class="sg-banks"><div><img alt="Itaú" loading="lazy" src="/assets/banks/itau.png" style="height:22px"/><b style="color:#0062C4">Mock Test</b></div><div><img alt="Caixa" loading="lazy" src="/assets/banks/caixa.svg" style="height:16px"/><b style="color:#0062C4">Mock Test</b></div><div><img alt="Bradesco" loading="lazy" src="/assets/banks/bradesco.svg" style="height:16px"/><b style="color:#5B6472">Order submitted</b></div></div>
+</figure>
 </div>
 </header>
-<section class="wrap" id="problema">
-<div class="tag">The problem</div>
-<h2>The risk arises at the time of sale. The problem only becomes apparent at the time of transfer.</h2>
-<p class="sub">When a construction company allows the down payment to be paid in installments without conducting a proper credit check, it may bear the risk for months until it discovers that the buyer is unable to secure bank financing.</p>
-<div class="dor-grid">
-<div class="dor-card">
-<div class="dor-num">24<sub>months</sub></div>
-<h3>Until the results reveal the failure.</h3>
-<p>You paid the down payment in installments, received payments for two years, and when it came time for the transfer, the bank reviewed it according to its own criteria and denied it. The sale falls through at the end of the process, not at the beginning.</p>
+<section class="nz-sec">
+<div class="nz-wrap">
+<h2 class="nz-h2">The risk arises at the time of sale. The problem only becomes apparent at the time of transfer.</h2>
+<ul class="sg-pains"><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg></span><b>Failure Discovered Too Late</b><span>The down payment is paid in monthly installments, and the bank only denies the transfer. The sale falls through at the last minute.</span></li><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 10h1M14 10h1M9 14h1M14 14h1"></path></svg></span><b>Unit returned to inventory</b><span>Every contract cancellation results in a refund, leaves the commission paid, and requires the unit to be sold again.</span></li><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M3 21h18M4 10h16M12 3l9 7H3zM6 10v8M10 10v8M14 10v8M18 10v8"></path></svg></span><b>Financing Beyond Your Control</b><span>The buyer closes the deal with the bank manager, and you miss the deadline for the sale itself.</span></li></ul>
 </div>
-<div class="dor-card">
-<div class="dor-num">1<sub>unit</sub></div>
-<h3>Returns to inventory with each contract cancellation.</h3>
-<p>Money refunded, commission already paid, two years of development, and a unit that needs to be sold again—now that the project is more mature.</p>
-</div>
-<div class="dor-card">
-<div class="dor-num">0<sub>%</sub></div>
-<h3>The financing commission is up to you.</h3>
-<p>The buyer finalizes the loan with the bank manager. The origination fee—which is revenue—becomes someone else’s commission—and you lose control over the timeline of the sale itself.</p>
+</section>
+<section class="nz-sec nz-mist">
+<div class="nz-wrap">
+<h2 class="nz-h2">From the launch to the handover of the keys.</h2>
+<ol class="sg-journey" style="--n:6"><li><small>1</small><b>Launch</b><span>Leads in the CRM you already use</span></li><li><small>2</small><b>Analysis</b><span>Your policy determines who gets in</span></li><li><small>3</small><b>Credit</b><span>Simulation and ATM Transaction Request</span></li><li><small>4</small><b>Contract</b><span>Signature and Notary Services</span></li><li><small>5</small><b>Collections</b><span>Automatic Entry Ruler</span></li><li><small>6</small><b>Payout</b><span>Escorted until release</span></li></ol>
+<div class="sg-vs">
+<div class="a"><p>Today</p><ul><li>A buyer who resonates with the seller</li><li>Project Summary in a Spreadsheet</li><li>Down payment installments billed via manual reminder</li><li>Irregularity Discovered in the Transfer</li></ul></div>
+<div class="b"><p>With the Credituz</p><ul><li>Buyer assessed based on its policy, at the time</li><li>Single ledger for commercial and financial purposes</li><li>A system that automatically bills, posts, and reconciles</li><li>Transfer tracked from the proposal stage onward</li></ul></div>
 </div>
 </div>
 </section>
-<section class="wrap" id="motor">
-<div class="motor-box">
-<div class="tag" style="color:var(--accent-bright)">The core of the Credituz</div>
-<h2>Increase your chances of securing financing through a loan assignment before taking on the risk.</h2>
-<p class="sub">Use your own policies, credit bureau data, payment capacity, and credit indicators to better select which borrowers to include in your portfolio. The final financing decision remains with the bank, but your operation provides the bank with much more context and control when the loan is disbursed.</p>
-<div class="motor-grid">
-<div class="motor-item">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"></path></svg></span>
-<h3>Your Credit Policy</h3>
-<p>Income, commitment, minimum down payment, and accepted profile—set by you and applied consistently to every sale, by any salesperson.</p>
+<section class="nz-sec">
+<div class="nz-wrap nz-quote">
+<div>
+<blockquote>“We’ve gone from having little control to having complete control over our portfolio. Today, we know exactly the status of every unit, every contract, and every transfer.”</blockquote>
+<div class="nz-quote-who"><span aria-hidden="true" class="av">AS</span><div><b>Adson Soares</b><small>Development Manager, NJS Engineering</small></div></div>
 </div>
-<div class="motor-item">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></span>
-<h3>Check with credit bureaus</h3>
-<p>Credit scores, credit limits, and financial history are retrieved directly within the workflow—without leaving the platform or waiting for a response from a third party.</p>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="nz-note" style="font-size:15px">It works in conjunction with the ERP and CRM systems you already use.</p>
+<ul class="sg-tags"><li>Sienge</li><li>CV CRM</li><li>Open API</li><li>WhatsApp</li><li>Pix</li><li>Payment Slip</li><li>Score Boa Vista</li></ul>
 </div>
-<div class="motor-item">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 17l5-5 4 3 6-7"></path><path d="M14 8h5v5"></path></svg></span>
-<h3>Income capacity</h3>
-<p>Verified income, household composition, and financial commitment are calculated on the spot to determine how much the buyer can actually afford.</p>
+</div>
+</section>
+<section class="nz-sec nz-mist" id="preco">
+<div class="nz-wrap">
+<div class="sg-price">
+<div><p style="font-size:20px;font-weight:700">Credituz OS</p><p style="font-size:14px;color:#5B6472;margin-top:4px">5 analyses with a score of Boa Vista, 100 charges per month, and 3 users</p></div>
+<p><b class="v">R$ 297</b><span style="font-size:15px;color:#5B6472">/mês no contrato anual, ou R$ 347 no mensal</span></p>
+<a class="nz-btn nz-btn--pri" data-track="cta_seg-construtoras_preco" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=seg-construtoras-preco" rel="noopener" target="_blank">Get Started Now</a>
+</div>
+<p class="nz-note" style="margin-top:16px">ATM credit, contracts, and larger transaction volumes are determined in consultation with the sales team. <a href="/pages/enterprise.html">Learn About the Service</a>.</p>
+</div>
+</section>
+<section class="nz-sec" id="faq">
+<div class="nz-wrap">
+<h2 class="nz-h2" style="font-size:clamp(28px,3vw,38px)">Frequently Asked Questions</h2>
+<div class="nz-faq"><details><summary>How does the analysis help prevent contract termination during the transfer?</summary><p>The dealership applies its credit policy and checks credit bureaus at the time of sale, before you finance the down payment. Instead of finding out you were rejected two years later, you’ll already know on the day of the offer whether that buyer will receive approved financing.</p></details><details><summary>Can I write my own credit policy?</summary><p>Yes, that's the core of the product. You set the minimum income, maximum loan-to-income ratio, down payment, accepted borrower profile, and any other rules you want. In Service, policies can vary by company and by product.</p></details><details><summary>What types of credit lines do you originate?</summary><p>Mortgages, construction loans, home equity loans, and auto equity loans, with loan estimates and application processing through the country’s largest financial institutions—all in a single consultation.</p></details><details><summary>Do I need to replace my ERP or CRM (Sienge, CV)?</summary><p>No. Credituz is a partner solution and does not replace your ERP or CRM. They remain the company’s core management systems, and Credituz acts as a complement in the areas of credit analysis, decision-making policies, and AI-powered collection rules, connected via API. Your operations gain a credit and collections layer without switching systems.</p></details><details><summary>Does the business plan replace my spreadsheet?</summary><p>Yes. Units, reservations, contract status, and availability by type are all stored in a single source that the sales, operations, and finance teams can view simultaneously.</p></details><details><summary>Is the entrance fee charged automatically?</summary><p>Yes. In Credituz OS, the rule automates up to 100 reminders per month via WhatsApp and email, with higher volumes available upon request, and up to three configurable dates per reminder. SMS and additional workflows can be included in Service plan projects.</p></details></div>
+</div>
+</section>
+<section class="nz-sec nz-sec--cta">
+<div class="nz-wrap">
+<div class="nz-cta">
+<div style="display:flex;flex-direction:column;gap:14px"><h2>Would you like a free assessment of your portfolio?</h2><p>We highlight the risks of contract termination, failure to pay the down payment, and manual labor.</p></div>
+<div class="nz-row" style="justify-content:flex-end">
+<a class="nz-btn nz-btn--pri" data-track="cta_seg-construtoras_diagnostico" href="https://wa.me/5511936209409?text=Quero%20o%20diagn%C3%B3stico%20gratuito%20da%20minha%20carteira" rel="noopener" target="_blank">Request my assessment</a>
+<a class="nz-btn nz-btn--sec" data-track="cta_seg-construtoras_final" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=seg-construtoras-final" rel="noopener" target="_blank">Start with Credituz OS</a>
 </div>
 </div>
 </div>
 </section>
-<section class="wrap" id="jornada">
-<div class="tag">The Journey</div>
-<h2>From the launch to the handover of the keys.</h2>
-<p class="sub">Where every stage of your operation meets the platform.</p>
-<div class="jornada">
-<div class="j-step"><span class="j-n">01</span><b>Launch</b><span class="j-d">Sales portal on your domain, Google My Business, and leads integrated with the CRM you already use</span></div>
-<div class="j-step hot"><span class="j-n">02</span><b>Analysis</b><span class="j-d">Motor decides who gets added to the portfolio based on its policy</span></div>
-<div class="j-step"><span class="j-n">03</span><b>Credit · ATM</b><span class="j-d">Simulation, ATM requests, and tracking in Corban CRM</span></div>
-<div class="j-step"><span class="j-n">04</span><b>Contract · Service</b><span class="j-d">Documents with AI, digital signatures, and digital notary services when contracted</span></div>
-<div class="j-step"><span class="j-n">05</span><b>Accounts Receivable and Collections</b><span class="j-d">Project summary, automatic adjustment, closing, and reconciliation</span></div>
-<div class="j-step"><span class="j-n">06</span><b>Payout</b><span class="j-d">Monitored until approval—which came as no surprise, since the analysis was conducted in stage 02</span></div>
+<div class="nz-sticky"><a class="nz-btn nz-btn--pri go" data-track="cta_seg-construtoras_sticky" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=seg-construtoras-sticky" rel="noopener" target="_blank">Starting at R$ 297/month</a></div>
+</main>
+<footer class="nz-foot2"><div class="nz-wrap">
+<div class="cols">
+<div class="col" style="max-width:280px"><img alt="Credituz" height="26" src="/assets/logo-credituz.png" style="height:24px;width:auto;align-self:flex-start" width="112"/><span>You sell the property. Credituz handles the financing and collections.</span></div>
+<div class="col"><b>Solutions</b><a href="/pages/credituz-os.html">Credituz OS</a><a href="/pages/corban-ai.html">Multi-bank credit</a><a href="/pages/credituz-score.html">Credituz Score</a><a href="/pages/enterprise.html">Service</a></div>
+<div class="col"><b>Real Estate Sector</b><a href="/pages/incorporadoras.html">Real Estate Developers</a><a href="/lp/loteadoras/">Land developers</a><a href="/pages/construtoras.html">Construction Companies</a><a href="/pages/imobiliarias.html">Real Estate Agencies</a><a href="/pages/corban-ai.html">Credit correspondents</a></div>
+<div class="col"><b>Company</b><a href="/pages/blog.html">Blog</a><a href="/pages/integracoes.html">Integrations</a><a href="https://wa.me/5511936209409" rel="noopener" target="_blank">Contact</a><a href="/home.md">Agent Version</a></div>
+<div class="col"><b>Cool</b><a href="/pages/termos.html">Terms of Use</a><a href="/pages/privacidade.html">Privacy</a><a href="/pages/dpo.html">DPO and LGPD</a></div>
 </div>
-</section>
-<section class="wrap" id="jornada-credito">
-<div class="tag">From Contract to Disbursement</div>
-<h2>After applying for financing, you can still monitor the transaction.</h2>
-<p class="sub">Credituz OS supports analysis and billing; the ATM credit feature integrates simulations, applications, documents, pending items, and account status. Sales, back-office, and customer teams no longer have to rely on spreadsheets and scattered messages to know what to do next.</p>
-<div class="jornada">
-<div class="j-step hot"><span class="j-n">01</span><b>Pre-sale analysis</b><span class="j-d">Credit scores, credit policies, and repayment ability help determine who is added to the portfolio.</span></div>
-<div class="j-step"><span class="j-n">02</span><b>Simulate and request</b><span class="j-d">Compare scenarios and apply for financing all in one go.</span></div>
-<div class="j-step"><span class="j-n">03</span><b>Track open issues</b><span class="j-d">Find out what's missing, where the process stands, and what the next step is with the customer.</span></div>
-<div class="j-step"><span class="j-n">04</span><b>Get to the transfer</b><span class="j-d">Keep track of the hire and the unit until the end of the fiscal period.</span></div>
+<p class="legal">© 2026 Credituz Tecnologia Ltda. CNPJ 51.934.531/0001-92. Av. Brigadeiro Faria Lima, 1811, Suite 115, Jardim Paulistano, São Paulo, SP. Credituz does not engage in activities exclusive to financial institutions; credit and financing transactions are conducted by partners authorized by the Central Bank.</p>
+</div></footer>
+<!-- czk:cookies -->
+<style id="czk-css">
+.czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.czk-banner.show{transform:none}
+.czk-banner b{display:block;font-size:16px;margin-bottom:6px}
+.czk-banner p{margin:0 0 14px;color:#4E5766;font-size:13px}
+.czk-banner a{color:#0062C4}
+.czk-banner .czk-row{display:flex;gap:8px;flex-wrap:wrap}
+.czk-banner button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid #D5DDE7;background:#fff;color:#14171C}
+.czk-banner button.czk-ok{background:#0071E3;border-color:#0071E3;color:#fff}
+@media (prefers-reduced-motion:reduce){.czk-banner{transition:none}}
+</style>
+<div aria-label="Privacy and Cookies" aria-live="polite" class="czk-banner" id="czkBanner" role="dialog">
+<b>Privacy and Cookies</b>
+<p>We use essential cookies to make the website work and analytical cookies to improve the user experience, in accordance with the <a href="/pages/privacidade.html">Privacy Policy</a> and the LGPD.</p>
+<div class="czk-row"><button class="czk-ok" data-czk="all" type="button">Accept All</button><button data-czk="essential" type="button">Essentials Only</button></div>
 </div>
-<div class="depo" style="margin-top:24px;border-radius:22px;padding:28px 26px">
-<div class="tag" style="margin-bottom:10px">NJS Engineering</div>
-<p style="font-size:19px;line-height:1.5;max-width:850px">“We’ve gone from having little control to having complete control over our portfolio. Today, we know exactly the status of every unit, every contract, and every transfer.”</p>
-<p style="margin-top:10px;color:var(--gray-2);font-size:14px">Adson Soares · Development Manager</p>
-</div>
-</section>
-<section class="wrap" id="funcionalidades">
-<div class="tag">What do you trade?</div>
-<h2>Modular solutions for the real estate journey.</h2>
-<p class="sub">Credituz OS analyzes and collects payments; Multibanco Credit handles loan origination; Service adds the operations performed by Credituz, contracts, integrations, and customized workflows.</p>
-<div class="mod-grid">
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 3v18"></path><path d="M5 8h9a3 3 0 010 6H5"></path></svg></span>
-<h3>Analysis + Origination</h3>
-<p>Credituz OS applies its own policies and credit analysis. ATM credit, arranged through the sales team, includes a loan simulation, an ATM credit application, and tracking of the origination process in the Corban CRM.</p>
-</div>
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"></path><path d="M14 3v5h5"></path><path d="M9 14l2 2 4-4"></path></svg></span>
-<h3>Contracts and Subscriptions · Service</h3>
-<p>Contracts using AI, digital signatures, and digital notary services can be included in Service Plan projects.</p>
-</div>
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M3 10h18M9 10v10"></path></svg></span>
-<h3>Entrepreneurship Mirror</h3>
-<p>Units, reservations, the status of each contract, and availability by type—all in a single source—putting an end to the separate spreadsheets used by sales and administrative teams.</p>
-</div>
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
-<h3>Billing and Accounts Receivable</h3>
-<p>AI-powered billing schedule for down payment installments, with up to 100 billing events per month via Credituz OS; higher volumes available upon request. Each billing cycle includes up to 3 configurable due dates via WhatsApp and email, as well as payment slips, Pix, write-offs, and reconciliation. SMS is available through the Custom Service.</p>
-</div>
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 21h18"></path><path d="M6 21V9l6-5 6 5v12"></path><path d="M10 21v-6h4v6"></path></svg></span>
-<h3>Sales Portal and Credit CRM</h3>
-<p>A portal on your own domain with a built-in credit module, Google Meu Negócio set up, and a credit CRM with unlimited contacts, connected to the sales CRM you already use.</p>
-</div>
-<div class="mod-card">
-<span class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span>
-<h3>Portfolio Intelligence</h3>
-<p>Sales velocity, inventory by category, bank approval, delinquency, and cash flow forecast—all in plain language, without a confusing dashboard.</p>
-</div>
-</div>
-</section>
-<section class="wrap" id="antes-depois">
-<div class="tag">In practice</div>
-<h2>What's changing in the operation.</h2>
-<div class="ba">
-<div class="ba-col before">
-<h4>Today</h4>
-<ul>
-<li>A buyer who resonates with the seller</li>
-<li>Overview of the project in a shared spreadsheet</li>
-<li>A contract that keeps going back and forth between the sales and legal departments</li>
-<li>Down payment installments billed based on a manual reminder</li>
-<li>Failure to transfer funds discovered at the end of the process</li>
-<li>Commission on financing for the bank manager</li>
-</ul>
-</div>
-<div class="ba-col after">
-<h4>With the Credituz</h4>
-<ul>
-<li>Buyer screened based on their policy, through a credit bureau, on the spot</li>
-<li>Live ledger, consistent across sales, operations, and finance</li>
-<li>Contract and signature available on Service</li>
-<li>An automated ledger that automatically posts, writes off, and reconciles on its own</li>
-<li>Predictable approval: those who were accepted had already met the bank's criteria</li>
-<li>Origination remains visible in Corban CRM</li>
-</ul>
-</div>
-</div>
-</section>
-<section class="wrap" id="prova">
-<div class="tag">Results from users</div>
-<h2>Real-world traction, in production.</h2>
-<div class="prova-grid">
-<div class="prova-stat"><b>Connected</b><span>to the country's largest financial institutions</span></div>
-<div class="prova-stat"><b>+40</b><span>platform operations</span></div>
-<div class="prova-stat"><b>80%</b><span>shorter closure time</span></div>
-</div>
-<blockquote class="depo">
-<p>“We went from having little control to <strong>full control of our portfolio</strong>. Today we know the exact status of every unit, every contract and every payout.”</p>
-<footer><span class="av">AS</span><span><b>Adson Soares</b><br/>Development Manager · NJS Engineering</span></footer>
-</blockquote>
-</section>
-<section class="wrap" id="integracoes">
-<div class="tag">Integrations</div>
-<h2>It works in conjunction with the Sienge and the CV you already use.</h2>
-<p class="sub">Your ERP and CRM remain at the heart of your operations. Credituz is a partner solution that complements these systems with AI-powered credit analysis and billing rules, with read and write access via API. Account activated in 5 minutes; connection to your ERP within 24 hours.</p>
-<div class="logos">
-<span>Sienge</span><span>CV CRM</span><span>Kenlo</span><span>Conaz</span><span>Asaas</span><span>+20 via API</span>
-</div>
-</section>
-<section class="wrap" id="preco">
-<div class="tag">Price</div>
-<h2>Start at Credituz OS, and scale up with Service.</h2>
-<div class="preco-box">
-<div class="preco-main">
-<div class="preco-name">Credituz OS</div>
-<div class="preco-val">R$ 297<span>/mês no contrato anual · R$ 347 no mensal</span></div>
-<p>Credit analysis with custom policies, credit CRM, collections, and accounts receivable management powered by AI. For R$ 297/month with an annual contract or R$ 347/month with a monthly contract, includes 5 individual or business credit analyses, up to 100 collection attempts per month, and 3 users; additional analysis for R$ 24.90 (individuals) or R$ 29.90 (businesses).</p>
-</div>
-<div class="preco-ent">
-<div class="preco-name">Service</div>
-<div class="preco-val small">Custom-made</div>
-<p>It is part of Credituz OS and adds multi-company support, contracts, subscriptions, digital notary services, fund transfers, White Label, API, SSO, and SLA.</p>
-</div>
-</div>
-<p class="sub" style="margin-top:14px">For simulations, loan applications, and Corban CRM, learn more about the <a href="./corban-ai.html">Multi-bank credit</a>, with a business model tailored to the operation. <a href="../index.html#pricing">View the complete list of plans →</a></p>
-</section>
-<section class="wrap" id="cta-final">
-<div class="otas">
-<span class="badge-soon">Get started now</span>
-<h2>List your next release for sale using AI.</h2>
-<p class="sub">Create your account and activate the platform in minutes, or speak with an expert for an assessment of your operations.</p>
-<div class="hero-actions" style="margin-top:18px">
-<a class="btn btn-dark" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=saas-credituzai" rel="noopener" target="_blank">Try it now!</a>
-<a class="btn btn-soft" href="https://wa.me/5511936209409" rel="noopener" target="_blank">Talk to an expert</a>
-</div>
-</div>
-</section>
-<section class="wrap" id="faq">
-<div class="tag">Frequently Asked Questions</div>
-<h2>Frequently Asked Questions</h2>
-<div style="margin-top:18px">
-<div class="faq-item"><h4>How does the analysis help prevent contract termination during the transfer?<span>+</span></h4><div class="a">The dealership applies its credit policy and checks credit bureaus at the time of sale, before you finance the down payment. Instead of finding out you were rejected two years later, you’ll already know on the day of the offer whether that buyer will receive approved financing.</div></div>
-<div class="faq-item"><h4>Can I write my own credit policy?<span>+</span></h4><div class="a">Yes—that’s the core of the product. You set the minimum income, maximum loan-to-income ratio, down payment, eligible borrower profile, and any other rules you want. In Service, policies can vary by company and by product.</div></div>
-<div class="faq-item"><h4>What types of credit lines do you originate?<span>+</span></h4><div class="a">Real estate financing, construction loans, home equity loans, and auto equity loans—with loan calculators and application processing through the country’s largest financial institutions, all in a single consultation.</div></div>
-<div class="faq-item"><h4>Does this work for high VGV and tickets ranging from R$ 500,000 to R$ 2 million?<span>+</span></h4><div class="a">Yes. The workflow was designed for real estate financing. The more complex the financing, the more a preliminary analysis protects the sale and speeds up the closing.</div></div>
-<div class="faq-item"><h4>Do I need to replace my ERP or CRM (Sienge, CV)?<span>+</span></h4><div class="a">No. Credituz is a partner solution and does not replace your ERP or CRM. They remain the company’s core management systems, and Credituz acts as a complement in the areas of credit analysis, decision-making policies, and AI-powered collection rules, connected via API. Your operations gain a credit and collections layer without switching systems.</div></div>
-<div class="faq-item"><h4>Does the business plan replace my spreadsheet?<span>+</span></h4><div class="a">Yes. Units, reservations, contract status, and availability by type are all stored in a single source that the sales, operations, and finance teams can view simultaneously.</div></div>
-<div class="faq-item"><h4>Is the entrance fee charged automatically?<span>+</span></h4><div class="a">Yes. In Credituz OS, the rule automates up to 100 reminders per month via WhatsApp and email, with higher volumes available upon request, and up to three configurable dates per reminder. SMS and additional workflows can be included in Service plan projects.</div></div>
-<div class="faq-item"><h4>How long will it take to go live?<span>+</span></h4><div class="a">Active account in 5 minutes, self-service. Connecting to your ERP (API token, field mapping, and activation) takes up to 24 hours, and it then functions as your management system. No 60-day implementation period.</div></div>
-</div>
-</section>
-<footer>
-<div class="wrap">
-<a href="../index.html">← Back to the main page</a> · Credituz Tecnologia Ltda · CNPJ 51.934.531/0001-92 · <a href="/pages/privacidade.html">Privacy</a>
-</div>
-</footer>
 <script>
-document.querySelectorAll(".faq-item").forEach(function(it){
-  it.addEventListener("click",function(){it.classList.toggle("open");});
-});
-</script>
-<!-- Ref tracking: centraliza a sanitizacao do parametro ref e reescreve todos os links do dashboard -->
-<script>
-(function () {
-    var DEFAULT_REF = "saas-credituzai";
-    var MAX_LEN = 64;
-    var DASH_BASE = "https://dashboard.usecredituz.com/auth/login?screen_hint=signup";
-    function resolveRef() {
-        var params = new URLSearchParams(window.location.search);
-        var raw = params.get("ref");
-        if (raw == null) return DEFAULT_REF;
-        var clean = raw.replace(/[^A-Za-z0-9-]/g, "");
-        if (clean.length > MAX_LEN) clean = clean.slice(0, MAX_LEN);
-        return clean.length ? clean : DEFAULT_REF;
-    }
-    var REF = resolveRef();
-    var DASH_URL = DASH_BASE + "&ref=" + encodeURIComponent(REF);
-    function applyRef(root) {
-        var scope = root || document;
-        var links = scope.querySelectorAll('a[href^="https://dashboard.usecredituz.com"]');
-        for (var i = 0; i < links.length; i++) { links[i].setAttribute('href', DASH_URL); }
-    }
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", function () { applyRef(); });
-    } else { applyRef(); }
-    document.addEventListener("click", function (e) {
-        var a = e.target && e.target.closest ? e.target.closest('a[href^="https://dashboard.usecredituz.com"]') : null;
-        if (a) a.setAttribute('href', DASH_URL);
-    }, true);
-    window.credituzDashboardUrl = function () { return DASH_URL; };
-    window.credituzRef = function () { return REF; };
+(function(){
+  var b=document.getElementById('czkBanner'); if(!b) return;
+  var c=window.credituzConsent;
+  var lido=null;try{lido=localStorage.getItem('credituz_consent')}catch(x){}if(!lido) setTimeout(function(){b.classList.add('show')},1200);
+  b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
 })();
 </script>
-<!-- Navbar adaptativa: inverte a nav quando a faixa dela esta sobre uma secao
-     escura, como em correspondente.credituz.ai. A deteccao le a luminancia do
-     fundo computado de cada secao, entao secao escura nova nao precisa ser
-     marcada; para forcar, use data-nav-dark no elemento. -->
-<script>
-(function () {
-    var nav = document.getElementById('nav') || document.querySelector('nav');
-    if (!nav) return;
-    var escuras = [];
-    var pendente = false;
-
-    function luminancia(cor) {
-        var m = cor && cor.match(/[\d.]+/g);
-        if (!m || m.length < 3) return 1;
-        if (m.length > 3 && parseFloat(m[3]) < 0.5) return 1; /* transparente conta como claro */
-        return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
+<script id="credituz-marketing-events">
+(function(){
+  function attrs(){try{return JSON.parse(sessionStorage.getItem('credituz_attribution')||'{}')}catch(e){return {}}}
+  function push(name, params){
+    window.dataLayer=window.dataLayer||[];
+    var payload=Object.assign({event:name,page_path:location.pathname,page_title:document.title},attrs(),params||{});
+    window.dataLayer.push(payload);
+    if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){
+      try{window.fbq('trackCustom', name, payload)}catch(e){}
     }
-
-    function mapear() {
-        escuras = [];
-        var alvos = document.querySelectorAll('section, footer, header, [data-nav-dark]');
-        for (var i = 0; i < alvos.length; i++) {
-            var el = alvos[i];
-            if (el.hasAttribute('data-nav-dark') || luminancia(getComputedStyle(el).backgroundColor) < 0.5) {
-                escuras.push(el);
-            }
-        }
-        atualizar();
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-track],a[href^="https://dashboard.usecredituz.com"],a[href^="https://wa.me/"]');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    var label=el.getAttribute('data-track')||'unlabeled_cta';
+    push('marketing_cta_click',{cta_id:label,cta_text:(el.textContent||'').trim().slice(0,120),destination:href.slice(0,500)});
+    // Conversoes do Google Ads (Consent Mode decide o que e gravado).
+    // Cadastro no Credituz OS -> "Lead"; clique no WhatsApp -> "Contato".
+    function adsConv(sendTo){
+      if(typeof window.gtag==='function'){try{window.gtag('event','conversion',{send_to:sendTo})}catch(e){}}
     }
-
-    function atualizar() {
-        pendente = false;
-        var linha = nav.offsetHeight * 0.6;
-        var escuro = false;
-        for (var i = 0; i < escuras.length; i++) {
-            var r = escuras[i].getBoundingClientRect();
-            if (r.top <= linha && r.bottom >= linha) { escuro = true; break; }
-        }
-        nav.classList.toggle('on-dark', escuro);
+    if(href.indexOf('screen_hint=signup')>-1){ adsConv('AW-17041495312/XSo2CKnV2-EbEJCqgr4_'); }
+    else if(href.indexOf('wa.me/')>-1){ adsConv('AW-17041495312/LrZ3CNme6-EbEJCqgr4_'); }
+    if(href.indexOf('dashboard.usecredituz.com')>-1){
+      push('signup_start',{cta_id:label,product:label.indexOf('score')>-1?'credituz_score':'credituz_os'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','InitiateCheckout',{content_name:label})}catch(e){}}
+    } else if(href.indexOf('wa.me/')>-1){
+      push('contact_start',{cta_id:label,channel:'whatsapp'});
+      if(window.fbq && window.credituzConsent && window.credituzConsent.ler && window.credituzConsent.ler()==='all'){try{window.fbq('track','Contact',{content_name:label})}catch(e){}}
     }
-
-    function agendar() {
-        if (pendente) return;
-        pendente = true;
-        requestAnimationFrame(atualizar);
-    }
-
-    window.addEventListener('scroll', agendar, { passive: true });
-    window.addEventListener('resize', mapear);
-    window.addEventListener('load', mapear);
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', mapear);
-    } else {
-        mapear();
-    }
+  },true);
+  push('landing_view',{ref:(new URLSearchParams(location.search)).get('ref')||'saas-credituzai'});
 })();
 </script>
 </body>
