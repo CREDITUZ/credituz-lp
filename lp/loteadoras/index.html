@@ -12,6 +12,13 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://loteadoras.credituz.ai/">
 <meta property="og:image" content="https://credituz.ai/assets/macbook-mockup-front.png">
+<script>
+/* Consent Mode v2 (LGPD): o default precisa vir antes do gtag e do GTM. */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', functionality_storage:'granted', security_storage:'granted', wait_for_update:500});
+try { if (localStorage.getItem('credituz_consent') === 'all') gtag('consent', 'update', {ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted', analytics_storage:'granted'}); } catch (e) {}
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17041495312"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -788,6 +795,31 @@ footer.site p { max-width: 70ch; margin-top: 10px; }
     window.addEventListener('resize', mapear);
     window.addEventListener('load', mapear);
     mapear();
+})();
+</script>
+<!-- czk:cookies -->
+<style id="czk-css">
+.czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.czk-banner.show{transform:none}
+.czk-banner b{display:block;font-size:16px;margin-bottom:6px}
+.czk-banner p{margin:0 0 14px;color:#4E5766;font-size:13px}
+.czk-banner a{color:#0062C4}
+.czk-banner .czk-row{display:flex;gap:8px;flex-wrap:wrap}
+.czk-banner button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid #D5DDE7;background:#fff;color:#14171C}
+.czk-banner button.czk-ok{background:#0071E3;border-color:#0071E3;color:#fff}
+@media (prefers-reduced-motion:reduce){.czk-banner{transition:none}}
+</style>
+<div class="czk-banner" id="czkBanner" role="dialog" aria-live="polite" aria-label="Privacidade e cookies">
+<b>Privacidade e cookies</b>
+<p>Usamos cookies essenciais para o site funcionar e cookies analíticos para melhorar a experiência, conforme a <a href="https://credituz.ai/pages/privacidade.html">Política de Privacidade</a> e a LGPD.</p>
+<div class="czk-row"><button type="button" class="czk-ok" data-czk="all">Aceitar todos</button><button type="button" data-czk="essential">Somente essenciais</button></div>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('czkBanner'); if(!b) return;
+  var c=window.credituzConsent;
+  var lido=null;try{lido=localStorage.getItem('credituz_consent')}catch(x){}if(!lido) setTimeout(function(){b.classList.add('show')},1200);
+  b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-czk');if(!v)return;if(c&&c.definir){c.definir(v);}else{try{localStorage.setItem('credituz_consent',v)}catch(x){}if(v==='all'){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.fbq)fbq('consent','grant');}}b.classList.remove('show');});
 })();
 </script>
 </body>
