@@ -18,270 +18,369 @@ html
 <meta content="summary_large_image" name="twitter:card"/>
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://credituz.ai/en/white-label.html#webpage","name":"White Label para crédito e cobrança com IA","url":"https://credituz.ai/en/white-label.html","description":"Ofereça análise, crédito, cobrança e jornadas financeiras com sua marca em projetos Credituz Service. Linhas de crédito incluídas: financiamento imobiliário, crédito para construção, home equity e auto equity.","inLanguage":"en-US"},{"@type":"Service","@id":"https://credituz.ai/en/white-label.html#service","name":"Credituz White Label","url":"https://credituz.ai/en/white-label.html","serviceType":"Infraestrutura financeira White Label","areaServed":"BR","provider":{"@type":"Organization","@id":"https://credituz.ai/#organization","name":"Credituz","legalName":"Credituz Tecnologia Ltda","url":"https://credituz.ai/","logo":{"@type":"ImageObject","url":"https://credituz.ai/icon-512.png","width":512,"height":512}},"isRelatedTo":{"@type":"Service","name":"Credituz Service","url":"https://credituz.ai/pages/enterprise.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Credituz","item":"https://credituz.ai/"},{"@type":"ListItem","position":2,"name":"White Label","item":"https://credituz.ai/en/white-label.html"}]}]}</script>
-<style>:root {
-    /* DNA de correspondente.credituz.ai — ver docs/DESIGN.md.
-       Os nomes --lime/--lime-deep sao historicos: o valor hoje e o azul da marca. */
-    --ink: #1d1d1f;
-    --paper: #ffffff;
-    --paper-warm: #f5f5f7;
-    --cream: #e8e8ed;
-    --lime: #0071e3;
-    --lime-deep: #0066cc;
-    --accent-bright: #6bb2ff;
-    --accent-soft: rgba(0, 113, 227, 0.10);
-    --rust: #0071e3;
-    --good: #1d9d54;
-    --warn: #b25000;
-    --bad: #d70015;
-    --gray-1: #1d1d1f;
-    --gray-2: #6e6e73;
-    --gray-3: #86868b;
-    --gray-soft: #d2d2d7;
-    --void: #000000;
-    --slab: #0a0a0c;
-    --panel: #161617;
-    --dark-hair: #2a2a2e;
-    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Inter", system-ui, sans-serif;
-    --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://credituz.ai/en/white-label.html#webpage","name":"White Label para crédito e cobrança com IA","url":"https://credituz.ai/en/white-label.html","description":"Ofereça análise, crédito, cobrança e jornadas financeiras com sua marca em projetos Credituz Service. Linhas de crédito incluídas: financiamento imobiliário, crédito para construção, home equity e auto equity.","inLanguage":"en-US"},{"@type":"Service","@id":"https://credituz.ai/en/white-label.html#service","name":"Credituz White Label","url":"https://credituz.ai/en/white-label.html","serviceType":"Infraestrutura financeira White Label","areaServed":"BR","provider":{"@type":"Organization","@id":"https://credituz.ai/#organization","name":"Credituz","legalName":"Credituz Tecnologia Ltda","url":"https://credituz.ai/","logo":{"@type":"ImageObject","url":"https://credituz.ai/icon-512.png","width":512,"height":512}},"isRelatedTo":{"@type":"Service","name":"Credituz Service","url":"https://credituz.ai/pages/enterprise.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Credituz","item":"https://credituz.ai/"},{"@type":"ListItem","position":2,"name":"White Label","item":"https://credituz.ai/en/white-label.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é o White Label da Credituz?","acceptedAnswer":{"@type":"Answer","text":"É a plataforma da Credituz (CRM, simulação de crédito multibanco, contratos e régua de cobrança) com a marca, o domínio e a precificação do parceiro. A tecnologia e a originação de crédito são operadas pela Credituz."}},{"@type":"Question","name":"Quais linhas de crédito estão incluídas?","acceptedAnswer":{"@type":"Answer","text":"Financiamento imobiliário, crédito para construção, home equity e auto equity. Consórcio, carta contemplada, crédito pessoal e capital de giro não fazem parte da oferta padrão; o time comercial avalia caso a caso."}},{"@type":"Question","name":"Quem fica com a comissão bancária?","acceptedAnswer":{"@type":"Answer","text":"A comissão bancária é operada pela Credituz, como correspondente. O ganho do parceiro vem da mensalidade que ele cobra dos próprios clientes."}},{"@type":"Question","name":"Qual a diferença entre Essencial e Premium?","acceptedAnswer":{"@type":"Answer","text":"O Essencial é para usar a plataforma com a sua marca na sua própria operação. O Premium libera a revenda para terceiros, com domínio próprio incluso e licenciamento por cliente revendido."}}]}]}</script>
+<style>
+/* ===== Redesign dez/2026: visual claro, menos texto, sem cenas pretas (prefixo nz-) ===== */
+.nz{--nz-ink:#14171C;--nz-muted:#4E5766;--nz-soft:#5B6472;--nz-mist:#F4F7FB;--nz-line:#E6EBF1;--nz-line2:#D5DDE7;--nz-blue:#0071E3;--nz-blue-ink:#0062C4;--nz-blue-tint:#E8F1FC;--nz-blue-light:#BFD8F6;--nz-amber:#F6D58C;--nz-rose:#EFA99E;--nz-green-bg:#E7F8EC;--nz-green-ink:#14532D;
+  font-family:var(--font-sans);color:var(--nz-ink);letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+.nz *,.nz *::before,.nz *::after{box-sizing:border-box}
+.nz h1,.nz h2,.nz h3,.nz p{margin:0}
+.nz.reveal,.nz .reveal{opacity:1!important;transform:none!important}
+.nz-wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.nz-sec{padding:112px 0}
+.nz-mist{background:var(--nz-mist)}
+.nz-h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-0.03em;font-weight:700;max-width:16em}
+.nz-lead{font-size:18px;line-height:1.5;color:var(--nz-muted);margin-top:16px;max-width:34em}
+.nz-kicker{font-size:15px;font-weight:600;color:var(--nz-blue-ink)}
+.nz-note{font-size:14px;color:var(--nz-soft);line-height:1.5}
+.nz-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;font-size:16px;font-weight:600;padding:14px 22px;border-radius:12px;text-decoration:none;transition:opacity .15s}
+.nz-btn:hover{opacity:.88}
+.nz-btn--pri{background:var(--nz-blue);color:#fff}
+.nz-btn--sec{background:#fff;color:var(--nz-ink);border:1px solid var(--nz-line2)}
+.nz-btn:focus-visible,.nz button:focus-visible,.nz a:focus-visible,.nz summary:focus-visible{outline:3px solid var(--nz-blue);outline-offset:2px}
+.nz-row{display:flex;gap:12px;flex-wrap:wrap}
+.nz-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.nz-ic{width:48px;height:48px;border-radius:14px;background:var(--nz-blue-tint);display:grid;place-items:center;flex-shrink:0}
+.nz-ic svg{width:24px;height:24px;stroke:var(--nz-blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nz-ring{border-radius:50%;background:conic-gradient(var(--nz-blue) 0 81%,#DCE5F0 81% 100%);display:grid;place-items:center;flex-shrink:0}
+.nz-ring b{border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:700}
+
+/* hero */
+.nz-hero{background:linear-gradient(#fff,var(--nz-mist));padding:136px 0 104px}
+.nz-hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.nz-hero-copy{display:flex;flex-direction:column;gap:26px}
+.nz-hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-0.035em;font-weight:700}
+.nz-hero-sub{font-size:19px;line-height:1.5;color:var(--nz-muted);max-width:30em}
+.nz-swap{display:flex;gap:28px;flex-wrap:wrap;padding-top:6px}
+.nz-swap small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-swap b{font-size:17px;font-weight:600}
+.nz-swap s{color:#8A94A3;font-weight:400;margin-right:6px}
+.nz-espelho-wrap{position:relative;padding-bottom:40px}
+.nz-espelho{background:#fff;border-radius:24px;padding:24px;border:1px solid var(--nz-line);box-shadow:0 30px 60px -30px rgba(20,40,80,.25)}
+.nz-esp-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.nz-esp-head small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-esp-head b{font-size:17px}
+.nz-units{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;list-style:none;margin:0;padding:0}
+.nz-units li{border-radius:8px;height:34px;display:grid;place-items:center;font-size:11px;font-weight:600}
+.u-dia{background:var(--nz-blue);color:#fff}.u-apr{background:var(--nz-blue-light);color:#0B3B70}.u-ana{background:var(--nz-amber);color:#5A3D00}.u-cob{background:var(--nz-rose);color:#5C1A10}.u-liv{background:#fff;color:#6B7584;border:1px solid var(--nz-line2)}
+.u-hl{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--nz-blue)}
+.nz-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--nz-muted)}
+.nz-legend span{display:inline-flex;align-items:center;gap:6px}
+.nz-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.nz-float-card{position:absolute;left:-28px;bottom:0;width:270px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 20px 40px -18px rgba(20,40,80,.35);border:1px solid var(--nz-line);display:flex;gap:14px;align-items:center}
+.nz-float-card small{display:block;font-size:13px;color:var(--nz-soft)}
+.nz-float-card b{display:block;font-size:15px}
+.nz-float-card em{display:block;font-style:normal;font-size:12px;color:var(--nz-blue-ink);font-weight:500}
+.nz-float-msg{position:absolute;right:-16px;top:-22px;max-width:240px;background:var(--nz-green-bg);color:var(--nz-green-ink);border-radius:16px 16px 4px 16px;padding:12px 14px;font-size:13px;line-height:1.4;box-shadow:0 16px 30px -18px rgba(20,40,80,.35)}
+
+/* prova */
+.nz-proof{padding:44px 0;border-bottom:1px solid var(--nz-line);background:#fff}
+.nz-proof .nz-wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.nz-proof p{font-size:15px;color:var(--nz-muted);max-width:17em}
+.nz-banks{display:flex;align-items:center;gap:40px;flex-wrap:wrap;opacity:.75;filter:grayscale(1)}
+.nz-banks img{height:24px;width:auto}
+.nz-banks img.itau{height:34px}
+.nz-users b{font-size:22px;color:var(--nz-ink)}
+
+/* esteira */
+.nz-track{position:relative;margin-top:64px}
+.nz-track::before{content:"";position:absolute;left:0;right:0;top:257px;height:2px;background:linear-gradient(90deg,var(--nz-blue),var(--nz-blue-light))}
+.nz-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;list-style:none;margin:0;padding:0}
+.nz-step{display:flex;flex-direction:column;gap:20px}
+.nz-step-vis{height:230px;background:var(--nz-mist);border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.nz-step-dot{width:16px;height:16px;border-radius:50%;background:var(--nz-blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--nz-blue)}
+.nz-step h3{font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.nz-step p{font-size:15px;color:var(--nz-muted);line-height:1.5}
+.nz-pill{background:#fff;border-radius:10px;padding:10px 12px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.nz-pill b{color:var(--nz-blue-ink)}
+.nz-pill--go{background:var(--nz-blue);color:#fff;font-weight:600;justify-content:center}
+.nz-pill img{height:16px;width:auto}
+.nz-bubble-in{background:var(--nz-green-bg);color:var(--nz-green-ink);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.4}
+.nz-bubble-out{align-self:flex-end;background:#fff;border-radius:14px 14px 4px 14px;padding:8px 12px;font-size:13px}
+.nz-regua{display:flex;align-items:center}
+.nz-regua i{display:block}
+.nz-regua .d{width:12px;height:12px;border-radius:50%;background:var(--nz-blue)}
+.nz-regua .l{flex:1;height:2px;background:var(--nz-blue)}
+.nz-regua .off{background:#DCE5F0}
+.nz-regua-lab{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--nz-soft)}
+
+/* agentes */
+.nz-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.nz-tab{font:inherit;font-size:14px;font-weight:600;padding:10px 16px;border-radius:12px;cursor:pointer;min-height:44px;background:#fff;color:var(--nz-ink);border:1px solid var(--nz-line2)}
+.nz-tab[aria-selected="true"]{background:var(--nz-ink);color:#fff;border-color:var(--nz-ink)}
+.nz-tab-text{font-size:16px;line-height:1.5;font-weight:500;min-height:48px}
+.nz-phone{width:min(100%,380px);margin:0 auto;background:#fff;border-radius:32px;padding:14px;box-shadow:0 40px 70px -35px rgba(20,40,80,.35);border:1px solid var(--nz-line)}
+.nz-phone-head{display:flex;align-items:center;gap:10px;padding:10px 10px 14px;border-bottom:1px solid #EEF2F6}
+.nz-phone-head .av{width:34px;height:34px;border-radius:50%;background:var(--nz-blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.nz-phone-head b{display:block;font-size:14px}
+.nz-phone-head small{font-size:12px;color:#1A7F43}
+.nz-chat{display:flex;flex-direction:column;gap:10px;padding:16px 6px;min-height:330px;background:#FAFBFC}
+.nz-msg{max-width:82%;font-size:14px;line-height:1.4;padding:10px 12px}
+.nz-msg small{display:block;font-size:11px;font-weight:600;color:var(--nz-soft);margin-bottom:3px}
+.nz-msg--ia{align-self:flex-start;background:#fff;border:1px solid var(--nz-line);border-radius:14px 14px 14px 4px}
+.nz-msg--hu{align-self:flex-end;background:var(--nz-green-bg);border-radius:14px 14px 4px 14px}
+
+/* split */
+.nz-split{margin-top:56px;background:var(--nz-mist);border-radius:24px;padding:32px}
+.nz-split-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nz-split-top b{font-size:28px}
+.nz-bar{display:flex;height:72px;border-radius:14px;overflow:hidden;gap:4px}
+.nz-bar div{padding:14px 18px;display:flex;flex-direction:column;justify-content:center}
+.nz-bar span{font-size:13px}
+.nz-bar strong{font-size:18px}
+.nz-bar .own{flex:9;background:var(--nz-blue);color:#fff}
+.nz-bar .agy{flex:1.6;background:var(--nz-blue-light);color:#0B3B70;min-width:130px}
+.nz-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px;list-style:none;padding:0}
+.nz-benefits li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4}
+.nz-benefits svg{width:22px;height:22px;flex-shrink:0;stroke:var(--nz-blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* segmentos */
+.nz-segs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:48px}
+.nz-seg{background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;color:var(--nz-ink);min-height:200px;text-decoration:none;border:2px solid transparent;transition:border-color .15s}
+.nz-seg:hover{border-color:var(--nz-blue-light)}
+.nz-seg b{font-size:19px}
+.nz-seg span{font-size:13px;color:var(--nz-soft);line-height:1.5;margin-top:auto}
+
+/* depoimento */
+.nz-quote{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:center}
+.nz-quote blockquote{margin:0;font-size:clamp(23px,2.6vw,34px);line-height:1.3;letter-spacing:-0.02em;font-weight:600}
+.nz-quote-who{display:flex;align-items:center;gap:14px;margin-top:28px}
+.nz-quote-who .av{width:48px;height:48px;border-radius:50%;background:var(--nz-blue-tint);color:var(--nz-blue-ink);display:grid;place-items:center;font-weight:700}
+.nz-quote-who b{display:block;font-size:15px}
+.nz-quote-who small{font-size:14px;color:var(--nz-soft)}
+.nz-case{background:var(--nz-mist);border-radius:20px;padding:28px;color:var(--nz-ink);display:flex;flex-direction:column;gap:10px;text-decoration:none}
+.nz-case b{font-size:19px;line-height:1.35}
+.nz-case em{font-style:normal;font-size:15px;font-weight:600;color:var(--nz-blue-ink);margin-top:8px}
+
+/* preco */
+.nz-toggle{display:inline-flex;background:#fff;border-radius:12px;padding:4px;border:1px solid var(--nz-line)}
+.nz-toggle button{font:inherit;font-size:14px;font-weight:600;padding:10px 18px;border-radius:9px;border:0;cursor:pointer;min-height:44px;background:transparent;color:var(--nz-muted)}
+.nz-toggle button[aria-pressed="true"]{background:var(--nz-ink);color:#fff}
+.nz-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin:40px auto 0;max-width:900px}
+.nz-plan{background:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:20px;border:2px solid transparent}
+.nz-plan--main{border-color:var(--nz-blue)}
+.nz-plan-name b{display:block;font-size:20px}
+.nz-plan-name small{font-size:14px;color:var(--nz-soft)}
+.nz-price b{font-size:48px;letter-spacing:-0.03em}
+.nz-price span{font-size:15px;color:var(--nz-soft)}
+.nz-plan ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.nz-plan li{display:flex;gap:10px;align-items:flex-start}
+.nz-plan li::before{content:"";width:18px;height:18px;flex-shrink:0;margin-top:1px;background:no-repeat center/18px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230071E3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.nz-plan .nz-btn{margin-top:auto}
+
+/* faq */
+.nz-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));column-gap:48px;margin-top:40px}
+.nz-faq details{border-top:1px solid var(--nz-line);padding:22px 0}
+.nz-faq summary{font-size:17px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.nz-faq summary::-webkit-details-marker{display:none}
+.nz-faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--nz-soft);transition:transform .15s}
+.nz-faq details[open] summary::after{transform:rotate(45deg)}
+.nz-faq details p{font-size:15px;color:var(--nz-muted);line-height:1.55;margin-top:12px}
+
+/* cta */
+.nz-cta{background:var(--nz-blue-tint);border-radius:32px;padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px;align-items:center}
+.nz-cta h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-0.03em;font-weight:700}
+.nz-cta p{font-size:17px;color:#33415A;line-height:1.5}
+.nz-cta-card{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+
+/* rodape claro */
+footer.nz-foot{background:var(--nz-mist,#F4F7FB)!important;color:#4E5766!important;border-top:1px solid #E6EBF1!important}
+footer.nz-foot a,footer.nz-foot p,footer.nz-foot li,footer.nz-foot span,footer.nz-foot div{color:#4E5766}
+footer.nz-foot h4,footer.nz-foot h5,footer.nz-foot strong,footer.nz-foot .footer-col-title{color:#14171C!important}
+footer.nz-foot a:hover{color:#0062C4!important}
+footer.nz-foot .footer-social a{background:#fff!important;border-color:#D5DDE7!important;color:#14171C!important}
+footer.nz-foot *{border-color:#DCE3EC}
+
+/* barra fixa mobile */
+.nz-sticky{display:none}
+
+@media (max-width:1080px){
+  .nz-segs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nz-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nz-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nz-track::before{display:none}
 }
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-    font-family: var(--font-sans);
-    letter-spacing: -0.01em;
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+@media (max-width:720px){
+  .nz-wrap{padding:0 20px}
+  .nz-sec{padding:56px 0}
+  .nz-hero{padding:104px 0 44px}
+  .nz-hero-copy{gap:20px}
+  .nz-hero-sub{font-size:17px}
+  .nz-hero .nz-row{flex-direction:column}
+  .nz-hero .nz-btn{width:100%}
+  .nz-espelho{padding:16px;border-radius:20px}
+  .nz-units{gap:4px}
+  .nz-units li{height:30px;font-size:10px;border-radius:6px}
+  .nz-units li.u-x{display:none}
+  .nz-espelho-wrap{padding-bottom:0}
+  .nz-float-card{position:static;width:auto;margin-top:12px;box-shadow:none;background:var(--nz-mist);border:0}
+  .nz-float-msg{display:none}
+  .nz-proof .nz-wrap{gap:16px}
+  .nz-banks{gap:0;justify-content:space-between;width:100%}
+  .nz-banks img{height:16px}.nz-banks img.itau{height:28px}
+  .nz-track{margin-top:32px;border-left:2px solid var(--nz-blue-light);margin-left:7px}
+  .nz-steps{grid-template-columns:1fr;gap:28px}
+  .nz-step{position:relative;padding-left:24px;gap:10px}
+  .nz-step-dot{position:absolute;left:-9px;top:4px}
+  .nz-step-vis{order:3;height:auto;padding:14px}
+  .nz-step-vis .nz-hide-m{display:none}
+  .nz-step h3{font-size:22px}
+  .nz-tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px}
+  .nz-tab{flex-shrink:0}
+  .nz-chat{min-height:290px}
+  .nz-split{padding:18px;margin-top:24px}
+  .nz-bar{flex-direction:column;height:auto}
+  .nz-bar div{flex-direction:row;justify-content:space-between;padding:12px 14px}
+  .nz-benefits{gap:14px}
+  .nz-benefits svg{display:none}
+  .nz-benefits li{font-size:14px}
+  .nz-segs{display:flex;overflow-x:auto;margin:24px -20px 0;padding:0 20px;gap:12px}
+  .nz-seg{flex:0 0 156px;min-height:170px;padding:18px}
+  .nz-quote{grid-template-columns:1fr;gap:24px}
+  .nz-plans{margin-top:16px}
+  .nz-plan{padding:22px}
+  .nz-price b{font-size:40px}
+  .nz-cta{border-radius:24px}
+  .nz-cta .nz-btn{width:100%}
+  .nz-sticky{display:flex;position:sticky;bottom:0;z-index:40;padding:12px 88px 18px 20px;background:rgba(255,255,255,.95);border-top:1px solid var(--nz-line);gap:10px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .nz-sticky .go{flex:1;min-height:52px}
 }
-a { color: inherit; text-decoration: none; }
-em { font-style: normal; font-weight: 600; color: var(--lime); }
-.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-.eyebrow {
-    font-family: var(--font-mono);
-    font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
-    color: var(--lime);
-    display: inline-flex; align-items: center; gap: 10px;
+@media (prefers-reduced-motion:reduce){.nz *{transition:none!important}}
+
+body{margin:0;background:#fff;-webkit-font-smoothing:antialiased}
+:root{--font-sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:#0062C4}
+.nz-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #E6EBF1;font-family:var(--font-sans)}
+.nz-nav .nz-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.nz-nav img{height:26px;width:auto;display:block}
+.nz-nav-links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.nz-nav-links a{color:#14171C;text-decoration:none}
+.nz-nav-links a[aria-current="page"]{color:#0062C4}
+.nz-nav .nz-btn{min-height:40px;padding:9px 16px;font-size:15px}
+.nz-hero{padding:72px 0 0}
+.nz-foot2{background:#F4F7FB;border-top:1px solid #E6EBF1;font-family:var(--font-sans);color:#4E5766;font-size:14px;padding:56px 0 32px}
+.nz-foot2 .cols{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.nz-foot2 .col{display:flex;flex-direction:column;gap:10px}
+.nz-foot2 .col b{color:#14171C}
+.nz-foot2 a{color:#4E5766;text-decoration:none}
+.nz-foot2 a:hover{color:#0062C4}
+.nz-foot2 .legal{font-size:12px;line-height:1.6;color:#5B6472;border-top:1px solid #DCE3EC;padding-top:20px;margin-top:32px}
+@media (max-width:860px){
+  .nz-nav .nz-wrap{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;row-gap:10px}
+  .nz-nav-links{order:3;width:100%;overflow-x:auto;gap:20px;font-size:14px;padding-bottom:2px}
+  .nz-nav-links a{white-space:nowrap}
+  .nz-hero{padding:40px 0 0}
 }
-
-h1, h2, h3 { font-family: var(--font-sans); font-weight: 600; letter-spacing: -0.03em; line-height: 1.06; }
-.section-h2 { font-size: clamp(28px, 4vw, 44px); margin: 16px 0 14px; }
-.section-lead { font-size: 18px; color: var(--gray-2); max-width: 620px; }
-
-/* NAV */
-nav {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(255,255,255,.72); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); transition: background-color .3s;
-    border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s;
-}
-nav.scrolled { border-bottom: 1px solid var(--gray-soft); box-shadow: 0 6px 24px rgba(10,10,10,.04); }
-.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; max-width: 1180px; margin: 0 auto; }
-.logo { display: inline-flex; align-items: center; transition: opacity .2s; }
-.logo:hover { opacity: .7; }
-.logo-mark { height: 24px; width: auto; display: block; }
-
-.nav-links { display: flex; align-items: center; gap: 28px; }
-.nav-links a.simple { font-size: 14.5px; font-weight: 500; color: var(--gray-2); transition: color .15s; }
-.nav-links a.simple:hover { color: var(--ink); }
-.nav-cta { background: var(--lime); color: #fff; padding: 11px 20px; border-radius: 100px; font-size: 14.5px; font-weight: 600; transition: transform .2s, background-color .2s; }
-.nav-cta:hover { transform: scale(1.02); background: var(--lime-deep); }
-.nav-toggle { display: none; width: 44px; height: 44px; flex-direction: column; justify-content: center; gap: 5px; background: transparent; border: 0; cursor: pointer; }
-.nav-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); border-radius: 2px; }
-
-/* HERO */
-.hero { padding: 80px 0 64px; position: relative; }
-.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
-.hero h1 { font-size: clamp(40px, 6vw, 68px); font-weight: 400; margin: 22px 0 22px; }
-.hero h1 .ital { font-style: normal; }
-.hero h1 .rust { color: var(--lime); font-style: normal; }
-.hero-sub { font-size: 19px; color: var(--gray-2); max-width: 540px; margin-bottom: 30px; }
-.hero-sub strong { color: var(--ink); font-weight: 600; }
-.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
-.btn-primary { background: var(--lime); color: #fff; padding: 16px 30px; border-radius: 100px; font-size: 16px; font-weight: 600; transition: transform .15s, background .15s; }
-.btn-primary:hover { transform: scale(1.02); background: var(--lime-deep); }
-.btn-ghost { font-size: 16px; font-weight: 600; color: var(--ink); display: inline-flex; align-items: center; gap: 7px; }
-.btn-ghost .arr { transition: transform .15s; }
-.btn-ghost:hover .arr { transform: translateX(4px); }
-
-.hero-card {
-    background: var(--ink); color: var(--paper); border-radius: 24px; padding: 30px;
-    box-shadow: 0 30px 60px rgba(10,10,10,.18); position: relative;
-}
-.hero-card .browser-bar { display: flex; gap: 6px; margin-bottom: 18px; }
-.hero-card .browser-bar span { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,.22); }
-.hero-card .yourbrand { font-family: var(--font-sans); font-weight: 700; font-size: 17px; opacity: .55; }
-.hero-card .yourbrand .blink { color: var(--accent-bright); }
-.hero-card .stack { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
-.hero-card .row { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 12px 14px; font-size: 13.5px; }
-.hero-card .row .ic { width: 30px; height: 30px; border-radius: 8px; background: var(--rust); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 15px; }
-.hero-card .row .ic.lime { background: var(--lime-deep); }
-.hero-card .row .muted { color: rgba(255,255,255,.5); margin-left: auto; font-family: var(--font-mono); font-size: 11px; }
-.hero-card .tag { position: absolute; top: -14px; right: 22px; background: var(--lime); color: #fff; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 100px; box-shadow: 0 8px 18px rgba(0,0,0,.12); }
-
-/* STATS BAR */
-.statsbar { background: var(--ink); color: var(--paper); }
-.statsbar-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
-.stat { padding: 34px 24px; text-align: center; border-right: 1px solid rgba(255,255,255,.08); }
-.stat:last-child { border-right: 0; }
-.stat .n { font-size: clamp(30px, 4vw, 44px); font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: var(--accent-bright); font-variant-numeric: tabular-nums; }
-.stat .l { font-size: 13px; color: rgba(255,255,255,.6); margin-top: 8px; line-height: 1.35; }
-
-/* SIMULATOR */
-.sim { padding: 84px 0; background: var(--paper-warm); }
-.sim-head { text-align: center; max-width: 640px; margin: 0 auto 44px; }
-.sim-head .section-lead { margin: 0 auto; }
-.sim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; }
-.sim-panel { background: var(--paper); border-radius: 22px; padding: 30px; }
-.sim-panel h3 { font-size: 22px; margin-bottom: 4px; }
-.sim-panel .sub { font-size: 14px; color: var(--gray-3); margin-bottom: 24px; }
-.sim-field { margin-bottom: 22px; }
-.sim-field .top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 9px; }
-.sim-field label { font-size: 14px; font-weight: 500; color: var(--gray-2); }
-.sim-field .val { font-family: var(--font-sans); font-size: 19px; font-weight: 600; color: var(--ink); }
-input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 5px; border-radius: 5px; background: var(--cream); outline: none; }
-input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); cursor: pointer; border: 3px solid var(--paper); box-shadow: 0 2px 8px rgba(0,0,0,.18); }
-input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--ink); cursor: pointer; border: 3px solid var(--paper); }
-.sim-toggle { display: flex; gap: 8px; }
-.sim-toggle button { flex: 1; border: 1px solid var(--gray-soft); background: transparent; border-radius: 12px; padding: 12px; font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--gray-2); cursor: pointer; transition: all .15s; }
-.sim-toggle button.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.sim-base { font-family: var(--font-mono); font-size: 11.5px; color: var(--gray-3); margin-top: 6px; line-height: 1.6; }
-
-.sim-result { background: var(--ink); color: var(--paper); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; }
-.sim-result .rlabel { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; color: rgba(255,255,255,.55); }
-.sim-result .rbig { font-size: clamp(40px, 6vw, 60px); font-weight: 600; letter-spacing: -0.035em; line-height: 1; color: var(--accent-bright); font-variant-numeric: tabular-nums; margin: 10px 0 4px; }
-.sim-result .rsub { font-size: 14px; color: rgba(255,255,255,.6); margin-bottom: 24px; }
-.sim-result .rline { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.1); font-size: 14.5px; }
-.sim-result .rline span:first-child { color: rgba(255,255,255,.7); }
-.sim-result .rline span:last-child { font-weight: 600; }
-.sim-result .rline.neg span:last-child { color: #ff9f0a; }
-.sim-result .rline.big { border-top: 1px solid rgba(255,255,255,.25); margin-top: 4px; }
-.sim-result .rline.big span { font-family: var(--font-sans); font-size: 18px; }
-.sim-note { background: var(--cream); border-radius: 14px; padding: 16px 18px; font-size: 13.5px; color: var(--gray-2); margin-top: 18px; line-height: 1.5; }
-.sim-note.warn { background: rgba(178,80,0,.08); color: var(--warn); }
-
-/* WHY / BENEFITS */
-.why { padding: 84px 0; }
-.why-head { max-width: 640px; margin-bottom: 46px; }
-.why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.why-card { background: var(--paper-warm); border-radius: 26px; padding: 28px; }
-.why-card .ic { width: 48px; height: 48px; border-radius: 12px; background: var(--ink); color: var(--accent-bright); display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 18px; }
-.why-card .num { font-family: var(--font-mono); font-size: 12px; color: var(--gray-3); font-variant-numeric: tabular-nums; }
-.why-card h3 { font-size: 21px; margin: 6px 0 10px; }
-.why-card p { font-size: 14.5px; color: var(--gray-2); }
-.why-card .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
-.why-card .chips span { font-size: 12px; font-weight: 600; background: var(--paper); border-radius: 100px; padding: 5px 11px; color: var(--gray-2); }
-
-/* MARGIN TABLE */
-.margin { padding: 84px 0; background: var(--ink); color: var(--paper); }
-.margin-head { max-width: 680px; margin-bottom: 40px; }
-.margin-head h2 { color: var(--paper); }
-.margin-head h2 .lime { color: var(--accent-bright); font-style: normal; }
-.margin-head .section-lead { color: rgba(255,255,255,.65); }
-.mtable { width: 100%; border-collapse: collapse; background: rgba(255,255,255,.03); border-radius: 16px; overflow: hidden; }
-.mtable th, .mtable td { padding: 16px 18px; text-align: left; font-size: 14.5px; border-bottom: 1px solid rgba(255,255,255,.08); }
-.mtable th { font-size: 13px; letter-spacing: -0.01em; color: rgba(255,255,255,.55); font-weight: 600; }
-.mtable td:first-child { font-weight: 600; }
-.mtable td.margin-cell { color: var(--accent-bright); font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.mtable tr:last-child td { border-bottom: 0; }
-.legend { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
-.legend div { font-size: 13px; color: rgba(255,255,255,.7); }
-.legend strong { color: var(--accent-bright); display: block; margin-bottom: 4px; font-weight: 600; }
-
-/* PLANS */
-.plans { padding: 84px 0; background: var(--paper-warm); }
-.plans-head { text-align: center; max-width: 600px; margin: 0 auto 46px; }
-.plans-head .section-lead { margin: 0 auto; }
-.plans-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 880px; margin: 0 auto; }
-.plan { background: var(--paper); border-radius: 26px; padding: 32px; position: relative; }
-.plan.feat { background: var(--paper); box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.08); }
-.plan .ribbon { position: absolute; top: -13px; left: 32px; background: var(--lime); color: #fff; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 100px; }
-.plan .pname { font-family: var(--font-sans); font-size: 24px; font-weight: 600; }
-.plan .ptag { font-size: 14px; color: var(--gray-3); margin: 4px 0 22px; }
-.plan ul { list-style: none; margin-bottom: 24px; }
-.plan ul li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--gray-soft); font-size: 14px; }
-.plan ul li span:first-child { color: var(--gray-2); }
-.plan ul li span:last-child { font-weight: 600; text-align: right; }
-.plan .price-box { background: var(--paper-warm); border-radius: 14px; padding: 18px; margin-bottom: 20px; }
-.plan.feat .price-box { background: var(--cream); }
-.plan .price-box .imp { font-family: var(--font-sans); font-size: 28px; font-weight: 600; }
-.plan .price-box .imp small { font-size: 14px; color: var(--gray-3); font-family: var(--font-sans); font-weight: 500; }
-.plan .price-box .rec { font-size: 13.5px; color: var(--gray-2); margin-top: 4px; }
-.plan .plan-cta { display: block; text-align: center; background: var(--lime); color: #fff; padding: 14px; border-radius: 100px; font-weight: 600; font-size: 15px; transition: background .15s; }
-.plan .plan-cta:hover { background: var(--lime-deep); }
-
-/* CTA / FORM */
-.contact { padding: 84px 0; }
-.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
-.contact h2 { font-size: clamp(30px, 4vw, 46px); }
-.contact .section-lead { margin: 16px 0 26px; }
-.contact-feats { display: flex; flex-direction: column; gap: 14px; }
-.contact-feats div { display: flex; align-items: center; gap: 11px; font-size: 15px; font-weight: 500; }
-.contact-feats .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--lime); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; flex-shrink: 0; }
-.form-card { background: var(--paper-warm); border-radius: 26px; padding: 32px; }
-.form-row { margin-bottom: 16px; }
-.form-row label { display: block; font-size: 13px; font-weight: 600; color: var(--gray-2); margin-bottom: 7px; }
-.form-row input { width: 100%; border: 1px solid var(--gray-soft); background: var(--paper); border-radius: 12px; padding: 13px 15px; font-family: var(--font-sans); font-size: 15px; color: var(--ink); }
-.form-row input:focus { outline: none; border-color: var(--lime); }
-.form-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.form-submit { width: 100%; background: var(--lime); color: #fff; border: 0; padding: 16px; border-radius: 100px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; transition: background .15s; margin-top: 6px; }
-.form-submit:hover { background: var(--lime-deep); }
-.form-fine { font-size: 12px; color: var(--gray-3); text-align: center; margin-top: 14px; line-height: 1.5; }
-
-/* FOOTER */
-footer { background: var(--ink); color: rgba(255,255,255,.6); padding: 56px 0 30px; }
-.foot-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; flex-wrap: wrap; padding-bottom: 30px; border-bottom: 1px solid rgba(255,255,255,.1); }
-.foot-logo { display: inline-flex; align-items: center; }
-.foot-logo img { height: 26px; width: auto; display: block; }
-.foot-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
-.foot-links a:hover { color: var(--accent-bright); }
-.foot-bottom { padding-top: 22px; font-size: 12.5px; line-height: 1.6; }
-.foot-bottom .disc { margin-top: 12px; color: rgba(255,255,255,.4); max-width: 760px; }
-
-@media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-    .sim-grid, .contact-grid { grid-template-columns: 1fr; gap: 24px; }
-    .why-grid { grid-template-columns: 1fr; }
-    .plans-grid { grid-template-columns: 1fr; }
-    .statsbar-inner { grid-template-columns: repeat(2, 1fr); }
-    .stat:nth-child(2) { border-right: 0; }
-    .stat:nth-child(1), .stat:nth-child(2) { border-bottom: 1px solid rgba(255,255,255,.08); }
-    .legend { grid-template-columns: 1fr; }
-    .nav-links { display: none; }
-    .nav-toggle { display: flex; }
-    .mtable th:nth-child(2), .mtable td:nth-child(2) { display: none; }
+.sg-hero{padding:72px 0 96px}
+.sg-hero .nz-hero-grid{align-items:center}
+.sg-vis{background:#fff;border-radius:24px;border:1px solid #E6EBF1;box-shadow:0 30px 60px -30px rgba(20,40,80,.25);padding:24px;display:flex;flex-direction:column;gap:12px}
+.sg-vis-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sg-vis-head small{display:block;font-size:13px;color:#5B6472}
+.sg-vis-head b{font-size:17px}
+.sg-tl{list-style:none;margin:0;padding:0}
+.sg-tl li{display:flex;gap:14px}
+.sg-tl .rail{display:flex;flex-direction:column;align-items:center}
+.sg-tl .dot{width:12px;height:12px;border-radius:50%;background:#0071E3;margin-top:18px;flex-shrink:0}
+.sg-tl .dot.next{background:#fff;border:2px solid #BFD8F6}
+.sg-tl .line{width:2px;flex:1;background:#BFD8F6}
+.sg-tl li:last-child .line{background:transparent}
+.sg-tl .card{flex:1;background:#F4F7FB;border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sg-tl .card b{display:block;font-size:14px}
+.sg-tl .card small{font-size:12px;color:#5B6472}
+.sg-pill{font-size:12px;font-weight:600;padding:5px 9px;border-radius:8px;white-space:nowrap;background:#E8F1FC;color:#0062C4}
+.sg-pill.wip{background:#F6D58C;color:#5A3D00}
+.sg-pill.next{background:#fff;color:#5B6472;border:1px solid #D5DDE7}
+.sg-banks{display:flex;flex-direction:column;gap:6px}
+.sg-banks div{background:#F4F7FB;border-radius:10px;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.sg-banks img{height:16px;width:auto}
+.sg-pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px;list-style:none;padding:0}
+.sg-pains li{background:#F4F7FB;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.sg-pains b{font-size:19px;line-height:1.25;letter-spacing:-0.01em}
+.sg-pains span{font-size:15px;color:#4E5766;line-height:1.5}
+.sg-journey{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));gap:10px;counter-reset:j}
+.sg-journey li{background:#fff;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;position:relative}
+.sg-journey li::after{content:"";position:absolute;right:-10px;top:42px;width:10px;height:2px;background:#BFD8F6}
+.sg-journey li:last-child::after{display:none}
+.sg-journey small{font-size:12px;font-weight:600;color:#0062C4}
+.sg-journey b{font-size:16px}
+.sg-journey span{font-size:13px;color:#4E5766;line-height:1.45}
+.sg-vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.sg-vs div{border-radius:20px;padding:26px}
+.sg-vs .a{background:#F4F7FB}
+.sg-vs .b{background:#E8F1FC}
+.sg-vs p{font-size:14px;font-weight:600;color:#5B6472;margin-bottom:14px}
+.sg-vs ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.4}
+.sg-vs .a li{color:#4E5766}
+.sg-vs .a li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#A3ACB9;margin:0 10px 2px 4px}
+.sg-vs .b li::before{content:"";display:inline-block;width:16px;height:16px;margin-right:8px;vertical-align:-3px;background:no-repeat center/16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230071E3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.sg-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.sg-tags li{font-size:15px;font-weight:600;background:#F4F7FB;border-radius:12px;padding:12px 16px}
+.sg-price{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border-radius:24px;padding:28px 32px;border:2px solid #0071E3}
+.sg-price b.v{font-size:40px;letter-spacing:-0.03em}
+@media (max-width:960px){.sg-journey{grid-template-columns:repeat(2,minmax(0,1fr))}.sg-journey li::after{display:none}.sg-pains{grid-template-columns:1fr}}
+@media (max-width:720px){
+  .sg-hero{padding:40px 0 48px}
+  .sg-vis{padding:16px}
+  .sg-vs{grid-template-columns:1fr}
+  .sg-journey{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+  .sg-journey li{padding:14px}
+  .sg-pains{margin-top:24px}
+  .sg-price{padding:22px}
+  .nz-sticky{padding-right:20px}
 }
 
-/* Navbar adaptativa: inverte sobre as cenas escuras (statsbar, margem, rodape).
-   Ver o script no fim do arquivo. */
-nav.on-dark { background: rgba(29,29,31,.72); }
-nav.on-dark.scrolled { border-bottom-color: var(--dark-hair); box-shadow: none; }
-nav.on-dark .logo-mark { filter: brightness(0) invert(1); }
-nav.on-dark .nav-links a.simple { color: #f5f5f7; }
-nav.on-dark .nav-links a.simple:hover { color: #fff; }
-nav.on-dark .nav-cta { background: var(--paper); color: var(--ink); }
-nav.on-dark .nav-toggle span { background: #f5f5f7; }
-
-/* cowork-mobile-hardening v1 */
-@media (max-width: 900px){
-  html,body{max-width:100%;overflow-x:hidden;}
-  img,svg,video,iframe,canvas,table{max-width:100%;height:auto;}
-  pre,code{white-space:pre-wrap;word-break:break-word;}
-}
-@media (max-width: 768px){
-  nav .inner{flex-wrap:wrap;height:auto;row-gap:10px;padding-top:10px;padding-bottom:10px;}
-  .grid,form,.plans-strip,[class*="grid"]{grid-template-columns:1fr !important;}
-  .hero{padding:60px 0 36px !important;}
-  section{padding:48px 0 !important;}
-  .otas{padding:32px 22px !important;}
-}
-@media (max-width: 480px){
-  .wrap{padding-left:18px !important;padding-right:18px !important;}
-  h1{font-size:clamp(28px,8.5vw,40px) !important;}
-  h2{font-size:clamp(22px,6.5vw,30px) !important;}
-  .card,.plan-mini{padding:22px !important;}
-}
+.of-cards{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));gap:16px}
+.of-cards li{background:#F4F7FB;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.nz-mist .of-cards li{background:#fff}
+.of-cards b{font-size:18px;line-height:1.25}
+.of-cards span{font-size:15px;color:#4E5766;line-height:1.5}
+.of-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
+.of-col{background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.of-col.hl{border:2px solid #0071E3}
+.of-col small{font-size:13px;font-weight:600;color:#0062C4}
+.of-col b{font-size:20px}
+.of-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:15px}
+.of-col li{display:flex;gap:9px;align-items:flex-start}
+.of-col li::before{content:"";width:16px;height:16px;flex-shrink:0;margin-top:2px;background:no-repeat center/16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230071E3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E")}
+.of-steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.of-steps li{background:#fff;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.nz-sec:not(.nz-mist) .of-steps li{background:#F4F7FB}
+.of-steps small{font-size:12px;font-weight:600;color:#0062C4}
+.of-steps b{font-size:17px}
+.of-steps span{font-size:14px;color:#4E5766;line-height:1.45}
+.of-kanban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.of-kanban div{display:flex;flex-direction:column;gap:6px}
+.of-kanban p{font-size:12px;font-weight:600;color:#4E5766;margin:0 0 2px}
+.of-kanban span{background:#F4F7FB;border-radius:10px;padding:9px;font-size:12px;color:#5B6472;line-height:1.35}
+.of-kanban b{display:block;color:#14171C;font-size:12.5px}
+.of-kanban img{height:12px;width:auto;margin-top:4px}
+.of-cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.of-cat div{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.of-cat b{font-size:16px}
+.of-cat ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.of-cat li{font-size:14px;font-weight:600;background:#F4F7FB;border-radius:10px;padding:8px 12px}
+.of-code{background:#F4F7FB;border:1px solid #E6EBF1;border-radius:16px;padding:20px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#14171C;overflow-x:auto;white-space:pre;margin:0}
+.of-sim{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.of-sim .box{background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:18px}
+.of-sim label{display:flex;justify-content:space-between;font-size:15px;font-weight:600}
+.of-sim input[type=range]{width:100%;accent-color:#0071E3}
+.of-sim .res{background:#E8F1FC}
+.of-sim .big{font-size:44px;font-weight:700;letter-spacing:-0.03em}
+.of-sim dl{display:grid;grid-template-columns:1fr auto;gap:8px 16px;margin:0;font-size:15px}
+.of-sim dt{color:#4E5766}.of-sim dd{margin:0;font-weight:600;text-align:right}
+.of-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px;max-width:920px}
+.of-form{background:#fff;border-radius:20px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.of-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#33415A}
+.of-form{min-width:0}.of-form input{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:15px;padding:12px 14px;border:1px solid #D5DDE7;border-radius:12px;min-height:44px}
+.of-form .full{grid-column:1/-1}
+.wl-mock{background:#fff;border-radius:24px;border:1px solid #E6EBF1;box-shadow:0 30px 60px -30px rgba(20,40,80,.25);overflow:hidden}
+.wl-bar{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #EEF2F6}
+.wl-logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#7C3AED,#C026D3);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.wl-body{padding:18px;display:flex;flex-direction:column;gap:10px}
+.wl-row{background:#F4F7FB;border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:10px}
+.wl-row small{display:block;font-size:12px;color:#5B6472}
+@media (max-width:960px){.of-cards,.of-cols,.of-cat{grid-template-columns:1fr 1fr}.of-steps{grid-template-columns:1fr 1fr}.of-sim{grid-template-columns:1fr}}
+@media (max-width:720px){.of-cards,.of-cols,.of-cat,.of-plans,.of-form{grid-template-columns:1fr}.of-cards,.of-cols{margin-top:24px}.of-kanban{grid-template-columns:repeat(2,minmax(0,1fr))}.of-sim .big{font-size:36px}.of-col{padding:20px}}
 </style>
 <!-- czk:tracking -->
 <script>
@@ -374,375 +473,58 @@ nav.on-dark .nav-toggle span { background: #f5f5f7; }
     })(window, document, "clarity", "script", "x9164w0d5g");
 </script>
 </head>
-<body id="top">
-<nav id="nav">
-<div class="nav-inner">
-<a aria-label="Credituz" class="logo" href="./index.html"><img alt="Credituz" class="logo-mark" height="26" src="/assets/logo-credituz.png" width="112"/></a>
-<div class="nav-links">
-<a class="simple" href="#simulador">Simulator</a>
-<a class="simple" href="#vantagens">Advantages</a>
-<a class="simple" href="#margem">Margin</a>
-<a class="simple" href="#planos">Plans</a>
-<a class="nav-cta" href="#contato">I want to become a partner</a>
+<body>
+<nav aria-label="Home" class="nz-nav"><div class="nz-wrap">
+<a aria-label="Credituz, Home Page" href="/"><img alt="Credituz" height="26" src="/assets/logo-credituz.png" width="112"/></a>
+<div class="nz-nav-links"><a href="/pages/credituz-os.html">Credituz OS</a><a href="/pages/setor-imobiliario.html">Real Estate Sector</a><a href="/#pricing">Prices</a><a href="/pages/blog.html">Contents</a></div>
+<a class="nz-btn nz-btn--pri" data-track="cta_nav" href="https://dashboard.usecredituz.com/auth/login?screen_hint=signup&amp;ref=white-label" rel="noopener" target="_blank">Get Started</a>
+</div></nav>
+<main class="nz"><header class="nz-hero sg-hero"><div class="nz-wrap nz-hero-grid">
+<div class="nz-hero-copy"><p class="nz-kicker">White Label for Partners</p><h1>A credit and collections platform branded with your company's name.</h1><p class="nz-hero-sub">CRM, multi-bank simulation, contracts, and billing rules—all under your domain and at your price. Credituz handles the technology and origination.</p><div class="nz-row"><a class="nz-btn nz-btn--pri" data-track="cta_wl_hero" href="#parceria">I want my platform</a><a class="nz-btn nz-btn--sec" href="#simulador">Simulate my revenue</a></div></div>
+<figure aria-label="Example of the Credituz platform featuring a partner's branding" class="sg-vis" style="margin:0"><div class="sg-vis-head"><div><small>Your brand</small><b>Partner Platform</b></div><small style="font-size:12px;color:#5B6472">Illustrative example</small></div><div class="wl-mock" style="box-shadow:none;border:0"><div class="wl-bar"><span aria-hidden="true" class="wl-logo">S</span><b style="font-size:15px">SuaImobTech</b><small style="margin-left:auto;font-size:12px;color:#5B6472">suamarca.com.br</small></div><div class="wl-body"><div class="wl-row"><span><b>Mariana Costa</b><small>Credit simulations at various banks</small></span><span class="sg-pill">Mock Test</span></div><div class="wl-row"><span><b>Contract for Unit 803</b><small>Generated and sent for signature</small></span><span class="sg-pill">Sent</span></div><div class="wl-row"><span><b>Billing Schedule</b><small>December payment made via Pix</small></span><span class="sg-pill">Paid</span></div></div></div></figure>
+</div></header><section class="nz-sec nz-mist" id="simulador"><div class="nz-wrap"><h2 class="nz-h2">How much can you make by reselling?</h2><p class="nz-lead">With White Label Premium, choose how many clients you'll serve and how much you'll charge.</p>
+<div class="of-sim">
+<div class="box">
+<label for="wlClients">Customers You'll Be Serving <span id="vClients">15</span></label>
+<input id="wlClients" max="100" min="1" type="range" value="15"/>
+<label for="wlPrice">Monthly fee per customer <span id="vPrice">R$ 897</span></label>
+<input id="wlPrice" max="2997" min="297" step="50" type="range" value="897"/>
+<p class="nz-note" style="font-size:13px">Base licensing fee: R$ 149 per customer/month on the Credituz OS plan. The final amount is specified in the partnership agreement.</p>
 </div>
-<button aria-label="Menu" class="nav-toggle" onclick="document.querySelector('.nav-links').style.display='flex'"><span></span><span></span><span></span></button>
+<div aria-live="polite" class="box res">
+<p style="font-size:14px;color:#33415A">Estimated monthly profit</p>
+<p class="big" id="rProfit">R$ 11,220</p>
+<dl><dt>Monthly Revenue</dt><dd id="rRevenue">R$ 13,455</dd><dt>Licensing</dt><dd id="rCost">R$ 2,235</dd><dt>Profit for the past 12 months</dt><dd id="rYear">R$ 134,640</dd></dl>
+<p class="nz-note" style="font-size:13px">The bank fee is handled by Credituz and is not included in this calculation.</p>
 </div>
-</nav>
-<!-- HERO -->
-<header class="hero">
-<div class="wrap hero-grid">
-<div>
-<span class="eyebrow">White Label for Partners</span>
-<h1>The platform with the <span class="rust">its visual identity</span>.</h1>
-<p class="hero-sub">Offer your customers a CRM, multi-bank credit simulation, digital contracts, and a billing schedule with the <strong>your brand, your domain, and your pricing</strong>. You manage the customer relationship and keep the recurring revenue; Credituz handles the technology and credit origination.</p>
-<div class="hero-ctas">
-<a class="btn-primary" href="#contato">I want my platform</a>
-<a class="btn-ghost" href="#simulador">Simulate my revenue <span class="arr">→</span></a>
-</div>
-</div>
-<div class="hero-card">
-<span class="tag">Your brand</span>
-<div class="browser-bar"><span></span><span></span><span></span></div>
-<div class="yourbrand">SuaImobTech<span class="blink">.com.br</span></div>
-<div class="stack">
-<div class="row"><div class="ic">M</div> The collection agency recovered 3 installments <span class="muted">now</span></div>
-<div class="row"><div class="ic lime" style="color:var(--ink)">C</div> Loan Simulation at 8 Banks <span class="muted">28 seconds</span></div>
-<div class="row"><div class="ic">A</div> Contract generated and sent <span class="muted">1 min</span></div>
-</div>
-</div>
-</div>
-</header>
-<!-- STATS -->
-<section class="statsbar">
-<div class="statsbar-inner">
-<div class="stat"><div class="n">+40</div><div class="l">developers and real estate companies on the platform</div></div>
-<div class="stat"><div class="n">10</div><div class="l">Banks and fintechs integrated for credit</div></div>
-<div class="stat"><div class="n">99,9%</div><div class="l">SLA uptime for the Service plan</div></div>
-<div class="stat"><div class="n">5 min</div><div class="l">to launch the platform under your brand</div></div>
-</div>
-</section>
-<!-- SIMULATOR -->
-<section class="sim" id="simulador">
-<div class="wrap">
-<div class="sim-head">
-<span class="eyebrow">Invoicing Simulator · Reseller Template (Premium)</span>
-<h2 class="section-h2">How much can you earn by reselling your own platform?</h2>
-<p class="section-lead">In the Premium White Label plan, set the number of customers you want to serve and the price at which you’ll sell. View your recurring revenue projection in real time.</p>
-</div>
-<div class="sim-grid">
-<div class="sim-panel">
-<h3>Set up your simulation</h3>
-<p class="sub">Adjust the values and see the potential of your new revenue stream</p>
-<div class="sim-field">
-<div class="top"><label>Number of customers you will serve</label><span class="val" id="vClients">15</span></div>
-<input id="clients" max="200" min="1" step="1" type="range" value="15"/>
-</div>
-<div class="sim-field">
-<div class="top"><label>Monthly fee you will charge (R$/customer)</label><span class="val" id="vPrice">R$ 897</span></div>
-<input id="price" max="3000" min="297" step="10" type="range" value="897"/>
-</div>
-<div class="sim-field">
-<div class="top"><label>Licensing Plan Credituz</label><span class="val" id="vTier">Credituz</span></div>
-<div class="sim-toggle" id="tier">
-<button class="active" data-cost="149" data-tier="credituz">Credituz</button>
-<button data-cost="649" data-tier="enterprise">Service</button>
-</div>
-</div>
-<p class="sim-base">Licensing structure (cost per customer, reference prices): Credituz plan R$ 149 · Service starting at R$ 649 per customer/month. Adjustments will be made according to your partnership agreement.</p>
-</div>
-<div class="sim-result">
-<div class="rlabel">Recurring Monthly Income</div>
-<div class="rbig" id="rRevenue">R$ 13,455</div>
-<div class="rsub">every month, in addition to what your business is already bringing in today</div>
-<div class="rline"><span>Customers on your platform</span><span id="rClients">15 customers</span></div>
-<div class="rline"><span>Monthly fee charged per customer</span><span id="rPrice">R$ 897</span></div>
-<div class="rline neg"><span>Licensing cost per customer</span><span id="rCostUnit">– R$ 299</span></div>
-<div class="rline neg"><span>Total licensing cost</span><span id="rCostTotal">– R$ 4,485</span></div>
-<div class="rline big"><span>Estimated monthly profit</span><span id="rProfit">R$ 8,970</span></div>
-<div class="rline"><span>Profit for the past 12 months</span><span id="rYear">R$ 107,640</span></div>
-<div class="rline"><span>Profit in 3 years</span><span id="r3y">R$ 322,920</span></div>
-<div class="sim-note" id="simWarn">Loan origination takes place on the platform and enhances your offering to customers. The bank fee is handled by Credituz and is not included in this calculation.</div>
-<div class="sim-note">These fees are recurring and are in addition to what you already earn from services, setup, and consulting, which can be billed separately for each client.</div>
-</div>
-</div>
-</div>
-</section>
-<!-- WHY -->
-<section class="why" id="vantagens">
-<div class="wrap">
-<div class="why-head">
-<span class="eyebrow">Why Have Your Own Platform?</span>
-<h2 class="section-h2">What changes when you're the platform</h2>
-<p class="section-lead">In addition to recurring revenue, white label transforms your market position and the quality of the results you deliver.</p>
-</div>
-<div class="why-grid">
-<div class="why-card">
-<div class="ic"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></div>
-<div class="num">01</div>
-<h3>One platform, not five tools</h3>
-<p>Your client no longer has to split their budget between CRM, the WhatsApp call center, the credit simulator, and digital signatures. It’s all in one system, and the monthly fee goes to you.</p>
-<div class="chips"><span>CRM</span><span>WhatsApp</span><span>Credit</span><span>Contracts</span></div>
-</div>
-<div class="why-card">
-<div class="ic"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M3 21h18"></path><path d="M3 10h18"></path><path d="M5 6l7-3 7 3"></path><path d="M4 10v11"></path><path d="M20 10v11"></path><path d="M8 14v3"></path><path d="M12 14v3"></path><path d="M16 14v3"></path></svg></div>
-<div class="num">02</div>
-<h3>In-app purchases that enhance your offering</h3>
-<p>The multi-bank simulation runs under your brand, supported by Credituz’s correspondent banking relationships with BACEN. Your customer gets the best rate without you having to set up a regulatory framework. The bank commission is handled by Credituz; your revenue comes from the recurring monthly fee.</p>
-<p><strong>Included lines:</strong> real estate financing, construction loans, home equity loans, and auto equity loans. Consortium loans, awarded letters of credit, personal loans, and working capital are not part of the standard offering; the sales team evaluates these on a case-by-case basis.</p>
-<div class="chips"><span>10 banks</span><span>Correspondent BACEN</span><span>Real Estate Financing</span><span>Home equity</span></div>
-</div>
-<div class="why-card">
-<div class="ic"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><rect height="12" rx="3" width="16" x="4" y="7"></rect><path d="M12 7V3"></path><circle cx="12" cy="3" r="1"></circle><path d="M2 12v3"></path><path d="M22 12v3"></path><circle cx="9" cy="13" r="1.2"></circle><circle cx="15" cy="13" r="1.2"></circle></svg></div>
-<div class="num">03</div>
-<h3>AI as an exclusive service for you</h3>
-<p>Set up and sell AI agents (credit, contracts, after-sales, collections) tailored to each customer’s needs. High margins, easy to scale, and 100% operated by your team.</p>
-<div class="chips"><span>Credit</span><span>Collections</span><span>Analytics</span></div>
-</div>
-</div>
-</div>
-</section>
-<!-- MARGIN TABLE -->
-<section class="margin" id="margem">
-<div class="wrap">
-<div class="margin-head">
-<span class="eyebrow" style="color:var(--lime)">Resale Margin · Premium</span>
-<h2 class="section-h2">You can resell it for whatever price you want. <span class="lime">It's up to you.</span></h2>
-<p class="section-lead">In White Label Premium, see how much Credituz charges for licensing per plan and the margin if you resell at list price. The licensing fees below are for reference only and are specified in the partnership agreement.</p>
-</div>
-<table class="mtable">
-<thead>
-<tr><th>Plan</th><th>List price Credituz</th><th>Its cost (licensing)</th><th>Your margin</th></tr>
-</thead>
-<tbody>
-<tr><td>Credituz</td><td>R$ 297/month with an annual contract or R$ 347/month with a monthly contract</td><td>R$ 149/month</td><td class="margin-cell">99%</td></tr>
-<tr><td>Service</td><td>custom-made</td><td>under contract</td><td class="margin-cell">negotiable</td></tr>
-</tbody>
-</table>
-<div class="legend">
-<div><strong>List price Credituz</strong>The amount that Credituz charges end customers for each plan. You can charge more.</div>
-<div><strong>Your licensing cost</strong>The amount you pay to Credituz to make the plan available to your customer.</div>
-<div><strong>Your margin</strong>How much do you make if you resell it at the list price, and that amount increases if you charge more.</div>
-</div>
-</div>
-</section>
-<!-- PLANS -->
-<section class="plans" id="planos">
-<div class="wrap">
-<div class="plans-head">
-<span class="eyebrow">Partnership Models</span>
-<h2 class="section-h2">Choose how to start selling</h2>
-<p class="section-lead">Two options: use the platform under your own brand for your own business, or resell it to your customers.</p>
-</div>
-<div class="plans-grid">
-<div class="plan">
-<div class="pname">Essential White Label</div>
-<div class="ptag">Your platform, branded with your logo, to use in your own operation</div>
-<ul>
-<li><span>Who is it for?</span><span>Your real estate agency or developer</span></li>
-<li><span>Brand and logo</span><span>Your brand</span></li>
-<li><span>Domain</span><span>suamarca.credituz.app</span></li>
-<li><span>Connection WhatsApp</span><span>Official API</span></li>
-<li><span>AI Agents</span><span>Included</span></li>
-<li><span>On-board credit</span><span>Included</span></li>
-<li><span>Resale to third parties</span><span>Not included</span></li>
-</ul>
-<div class="price-box">
-<div class="imp">R$ 4,900 <small>one-time setup</small></div>
-<div class="rec">+ monthly platform license fee</div>
-</div>
-<a class="plan-cta" href="#contato">I Want the Essentials</a>
-</div>
-<div class="plan feat">
-<div class="ribbon">Recommended</div>
-<div class="pname">Premium White Label</div>
-<div class="ptag">Resale with 100% of your brand and your own domain included</div>
-<ul>
-<li><span>Who is it for?</span><span>Reseller Partner</span></li>
-<li><span>Brand and logo</span><span>100% Your Brand</span></li>
-<li><span>Domain</span><span>suamarca.com.br included</span></li>
-<li><span>Connection WhatsApp</span><span>Official API</span></li>
-<li><span>AI Agents</span><span>Included</span></li>
-<li><span>On-board credit</span><span>Included</span></li>
-<li><span>Resale to third parties</span><span>Released</span></li>
-</ul>
-<div class="price-box">
-<div class="imp">R$ 7,900 <small>one-time setup</small></div>
-<div class="rec">+ monthly licensing fee per resold customer</div>
-</div>
-<a class="plan-cta" href="#contato">I want the Premium plan</a>
-</div>
-</div>
-</div>
-</section>
-<!-- CONTACT -->
-<section class="contact" id="contato">
-<div class="wrap contact-grid">
-<div>
-<span class="eyebrow">Ready to climb?</span>
-<h2>Your new source of <em>recurring revenue</em></h2>
-<p class="section-lead">Fill out the form, and a specialist from Credituz will contact you to present the white-label resale model and per-customer licensing options.</p>
-<div class="contact-feats">
-<div><span class="dot">✓</span> A Platform With Your Brand in 5 Minutes</div>
-<div><span class="dot">✓</span> Onboard credit operated by Credituz (correspondent BACEN)</div>
-<div><span class="dot">✓</span> Dedicated support and onboarding</div>
-</div>
-</div>
-<div class="form-card">
-<div class="form-row"><label>Full name</label><input id="fName" placeholder="Your name" type="text"/></div>
-<div class="form-grid2">
-<div class="form-row"><label>WhatsApp</label><input id="fPhone" placeholder="(11) 90000-0000" type="tel"/></div>
-<div class="form-row"><label>Email</label><input id="fEmail" placeholder="voce@empresa.com" type="email"/></div>
-</div>
-<div class="form-grid2">
-<div class="form-row"><label>Your Business Name</label><input id="fCompany" placeholder="Your company" type="text"/></div>
-<div class="form-row"><label>Position</label><input id="fRole" placeholder="Your position" type="text"/></div>
-</div>
-<button class="form-submit" onclick="sendPartner()">I want to become a white-label partner →</button>
-<p class="form-fine">After you submit the form, our team will contact you via WhatsApp. Your information is protected by the LGPD and will never be shared.</p>
-</div>
-</div>
-</section>
-<!-- FOOTER -->
-<footer>
-<div class="wrap">
-<div class="foot-top">
-<a aria-label="Credituz" class="foot-logo" href="./index.html"><img alt="Credituz" height="26" src="/assets/logo-credituz-branco.png" width="140"/></a>
-<div class="foot-links">
-<a href="./index.html">Platform</a>
-<a href="./index.html#pricing">Plans</a>
-<a href="./white-label.html">White Label</a>
-<a href="./pages/incorporadoras.html">Real Estate Developers</a>
-<a href="./pages/imobiliarias.html">Real Estate Agencies</a>
-<a href="./pages/seja-parceiro.html">Become a Partner</a>
-</div>
-</div>
-<div class="foot-bottom">
-            © 2026 Credituz Tecnologia Ltda · CNPJ 51.934.531/0001-92. All rights reserved.
-            <div class="disc">Credituz does not engage in any activities exclusive to financial institutions, such as financing and/or loans. These transactions are carried out through partners authorized by BACEN, pursuant to Resolution No. 4,935, dated July 29, 2021. Licensing fees and margins displayed on this page are for reference purposes only and are defined in the partnership agreement.</div>
-</div>
-</div>
-</footer>
-<script>
-// Nav scroll shadow
-window.addEventListener('scroll', () => {
-    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
-});
-
-// ===== SIMULADOR =====
-(function () {
-    const fmt = (n) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
-    const clientsEl = document.getElementById('clients');
-    const priceEl = document.getElementById('price');
-    const tierGroup = document.getElementById('tier');
-    let cost = 149;
-
-    function compute() {
-        const clients = +clientsEl.value;
-        const price = +priceEl.value;
-        document.getElementById('vClients').textContent = clients;
-        document.getElementById('vPrice').textContent = fmt(price);
-        const revenue = clients * price;
-        const costTotal = clients * cost;
-        const profit = revenue - costTotal;
-        document.getElementById('rRevenue').textContent = fmt(revenue);
-        document.getElementById('rClients').textContent = clients + (clients === 1 ? ' cliente' : ' clientes');
-        document.getElementById('rPrice').textContent = fmt(price);
-        document.getElementById('rCostUnit').textContent = '– ' + fmt(cost);
-        document.getElementById('rCostTotal').textContent = '– ' + fmt(costTotal);
-        document.getElementById('rProfit').textContent = fmt(profit);
-        document.getElementById('rYear').textContent = fmt(profit * 12);
-        document.getElementById('r3y').textContent = fmt(profit * 36);
-        const warn = document.getElementById('simWarn');
-        if (price <= cost) {
-            warn.classList.add('warn');
-            warn.textContent = 'Atenção: o preço que você vai cobrar está igual ou abaixo do seu custo de licenciamento. Ajuste para cima para garantir margem.';
-        } else {
-            warn.classList.remove('warn');
-            warn.textContent = 'A originação de crédito roda na plataforma e enriquece a sua oferta ao cliente. A comissão bancária é operada pela Credituz e não está incluída neste cálculo.';
-        }
-    }
-    clientsEl.addEventListener('input', compute);
-    priceEl.addEventListener('input', compute);
-    tierGroup.querySelectorAll('button').forEach(btn => {
-        btn.addEventListener('click', () => {
-            tierGroup.querySelectorAll('button').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            cost = +btn.dataset.cost;
-            const names = { credituz: 'Credituz', enterprise: 'Service' };
-            document.getElementById('vTier').textContent = names[btn.dataset.tier];
-            compute();
-        });
-    });
-    compute();
+</div></div></section><section class="nz-sec"><div class="nz-wrap"><h2 class="nz-h2">What changes when you are the platform.</h2><ul class="of-cards" style="--c:3"><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v5H3zM14 15h7v5h-7z"></path></svg></span><b>One platform, not five tools</b><span>CRM, WhatsApp, credit simulator, and subscription—all in one system—with the monthly payment going to you.</span></li><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M3 21h18M4 10h16M12 3l9 7H3zM6 10v8M10 10v8M14 10v8M18 10v8"></path></svg></span><b>On-board credit</b><span>A multi-bank simulation under your brand, supported by Credituz as a banking correspondent.</span></li><li><span aria-hidden="true" class="nz-ic"><svg viewbox="0 0 24 24"><path d="M4 4h16v16H4zM9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path></svg></span><b>Custom-branded AI agents</b><span>Credit, contracts, after-sales service, and collections tailored to each customer.</span></li></ul></div></section><section class="nz-sec nz-mist" id="planos"><div class="nz-wrap"><h2 class="nz-h2">Choose how to get started.</h2><div class="of-plans">
+<div class="nz-plan"><div class="nz-plan-name"><b>Essential White Label</b><small>Your brand in your own operation</small></div><p class="nz-price"><b>R$ 4,900</b><span> one-time setup</span></p><ul><li>Domain suamarca.credituz.app</li><li>WhatsApp Official API</li><li>AI Agents and Embedded Credit</li><li>Resale to third parties not included</li></ul><p style="font-size:13px;color:#5B6472">+ monthly platform license fee</p><a class="nz-btn nz-btn--sec" data-track="cta_wl_essencial" href="#parceria">I Want the Essentials</a></div>
+<div class="nz-plan nz-plan--main"><div class="nz-plan-name"><b>Premium White Label</b><small>Resale with 100% of your brand</small></div><p class="nz-price"><b>R$ 7,900</b><span> one-time setup</span></p><ul><li>Custom domain included</li><li>WhatsApp Official API</li><li>AI Agents and Embedded Credit</li><li>Resale to third parties permitted</li></ul><p style="font-size:13px;color:#5B6472">+ monthly licensing fee per resold customer</p><a class="nz-btn nz-btn--pri" data-track="cta_wl_premium" href="#parceria">I want the Premium plan</a></div>
+</div></div></section><section class="nz-sec"><div class="nz-wrap"><h2 class="nz-h2">Frequently Asked Questions</h2><div class="nz-faq"><details><summary>What is Credituz's White Label?</summary><p>It is the Credituz platform (CRM, multi-bank credit simulation, contracts, and collection guidelines) featuring the partner’s brand, domain, and pricing. The technology and credit origination are managed by Credituz.</p></details><details><summary>Which lines of credit are included?</summary><p>Real estate financing, construction loans, home equity loans, and auto equity loans. Consortium loans, approved loan offers, personal loans, and working capital are not part of the standard offering; the sales team evaluates these on a case-by-case basis.</p></details><details><summary>Who gets the bank fee?</summary><p>The banking commission is handled by Credituz, acting as a correspondent. The partner's earnings come from the monthly fee it charges its own customers.</p></details><details><summary>What is the difference between Essential and Premium?</summary><p>The Essential plan is designed for you to use the platform under your own brand within your own business. The Premium plan allows you to resell the platform to third parties, with your own domain included and licensing per resold customer.</p></details></div></div></section><section class="nz-sec" id="parceria"><div class="nz-wrap"><div class="nz-cta"><div style="display:flex;flex-direction:column;gap:14px"><h2>Your new source of recurring revenue.</h2><p>Fill out the form, and a specialist will contact you at WhatsApp to present the partnership model.</p></div><form class="of-form" id="wlForm"><label>Full name<input autocomplete="name" id="fName" required="" type="text"/></label><label>WhatsApp<input autocomplete="tel" id="fPhone" required="" type="tel"/></label><label>Email<input autocomplete="email" id="fEmail" type="email"/></label><label>Your Business Name<input autocomplete="organization" id="fCompany" type="text"/></label><label class="full">Position<input autocomplete="organization-title" id="fRole" type="text"/></label><button class="nz-btn nz-btn--pri full" data-track="cta_wl_form" style="border:0;cursor:pointer;font:inherit;font-weight:600" type="submit">I want to become a White Label partner</button><p class="full" style="font-size:12px;color:#5B6472">When you submit the form, we open WhatsApp with your information. Your information is processed in accordance with the LGPD.</p></form></div></div></section><script>
+(function(){
+  var c=document.getElementById('wlClients'),p=document.getElementById('wlPrice'),COST=149;
+  function f(n){return 'R$ '+Math.round(n).toLocaleString('pt-BR');}
+  function calc(){var n=+c.value,v=+p.value,rev=n*v,cost=n*COST,pr=rev-cost;
+    document.getElementById('vClients').textContent=n;document.getElementById('vPrice').textContent=f(v);
+    document.getElementById('rRevenue').textContent=f(rev);document.getElementById('rCost').textContent=f(cost);
+    document.getElementById('rProfit').textContent=f(pr);document.getElementById('rYear').textContent=f(pr*12);}
+  c.addEventListener('input',calc);p.addEventListener('input',calc);calc();
+  document.getElementById('wlForm').addEventListener('submit',function(e){e.preventDefault();
+    var g=function(id){return (document.getElementById(id).value||'').trim();};
+    var msg='Olá! Quero ser parceiro White Label da Credituz.\n\nNome: '+g('fName')+'\nWhatsApp: '+g('fPhone')+'\nE-mail: '+g('fEmail')+'\nNegócio: '+g('fCompany')+'\nCargo: '+g('fRole');
+    window.open('https://wa.me/5511936209409?text='+encodeURIComponent(msg),'_blank','noopener');});
 })();
-
-function sendPartner() {
-    const name = (document.getElementById('fName').value || '').trim();
-    const phone = (document.getElementById('fPhone').value || '').trim();
-    const email = (document.getElementById('fEmail').value || '').trim();
-    const company = (document.getElementById('fCompany').value || '').trim();
-    const role = (document.getElementById('fRole').value || '').trim();
-    const msg = `Olá! Quero ser parceiro White Label da Credituz.%0A%0ANome: ${name}%0AWhatsApp: ${phone}%0AE-mail: ${email}%0ANegócio: ${company}%0ACargo: ${role}`;
-    window.open('https://wa.me/5511936209409?text=' + msg, '_blank', 'noopener');
-}
-</script>
-<!-- Navbar adaptativa: inverte a nav quando a faixa dela esta sobre uma secao
-     escura, como em correspondente.credituz.ai. A deteccao le a luminancia do
-     fundo computado de cada secao, entao secao escura nova nao precisa ser
-     marcada; para forcar, use data-nav-dark no elemento. -->
-<script>
-(function () {
-    var nav = document.getElementById('nav') || document.querySelector('nav');
-    if (!nav) return;
-    var escuras = [];
-    var pendente = false;
-
-    function luminancia(cor) {
-        var m = cor && cor.match(/[\d.]+/g);
-        if (!m || m.length < 3) return 1;
-        if (m.length > 3 && parseFloat(m[3]) < 0.5) return 1; /* transparente conta como claro */
-        return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
-    }
-
-    function mapear() {
-        escuras = [];
-        var alvos = document.querySelectorAll('section, footer, header, [data-nav-dark]');
-        for (var i = 0; i < alvos.length; i++) {
-            var el = alvos[i];
-            if (el.hasAttribute('data-nav-dark') || luminancia(getComputedStyle(el).backgroundColor) < 0.5) {
-                escuras.push(el);
-            }
-        }
-        atualizar();
-    }
-
-    function atualizar() {
-        pendente = false;
-        var linha = nav.offsetHeight * 0.6;
-        var escuro = false;
-        for (var i = 0; i < escuras.length; i++) {
-            var r = escuras[i].getBoundingClientRect();
-            if (r.top <= linha && r.bottom >= linha) { escuro = true; break; }
-        }
-        nav.classList.toggle('on-dark', escuro);
-    }
-
-    function agendar() {
-        if (pendente) return;
-        pendente = true;
-        requestAnimationFrame(atualizar);
-    }
-
-    window.addEventListener('scroll', agendar, { passive: true });
-    window.addEventListener('resize', mapear);
-    window.addEventListener('load', mapear);
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', mapear);
-    } else {
-        mapear();
-    }
-})();
-</script>
+</script></main>
+<footer class="nz-foot2"><div class="nz-wrap">
+<div class="cols">
+<div class="col" style="max-width:280px"><img alt="Credituz" height="26" src="/assets/logo-credituz.png" style="height:24px;width:auto;align-self:flex-start" width="112"/><span>You sell the property. Credituz handles the financing and collections.</span></div>
+<div class="col"><b>Solutions</b><a href="/pages/credituz-os.html">Credituz OS</a><a href="/pages/corban-ai.html">Multi-bank credit</a><a href="/pages/credituz-score.html">Credituz Score</a><a href="/pages/enterprise.html">Service</a></div>
+<div class="col"><b>Real Estate Sector</b><a href="/pages/incorporadoras.html">Real Estate Developers</a><a href="/lp/loteadoras/">Land developers</a><a href="/pages/construtoras.html">Construction Companies</a><a href="/pages/imobiliarias.html">Real Estate Agencies</a><a href="/pages/corban-ai.html">Credit correspondents</a></div>
+<div class="col"><b>Company</b><a href="/pages/blog.html">Blog</a><a href="/pages/integracoes.html">Integrations</a><a href="https://wa.me/5511936209409" rel="noopener" target="_blank">Contact</a><a href="/home.md">Agent Version</a></div>
+<div class="col"><b>Cool</b><a href="/pages/termos.html">Terms of Use</a><a href="/pages/privacidade.html">Privacy</a><a href="/pages/dpo.html">DPO and LGPD</a></div>
+</div>
+<p class="legal">© 2026 Credituz Tecnologia Ltda. CNPJ 51.934.531/0001-92. Av. Brigadeiro Faria Lima, 1811, Suite 115, Jardim Paulistano, São Paulo, SP. Credituz does not engage in activities exclusive to financial institutions; credit and financing transactions are conducted by partners authorized by the Central Bank.</p>
+</div></footer>
 <!-- czk:cookies -->
 <style id="czk-css">
 .czk-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:460px;z-index:300;background:#fff;color:#14171C;border:1px solid #E6EBF1;border-radius:18px;padding:20px;box-shadow:0 24px 60px -24px rgba(20,40,80,.35);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transform:translateY(140%);transition:transform .35s ease}
