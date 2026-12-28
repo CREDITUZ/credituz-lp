@@ -30,8 +30,10 @@ DEEPL_URL = os.environ.get("DEEPL_API_URL", "https://api-free.deepl.com/v2/trans
 DEEPL_KEY = os.environ.get("DEEPL_API_KEY")
 
 # Paginas de marketing: (origem PT, destino EN). Juridicas ficam de fora.
+# A home tambem: en/index.html sai do export da LP (docs/CLAUDE.md), com o
+# texto em ingles escrito na propria pagina. Traduzir o HTML aqui trocaria o
+# texto sob o React e a pagina voltaria ao original ao carregar.
 PAGES = [
-    ("index.html", "en/index.html"),
     ("white-label.html", "en/white-label.html"),
     ("pages/credituz-os.html", "en/pages/credituz-os.html"),
     ("pages/setor-imobiliario.html", "en/pages/setor-imobiliario.html"),

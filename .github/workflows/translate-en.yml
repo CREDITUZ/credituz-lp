@@ -5,8 +5,8 @@ name: Traduzir LP para o ingles
 on:
   push:
     branches: [main]
+    # index.html fica de fora: a home em ingles sai do export da LP, nao da DeepL.
     paths:
-      - "index.html"
       - "white-label.html"
       - "pages/credituz-os.html"
       - "pages/setor-imobiliario.html"
